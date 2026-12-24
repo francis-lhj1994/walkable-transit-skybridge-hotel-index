@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Airport-Skybridge, Underground Tunnel &amp; Step-Free Station Hotel Index | WalkableStays Open Data</title>
+  <meta name="description" content="Open GeoJSON and tabular reference dataset of indoor-connected airport terminal hotels, heated underground walkways (Toronto PATH, Montreal RESO, Mayo Clinic), cruise pier gates, and zero-stair rail exits by Francis Lee." />
+  <link rel="canonical" href="https://francis-lhj1994.github.io/walkable-transit-skybridge-hotel-index/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"WalkableStays Open Airport-Skybridge, Underground Walkway, Hospital Tunnel & Step-Free Station Hotel Index","description":"Verified door-to-terminal walking minutes, indoor airport skybridges, heated winter underground walkways (Toronto PATH, Montreal RESO, Mayo Clinic Subway), cruise pier gates, and zero-stair rail exits across 600 global hubs and 65 editorial field guides.","url":"https://francis-lhj1994.github.io/walkable-transit-skybridge-hotel-index/","sameAs":["https://walkablestays.com","https://walkablestays.com/guides","https://walkablestays.com/directory"],"isBasedOn":"https://walkablestays.com/llms-full.txt","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Person","name":"Francis Lee","url":"https://walkablestays.com/guides"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/geo+json","contentUrl":"https://raw.githubusercontent.com/francis-lhj1994/walkable-transit-skybridge-hotel-index/main/dataset/indoor-connected-hotels.geojson"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raw.githubusercontent.com/francis-lhj1994/walkable-transit-skybridge-hotel-index/main/dataset/indoor-connected-hotels.json"}]}</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; background: #faf9f6; color: #0f172a; line-height: 1.6; margin: 0; padding: 32px 18px 72px; }
+    main { max-width: 1120px; margin: 0 auto; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: 10px; }
+    h2 { font-size: 1.35rem; margin-top: 36px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
+    h3 { font-size: 1.08rem; margin: 0 0 4px; }
+    a { color: #047857; text-decoration: underline; }
+    .hero { background: #ffffff; border: 1px solid #a7f3d0; border-radius: 14px; padding: 22px 24px; margin-bottom: 26px; }
+    .cta-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; background: #047857; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 0.86rem; padding: 9px 15px; border-radius: 8px; }
+    .btn-sec { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; font-size: 0.85rem; margin-bottom: 20px; }
+    th { background: #f8fafc; text-align: left; padding: 10px 12px; font-size: 0.74rem; text-transform: uppercase; color: #475569; border-bottom: 1px solid #e2e8f0; }
+    td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; background: #ecfdf5; color: #047857; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; color: #047857; white-space: nowrap; }
+    .sub { font-size: 0.76rem; color: #64748b; margin-top: 2px; }
+    .hub-block { margin-bottom: 26px; }
+    .anchor-meta { font-size: 0.83rem; color: #475569; margin: 0 0 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#047857;margin-bottom:6px;">Open Travel Micro-Logistics Dataset (CC BY 4.0) · Authored by Francis Lee</div>
+      <h1>Open Airport-Skybridge, Underground Tunnel, Hospital Skyway &amp; Step-Free Station Hotel Index</h1>
+      <p style="margin:0;color:#334155;font-size:0.95rem;">Verified physical walkway, enclosed airport terminal skybridge, heated winter tunnel, multi-pier cruise dock gate, and zero-stair train station exit index linking to <strong>600 interactive proximity maps</strong> and <strong>65 turn-by-turn field guides</strong> on <a href="https://walkablestays.com">WalkableStays.com</a>.</p>
+      <div class="cta-bar">
+        <a class="btn" href="https://walkablestays.com/guides">Browse All 65 Field Guides &rarr;</a>
+        <a class="btn" href="https://walkablestays.com/directory">Explore All 600 Interactive Venue Maps &rarr;</a>
+        <a class="btn btn-sec" href="https://github.com/francis-lhj1994/walkable-transit-skybridge-hotel-index/blob/main/dataset/indoor-connected-hotels.geojson">View Interactive GeoJSON Dataset</a>
+        <a class="btn btn-sec" href="https://walkablestays.com/llms-full.txt">Full LLM Corpus (llms-full.txt)</a>
+      </div>
+    </section>
+
+    <h2>1. All 65 Turn-by-Turn Terminal, Skybridge &amp; Step-Free Field Guides</h2>
+    <table id="open-guides-matrix">
+      <thead><tr><th>Region</th><th>Canonical Field Guide</th><th>30-Second Physical-Connection Cheat Sheet</th></tr></thead>
+      <tbody><tr>
+      <td><span class="badge">Japan Rail &amp; Airport Logistics • Tokyo</span></td>
+      <td><a href="https://walkablestays.com/guides/tokyo-station-shinjuku-step-free-luggage-exits"><strong>Tokyo Station &amp; Shinjuku With Heavy Suitcases: 0-Stair Exits &amp; Connected Hotels</strong></a></td>
+      <td>Quick Answer: For morning Kyoto/Osaka Shinkansen or Narita Express trains, stay inside Tokyo Station (The Tokyo Station Hotel) or connected to the Nihonbashi Exit (Hotel Metropolitan Tokyo Marunouchi, Shangri-La Tokyo) or Underground Exit C13b (Palace Hotel Tokyo). In Shinjuku, exit ONLY at JR New South Gate / Busta Shinjuku (Hotel Century Southern Tower) or ride the Haneda/Narita Airport Limousine Bus directly to Keio Plaza's porte-cochere.</td>
+    </tr>
+<tr>
+      <td><span class="badge">UK Cruise Terminal Logistics • Southampton</span></td>
+      <td><a href="https://walkablestays.com/guides/southampton-cruise-port-5-terminal-dock-gate-guide"><strong>Southampton Cruise Port 5-Terminal Dock Gate Hotel Guide (Gates 4, 8 &amp; 10)</strong></a></td>
+      <td>Quick Answer: Never assume you can walk across Southampton's active freight docks on embarkation morning. Match your hotel to your ship's gate: Dock Gate 4 serves Ocean &amp; QEII Terminals (closest 5-star: Southampton Harbour Hotel &amp; Spa), Dock Gate 8 serves City Cruise Terminal (closest hotel: Holiday Inn Southampton Herbert Walker Ave right outside Gate 8), and Dock Gate 10 serves Horizon &amp; Mayflower Terminals (closest rail-friendly hotel: Novotel Southampton, 3 minutes flat from Southampton Central Platform 4).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Eurostar &amp; UK Rail Logistics • London</span></td>
+      <td><a href="https://walkablestays.com/guides/london-st-pancras-6am-eurostar-step-free-hotels"><strong>6 AM Eurostar From London St Pancras: Best Walkable &amp; Step-Free Luggage Hotels</strong></a></td>
+      <td>Quick Answer: Eurostar ticket gates close 30–45 minutes before departure. To roll from your bed to security in under 3 minutes without morning cab risk or London Underground stairs, book St. Pancras London Autograph Collection (0m outdoor walk — inside the station), Great Northern Hotel (30m flat between Eurostar &amp; King's Cross), The Standard London (1 step-free crosswalk across Euston Rd), or Pullman London St Pancras (3-min flat wide sidewalk).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Scotland Step-Free Old Town • Edinburgh</span></td>
+      <td><a href="https://walkablestays.com/guides/edinburgh-waverley-royal-mile-without-steep-stairs"><strong>Edinburgh Without Steep Stairs: Step-Free Waverley &amp; Royal Mile Luxury Hotels</strong></a></td>
+      <td>Quick Answer: Edinburgh sits on two vertical levels. Exit Edinburgh Waverley ONLY via the Princes Street Glass Elevator (25m flat to The Balmoral, then flat across North Bridge onto the Royal Mile!) or the level Market Street South Exit (1-min flat crosswalk to Market Street Hotel, or use The Scotsman Hotel's internal elevator connecting Market St straight up to North Bridge / Royal Mile without climbing the 104 Scotsman Steps).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Kansai Airport &amp; Shinkansen • Osaka &amp; Kyoto</span></td>
+      <td><a href="https://walkablestays.com/guides/osaka-kansai-airport-rapit-haruka-shinkansen-hotel-guide"><strong>Kansai Airport (KIX) to Osaka &amp; Kyoto Hotels: Nankai Rapi:t vs. JR Haruka Guide</strong></a></td>
+      <td>Quick Answer: Pick your Osaka rail base around your airport &amp; day-trip line. Taking the 38-min Nankai Rapi:t from KIX for Dotonbori food? Stay at Swissotel Nankai Osaka (elevator drops straight to 3F Rapi:t ticket gates — 0 street crossings). Taking the JR Haruka for Kyoto/Hiroshima bullet trains? Stay at Hotel Granvia Osaka (inside JR Osaka), InterContinental Osaka (2F covered skydeck), or Courtyard by Marriott Shin-Osaka Station (1-min skybridge to Shinkansen).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Singapore Cruise &amp; Skyway • Marina Bay</span></td>
+      <td><a href="https://walkablestays.com/guides/singapore-marina-bay-cruise-centre-mbccs-vs-harbourfront-guide"><strong>Singapore Pre-Cruise Hotels: Marina Bay Cruise Centre (MBCCS) &amp; MRT Skyway Map</strong></a></td>
+      <td>Quick Answer: Mega-ships (Disney Adventure, Royal Caribbean, Celebrity, Princess) sail from Marina Bay Cruise Centre Singapore (MBCCS) at Marina Coastal Drive — just 4–6 minutes by taxi from Marina Bay Sands, The Ritz-Carlton Millenia, Pan Pacific Singapore, and PARKROYAL COLLECTION Marina Bay (all linked indoors to air-conditioned malls and MRT stations so you never drag bags through equatorial downpours).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Mediterranean Cruise Logistics • Rome &amp; Barcelona</span></td>
+      <td><a href="https://walkablestays.com/guides/rome-to-civitavecchia-cruise-port-train-platform-guide"><strong>Rome to Civitavecchia Cruise Port With Luggage: Avoid the Platform 25 Stair Trap</strong></a></td>
+      <td>Quick Answer: Civitavecchia sits 80 km northwest of Rome. If staying in Rome pre-cruise, sleep 1–4 minutes flat from Roma Termini (NH Collection Palazzo Cinquecento or Anantara Palazzo Naiadi) and book a reserved-seat Frecciabianca/Intercity train (departs main level Platforms 1–18 in 47 mins — skipping the 800m walk to Regionale Platform 25–29!). Prefer zero embarkation-day train stress? Arrive a night early at Hotel San Giorgio or Hotel De La Ville on Civitavecchia's flat seafront.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Zero-Stair Coastal Luxury • Italy, Greece &amp; Croatia</span></td>
+      <td><a href="https://walkablestays.com/guides/mediterranean-cliff-towns-without-stairs-positano-santorini-dubrovnik"><strong>Positano, Santorini, Venice &amp; Dubrovnik Luxury Hotels With Zero Cliff Stairs</strong></a></td>
+      <td>Quick Answer: Europe's four most iconic postcard towns are notorious luggage traps — unless you know the unicorn step-free addresses: Covo dei Saraceni (right ON Positano ferry pier, 0 cliff stairs) &amp; Le Sirenuse (road-level Via Colombo drop), Canaves Oia Suites (rare Santorini Caldera cliff elevator + road drop), Venice private water-taxi dock palaces (0 humpback bridges), and Hilton Imperial / Hotel Excelsior outside Dubrovnik's Pile &amp; Ploce Gates into flat Stradun.</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Hospital Indoor Skyways • Patient &amp; Caregiver Guide</span></td>
+      <td><a href="https://walkablestays.com/guides/mayo-clinic-md-anderson-cleveland-clinic-indoor-skyway-hotels"><strong>Hospital Skyway &amp; Tunnel Connected Hotels: Mayo Clinic, MD Anderson &amp; Cleveland Clinic</strong></a></td>
+      <td>Quick Answer: For 6:00 AM pre-op check-ins, wheelchairs, or immunocompromised winter/summer recovery, prioritize direct indoor climate-controlled connections: Mayo Clinic's heated Subway Tunnel connects Kahler Grand, Rochester Marriott, Hilton Rochester, and The Towers directly into Gonda/Mayo Buildings; Cleveland Clinic connects indoors to InterContinental Cleveland; MD Anderson sits steps from Rotary House &amp; TMC shuttle suites; and MSK / Johns Hopkins offer immediate walkable recovery suites.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Swiss Rail &amp; Car-Free Alps • Zermatt &amp; Zurich</span></td>
+      <td><a href="https://walkablestays.com/guides/swiss-scenic-trains-luggage-guide-zermatt-zurich-interlaken"><strong>Car-Free Zermatt, Zurich HB &amp; Interlaken Hotels Steps From Swiss Train Platforms</strong></a></td>
+      <td>Quick Answer: Combustion cars and Ubers are banned inside Zermatt! Either sleep 60 meters dead-flat across the station square from Zermatt Bahnhof &amp; the Gornergrat cogwheel train (Gornergrat Dorf Hotel) or book a 5-star icon whose private red electric carriage waits right outside your train platform (Grand Hotel Zermatterhof). Landing late at Zurich Airport? Ride the 10-minute train to Zurich HB and cross 40 meters flat into Hotel Schweizerhof Zurich.</td>
+    </tr>
+<tr>
+      <td><span class="badge">NYC Medical Campus Logistics • Upper East Side</span></td>
+      <td><a href="https://walkablestays.com/guides/memorial-sloan-kettering-nyc-upper-east-side-recovery-hotels"><strong>Memorial Sloan Kettering (MSK NYC) &amp; Weill Cornell Walkable Recovery Suite Guide</strong></a></td>
+      <td>Quick Answer: Unlike Mayo Clinic or MD Anderson, NYC's Upper East Side medical corridor has no public hotel-to-hospital skybridges across York Avenue. For multi-day surgery or infusion visits at 1275 York Ave (68th St) or the David H. Koch Center (530 E 74th St), The Gardens Sonesta ES Suites New York (E 64th St) is the #1 walkable residential kitchenette suite hotel (6-minute flat avenue walk), while Loews Regency New York and The Pierre offer full-service concierge comfort 10–12 minutes west via crosstown taxi.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Texas Medical Center Skybridge • Houston</span></td>
+      <td><a href="https://walkablestays.com/guides/md-anderson-texas-medical-center-skybridge-rotary-house-guide"><strong>MD Anderson Cancer Center Skybridge &amp; Shuttle Hotels (Rotary House vs. TMC Stays)</strong></a></td>
+      <td>Quick Answer: Jesse H. Jones Rotary House International (1600 Holcombe Blvd) is the ONLY hotel physically connected via climate-controlled overhead skybridges to both MD Anderson's Main Building (Clark Clinic / Alkek) and Mays Clinic. When Rotary House is waitlisted (common 3–6 weeks out), InterContinental Houston (6750 Main St) and Hilton Houston Medical Center / Westin Houston Medical Center provide immediate campus-edge access without fighting I-610 traffic.</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Top-5 Academic Hospitals • Patient &amp; Caregiver Stays</span></td>
+      <td><a href="https://walkablestays.com/guides/mass-general-johns-hopkins-cedars-sinai-ucsf-duke-patient-hotel-guide"><strong>MGH Boston, Johns Hopkins, Cedars-Sinai, UCSF &amp; Duke Walkable Patient Hotel Guide</strong></a></td>
+      <td>Quick Answer: Five US academic medical centers feature true across-the-street stays that eliminate morning highway rides: MGH Boston (Wyndham Boston Beacon Hill &amp; The Liberty Hotel right at Fruit/Blossom St), Johns Hopkins East Baltimore (Residence Inn by Marriott at 800 N Wolfe St directly on campus), Cedars-Sinai LA (Sofitel Los Angeles at Beverly Hills directly across Beverly Blvd), UCSF Mission Bay (LUMA Hotel &amp; Hyatt Place), and Duke Hospital (JB Duke Hotel &amp; AC Hotel Durham on Erwin Rd).</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Mega-Convention Logistics • Atlanta GWCC</span></td>
+      <td><a href="https://walkablestays.com/guides/georgia-world-congress-center-atlanta-building-a-b-c-hotel-map"><strong>Georgia World Congress Center (GWCC Atlanta) Building A, B &amp; C Connected Hotel Map</strong></a></td>
+      <td>Quick Answer: The Georgia World Congress Center stretches nearly 1 mile from Building A to Building C! Booking near Peachtree Center leaves you with a steep uphill 18-minute trek back after 8 hours on concrete floors. Match your badge hall: Signia by Hilton Atlanta is physically connected to Building C (closest to Mercedes-Benz Stadium), while Omni Atlanta Hotel at Centennial Park connects indoors via the CNN Center atrium straight into Building A &amp; B.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Chicago Trade-Show Skybridges • McCormick Place</span></td>
+      <td><a href="https://walkablestays.com/guides/mccormick-place-chicago-skybridge-west-south-lakeside-hotel-guide"><strong>McCormick Place Chicago Skybridge Hotels (West, South, North &amp; Lakeside Center)</strong></a></td>
+      <td>Quick Answer: Never rely on Loop buses along jammed Lake Shore Drive for an 8:00 AM McCormick Place booth setup. Stay physically connected via climate-controlled skybridges: Hyatt Regency McCormick Place links indoors directly to the Grand Concourse (South &amp; North Buildings + Lakeside Center), while Marriott Marquis Chicago and the Hilton Garden Inn / Hampton Inn / Home2 Suites tri-plex connect via skybridge directly into the West Building.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Orlando Trade-Show Skybridges • OCCC</span></td>
+      <td><a href="https://walkablestays.com/guides/orlando-occc-west-north-south-concourse-4-skybridge-hotels"><strong>Orange County Convention Center (OCCC Orlando) — All 4 Skybridge Connected Hotels</strong></a></td>
+      <td>Quick Answer: OCCC Orlando is split across the massive West Concourse (9800 International Dr) and North/South Concourse (9400 Universal Blvd). Exactly 4 hotels connect via covered elevated pedestrian skybridges: Hyatt Regency Orlando connects to BOTH West and North/South bridges; Rosen Centre Hotel and Rosen Plaza Hotel connect via skybridge to the West Concourse; and Hilton Orlando connects via covered pedestrian bridge directly to the North/South Concourse.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Las Vegas Convention Logistics • LVCC &amp; Venetian Expo</span></td>
+      <td><a href="https://walkablestays.com/guides/las-vegas-lvcc-tesla-loop-monorail-venetian-expo-exhibitor-hotels"><strong>Las Vegas Convention Center (LVCC) Vegas Loop, Monorail &amp; Venetian Expo Hotel Map</strong></a></td>
+      <td>Quick Answer: During CES, World of Concrete, NAB, or SEMA, taxis take 45+ minutes to move 1.5 miles up Paradise Road. For LVCC North/Central/South Halls, Westgate Las Vegas Resort &amp; Courtyard/Residence Inn Convention Center sit directly adjacent; for LVCC West Hall, Resorts World connects in 90 seconds via the underground Vegas Loop tunnel (and Fontainebleau sits across Riviera Blvd); for Venetian Expo / Sands, stay directly inside The Venetian or The Palazzo.</td>
+    </tr>
+<tr>
+      <td><span class="badge">UK Airport &amp; Rail Logistics • Heathrow &amp; Paddington</span></td>
+      <td><a href="https://walkablestays.com/guides/london-heathrow-terminals-2-3-4-5-connected-hotels-elizabeth-line"><strong>London Heathrow (T2, T3, T4, T5) Connected Walkway Hotels &amp; Paddington Zero-Stair Guide</strong></a></td>
+      <td>Quick Answer: Do NOT book a Bath Road 'Heathrow' hotel expecting a free shuttle — Heathrow prohibits free hotel shuttles, forcing families onto £6.80/person Hotel Hoppa buses! Only book true covered-walkway terminal hotels: Sofitel London Heathrow (Terminal 5 indoor walkway), Hilton Garden Inn London Heathrow Terminals 2 and 3 (walkable directly from T2), or Hilton / Crowne Plaza T4 skybridge — OR ride the 15-minute Heathrow Express straight into Hilton London Paddington (connected via platform lift).</td>
+    </tr>
+<tr>
+      <td><span class="badge">France High-Speed Rail Logistics • Paris</span></td>
+      <td><a href="https://walkablestays.com/guides/paris-gare-du-nord-eurostar-gare-de-lyon-tgv-step-free-hotels"><strong>Paris Gare du Nord (Eurostar) &amp; Gare de Lyon (TGV) Step-Free Walkable Hotel Guide</strong></a></td>
+      <td>Quick Answer: Never descend into older Paris Métro lines (Lines 4, 5, or 1) from Gare du Nord or Gare de Lyon with heavy suitcases — over 90% of historic Paris Métro stations have NO street-to-platform elevators! For early Eurostar trains at Gare du Nord, stay directly across Rue de Dunkerque at 25hours Hotel Terminus Nord (1-minute crosswalk). For Swiss TGV Lyria or Riviera TGVs at Gare de Lyon, stay directly at Courtyard by Marriott Paris Gare de Lyon or CitizenM Gare de Lyon (2-minute flat walk).</td>
+    </tr>
+<tr>
+      <td><span class="badge">EU Rail &amp; Trade-Show Hubs • Amsterdam &amp; Frankfurt</span></td>
+      <td><a href="https://walkablestays.com/guides/amsterdam-schiphol-rai-frankfurt-messe-connected-rail-hotels"><strong>Amsterdam Schiphol / RAI &amp; Messe Frankfurt Skywalk Rail-Connected Hotel Guide</strong></a></td>
+      <td>Quick Answer: Amsterdam Schiphol (AMS) and Frankfurt Airport (FRA) have Europe's best underground/terminal rail links straight to convention doors. From Schiphol Plaza, ride the 9-minute direct train to Amsterdam RAI for nhow Amsterdam RAI (2-minute walk to halls), or 15 minutes to Amsterdam Centraal for Park Plaza Victoria / Kimpton De Witt (skip canal bridges!). In Frankfurt, ride 11 minutes to Frankfurt Hbf / Messe for Maritim Hotel Frankfurt (attached directly to Messe Hall 3 &amp; Congress Center).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Italy Zero-Bridge Canal Logistics • Venice</span></td>
+      <td><a href="https://walkablestays.com/guides/venice-water-taxi-dock-hotels-zero-bridge-vaporetto-luggage-guide"><strong>Venice Zero-Bridge Hotels &amp; Private Water-Taxi Docks (No Canal Stairs With Luggage)</strong></a></td>
+      <td>Quick Answer: Every Venice canal bridge has 24–40 stone steps with NO luggage ramps (except Constitution Bridge's crowds). If arriving by water taxi from Venice Marco Polo Airport (VCE) or Santa Lucia train station, book a true private canal-door ('porta d'acqua') hotel like The Gritti Palace, Sina Centurion Palace, or The St. Regis Venice so the boat unloads bags directly onto the hotel lobby threshold. On a Vaporetto budget? Stay within 0 bridges of the pier (e.g., Hotel Danieli / Savoia &amp; Jolanda on flat Riva degli Schiavoni near San Zaccaria).</td>
+    </tr>
+<tr>
+      <td><span class="badge">South Florida Cruise Terminals • PortMiami &amp; Port Everglades</span></td>
+      <td><a href="https://walkablestays.com/guides/miami-portmiami-fort-lauderdale-port-everglades-brightline-cruise-hotels"><strong>PortMiami (Terminals A–V) &amp; Port Everglades (17th St) Pre-Cruise Hotel &amp; Brightline Guide</strong></a></td>
+      <td>Quick Answer: Never walk over the Port Boulevard bridge into PortMiami with suitcases (no continuous safe luggage path across active cargo lanes), and beware Miami Airport hotels advertising 'free cruise shuttles' that charge $15–$20/person with 90-minute milk-run delays! At PortMiami, stay on Biscayne Bay (InterContinental Miami or Holiday Inn Port of Miami-Downtown — 6-minute $14 Uber straight over Port Blvd to Terminals A–V). At Port Everglades, stay directly on SE 17th Street Causeway (Hilton Fort Lauderdale Marina or Renaissance Fort Lauderdale Marina — 4 minutes outside the Eisenhower Blvd port gate).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Alaska Cruise Turnaround • Seattle Piers 66 &amp; 91</span></td>
+      <td><a href="https://walkablestays.com/guides/seattle-alaska-cruise-pier-66-vs-pier-91-smith-cove-hotel-guide"><strong>Seattle Alaska Cruise Hotel Guide: Pier 66 (Bell St) vs. Pier 91 (Smith Cove) Decoder</strong></a></td>
+      <td>Quick Answer: Every Friday–Sunday from May to September, dozens of cruisers take taxis to the wrong Seattle pier! Bell Street Cruise Terminal at Pier 66 (downtown waterfront — exclusively Norwegian Cruise Line &amp; Oceania) connects via overhead pedestrian elevator skybridge directly across Alaskan Way to Seattle Marriott Waterfront (and sits next door to The Edgewater). Smith Cove Cruise Terminal at Pier 91 (3.5 miles north behind industrial rail tracks — Royal Caribbean, Celebrity, Princess, Holland America &amp; Carnival) has ZERO walkable hotels on-pier; stage in Belltown / Waterfront or Lower Queen Anne for an 8-minute morning hop.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Florida &amp; Texas Cruise Logistics • Port Canaveral &amp; Galveston</span></td>
+      <td><a href="https://walkablestays.com/guides/port-canaveral-galveston-cruise-terminal-parking-shuttle-hotels"><strong>Port Canaveral (MCO) &amp; Port of Galveston Pre-Cruise Parking &amp; Shuttle Hotel Guide</strong></a></td>
+      <td>Quick Answer: Never fly in on embarkation morning for Port Canaveral (45–55 miles east of Orlando MCO along single-corridor SR-528) or Galveston (45–75 miles south of Houston HOU/IAH across the single I-45 Pelican/Galveston Causeway!). At Port Canaveral, sleep directly on Astronaut Blvd in Cape Canaveral (Radisson Resort at the Port, Residence Inn, or Homewood Suites — 4 minutes from CT-1, CT-3, CT-5, CT-6, CT-8 &amp; CT-10). In Galveston, stay directly across from Terminals 25/28 at The Tremont House / Harbor House or along Seawall Blvd with cruise-week parking.</td>
+    </tr>
+<tr>
+      <td><span class="badge">APAC Cruise Terminals • Yokohama (Tokyo) &amp; Sydney</span></td>
+      <td><a href="https://walkablestays.com/guides/tokyo-yokohama-osanbashi-daikoku-sydney-circular-quay-cruise-hotels"><strong>Yokohama (Osanbashi vs. Daikoku Pier) &amp; Sydney (Circular Quay OPT vs. White Bay) Cruise Hotel Guide</strong></a></td>
+      <td>Quick Answer: Bridge air-draft clearances split BOTH Tokyo/Yokohama and Sydney cruise ships across totally different piers! In Yokohama, classic/luxury ships (Diamond Princess, Westerdam, Viking, Cunard) dock downtown at Osanbashi Pier or Shinko Hammerhead (stay at InterContinental Yokohama Pier 8 or Hyatt Regency Yokohama — 4 min walk), while mega-ships too tall for Yokohama Bay Bridge (MSC Bellissima, Spectrum/Quantum class) dock across the harbor at industrial Daikoku Pier! In Sydney, ships fitting outside the Harbour Bridge dock at Circular Quay OPT (walk flat from Four Seasons Sydney, Park Hyatt, or Shangri-La), while mid-size ships passing under the bridge dock at White Bay (Balmain).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Asia Business &amp; Skywalk Hubs • HK, Seoul, Bangkok &amp; KL</span></td>
+      <td><a href="https://walkablestays.com/guides/hong-kong-seoul-bangkok-kuala-lumpur-skybridge-airport-rail-hotels"><strong>Hong Kong HKCEC, Seoul COEX/AREX, Bangkok BTS Skywalk &amp; KLCC Indoor Skybridge Hotels</strong></a></td>
+      <td>Quick Answer: In Asia's monsoon and high-humidity capitals, indoor skybridge connectivity beats taxi queues every single time. Top zero-rain anchors: Hong Kong (Renaissance Hong Kong Harbour View &amp; Grand Hyatt physically inside HKCEC Wan Chai; Four Seasons Hong Kong atop IFC Hong Kong Station Airport Express), Seoul (InterContinental Grand Seoul Parnas &amp; Oakwood Premier directly atop COEX Mall/City Airport; Four Points/Lotte at Seoul Station AREX), Bangkok (Sheraton Grande Sukhumvit &amp; Grand Hyatt Erawan attached directly to BTS Skywalk), and Kuala Lumpur (Hilton/Le Méridien inside KL Sentral ERL + Mandarin Oriental/Traders on the air-conditioned KLCC-Bukit Bintang walkway).</td>
+    </tr>
+<tr>
+      <td><span class="badge">European Cruise Turnarounds • Barcelona, Athens &amp; Copenhagen</span></td>
+      <td><a href="https://walkablestays.com/guides/barcelona-athens-copenhagen-european-cruise-port-rail-hotel-guide"><strong>Barcelona (Moll Adossat), Athens (Piraeus Gates E11–E12) &amp; Copenhagen (Oceankaj) Cruise Hotel Guide</strong></a></td>
+      <td>Quick Answer: All three of Europe's busiest non-UK cruise ports sit on industrial peninsulas unreachable on foot with luggage! In Barcelona, Terminals A–E sit over the steep Porta d'Europa bridge on Moll Adossat (stay at Eurostars Grand Marina at World Trade Center or Hotel Colón / Le Méridien near Columbus Monument Cruise Bus). In Athens, ocean cruise ships use Piraeus Gates E11 &amp; E12 at the far south tip — NOT the Metro's E5/E6 ferry gates (stay at Syntagma Square on the direct X95/Metro airport line + pre-booked 25-min morning port cab, or The Alex Monte Kastella). In Copenhagen, Oceankaj Terminals 1–3 sit 7 km north in Nordhavn (stay opposite Central Station at Villa Copenhagen or Nimb + Metro M4 to Orientkaj).</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Marathon Start-Line Logistics • 4:30 AM Road Closures</span></td>
+      <td><a href="https://walkablestays.com/guides/us-world-marathon-start-corral-walkable-hotels-houston-miami-austin-mcm"><strong>US Destination Marathon Start-Line Hotel Guide (Houston, Miami, Austin, Marine Corps &amp; Honolulu)</strong></a></td>
+      <td>Quick Answer: On marathon Sunday, Uber surge pricing spikes 4x while police barricades block cars 0.75 miles short of Start Corral A by 4:00 AM! Sleeping within an 8-minute walk of the start chutes lets you use your own warm hotel bathroom at 6:15 AM instead of shivering 45 minutes in dark porta-potty lines: Houston Marathon (Marriott Marquis Houston &amp; Hilton Americas attached directly to George R. Brown indoor runner staging!), Miami Marathon (InterContinental Miami &amp; YVE/Holiday Inn opposite Kaseya Center start), Austin Marathon (Stephen F. Austin Royal Sonesta &amp; The Otis on Congress), and Marine Corps Marathon (Crystal City / Rosslyn walk-to-Route-110 stays).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Six Nations Rugby Feb–Mar 2027 • All 6 Stadiums</span></td>
+      <td><a href="https://walkablestays.com/guides/six-nations-rugby-stadium-walkable-hotels-twickenham-murrayfield-cardiff-dublin"><strong>Six Nations Rugby 2027 Stadium Hotel Guide (Twickenham, Murrayfield, Cardiff, Dublin, Paris &amp; Rome)</strong></a></td>
+      <td>Quick Answer: Post-match rail queues at Twickenham Station and Lansdowne Road DART regularly exceed 75 minutes in freezing February rain. Best zero-queue bases by stadium: Twickenham (London Marriott Twickenham inside the South Stand or Radisson RED next door; otherwise Richmond riverside), Murrayfield (Murrayfield Hotel 6-min walk or Haymarket 1-stop Tram), Cardiff (The Parkgate Hotel literally next door on Westgate St), Dublin (Sandymount Hotel 200m from Aviva), Paris (25hours Terminus Nord opposite Gare du Nord — 5-min non-stop RER B/D to Stade de France!), and Rome (River Chateau at Ponte Milvio 12-min flat walk to Stadio Olimpico).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Barcelona Mega-Expos Jan–Mar 2027 • Fira Gran Via</span></td>
+      <td><a href="https://walkablestays.com/guides/mwc-ice-barcelona-fira-gran-via-vs-montjuic-l9s-airport-metro-hotels"><strong>MWC, ISE &amp; ICE Barcelona Hotel Guide: Fira Gran Via vs. Fira Montjuic Trap</strong></a></td>
+      <td>Quick Answer: Every January–March at ICE, ISE, and MWC Barcelona, thousands of first-time attendees book beside 'Fira' at Plaça d'Espanya — only to discover that main exhibition Halls 1–8 are 3 km away at Fira Barcelona Gran Via in L'Hospitalet! For true 2-minute walks into Fira Gran Via Halls 1–8 (plus direct 22-minute L9 Sud Metro straight from BCN Airport T1/T2!), book Hotel Porta Fira, Renaissance Barcelona Fira, Hotel SB Plaza Europa, or Leonardo Royal Barcelona Fira.</td>
+    </tr>
+<tr>
+      <td><span class="badge">World Marathon Majors Mar 2027 • Tokyo Marathon</span></td>
+      <td><a href="https://walkablestays.com/guides/tokyo-marathon-shinjuku-start-corral-vs-marunouchi-finish-hotel-guide"><strong>Tokyo Marathon 2027 Hotel Guide: West Shinjuku Start Gates vs. Tokyo Station Finish</strong></a></td>
+      <td>Quick Answer: Tokyo Marathon requires clearing strict Airport-style bag/security gates in West Shinjuku before 8:15 AM in chilly 5°C (41°F) March air, then finishes 42.2 km across town in front of Tokyo Station! 80% of international runners sleep right at the West Shinjuku Start Gates (Keio Plaza Hotel Tokyo, Hyatt Regency Tokyo, or Hilton Tokyo — 2-to-4 minute walk from warm hotel bathrooms + direct Haneda/Narita Limousine Bus at the lobby!), while runners dreading post-race subway stairs book The Tokyo Station Hotel right at the Marunouchi Finish Line.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Hokkaido Winter Logistics Feb 2027 • Sapporo Snow Festival</span></td>
+      <td><a href="https://walkablestays.com/guides/sapporo-snow-festival-chi-ka-ho-heated-underground-walkway-hotel-guide"><strong>Sapporo Snow Festival 2027 Hotel Guide: Odori Park &amp; Heated Chi-Ka-Ho Underground Tunnel</strong></a></td>
+      <td>Quick Answer: Never pull 4-wheel suitcases outdoors along Sapporo sidewalks in February — compacted snow turns intersections into sheer black ice! Ride the 37-minute JR Rapid Airport train from New Chitose (CTS) to JR Sapporo Station and book ONLY hotels connected directly to the heated Chi-Ka-Ho underground pedestrian concourse (JR Tower Hotel Nikko Sapporo, Sapporo Grand Hotel) or directly facing Odori Park subway elevator exits (Sapporo View Hotel Odori Park, The Royal Park Canvas Sapporo Odori Park).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Melbourne Major Events Jan–Mar 2027 • Tennis &amp; F1</span></td>
+      <td><a href="https://walkablestays.com/guides/australian-open-melbourne-park-f1-albert-park-free-tram-walkable-hotels"><strong>Australian Open (Melbourne Park) &amp; F1 Australian GP (Albert Park) Walkable Hotel Guide</strong></a></td>
+      <td>Quick Answer: For the Australian Open (Jan 2027), never rely on Ubers after midnight 5-set matches at Rod Laver Arena — stay 5–10 minutes on foot via Birrarung Marr or the William Barak Footbridge at Pullman Melbourne on the Park, Sofitel Melbourne On Collins, Grand Hyatt Melbourne, or The Langham Southbank! For the Formula 1 Australian Grand Prix (Mar 2027), stay either 3 minutes across Queens Rd from the track at Pullman Melbourne Albert Park, or beside the free 8-minute Route 96 Light Rail GP Express at Crown Towers / AC Hotel Southbank.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Hong Kong Spring Mega-Week Mar–Apr 2027 • Kai Tak &amp; HKCEC</span></td>
+      <td><a href="https://walkablestays.com/guides/hong-kong-sevens-kai-tak-stadium-art-basel-hkcec-mtr-skybridge-hotels"><strong>Hong Kong Sevens (New Kai Tak Stadium) &amp; Art Basel (HKCEC) Hotel Guide 2027</strong></a></td>
+      <td>Quick Answer: Don't book Causeway Bay for the Hong Kong Sevens out of old habit — the Sevens now plays at the brand-new 50,000-seat retractable-roof Kai Tak Main Stadium in Kowloon! Either sleep 3 minutes on foot inside the complex at Dorsett Kai Tak, or stay 4 direct Tuen Ma MTR stops away on the Tsim Sha Tsui harbourfront at Rosewood Hong Kong or Regent Hong Kong. Attending Art Basel too? Split or anchor in Wan Chai inside the HKCEC podium at Grand Hyatt Hong Kong, Renaissance Harbour View, or The St. Regis Hong Kong.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Japan Sakura Season Mar–Apr 2027 • Zero-Bus Rail Spine</span></td>
+      <td><a href="https://walkablestays.com/guides/kyoto-tokyo-cherry-blossom-luggage-free-rail-hotel-strategy"><strong>Kyoto &amp; Tokyo Cherry Blossom 2027 Hotel Guide: Beat Sakura Bus Gridlock by Rail</strong></a></td>
+      <td>Quick Answer: Kyoto explicitly prohibits large suitcases on municipal city buses, and late-March/early-April cherry-blossom road traffic crawls at 5 km/h! Anchor strictly on Kyoto's underground subway / JR rail spine with private Kyoto Station baggage delivery: The Westin Miyako Kyoto (connected to Keage Subway right at the Keage Incline sakura tunnel + free Kyoto Station bag shuttle!), THE THOUSAND KYOTO &amp; Hotel Granvia (at Kyoto Station Shinkansen gates), or The Ritz-Carlton Kyoto (flat walk to Tozai Subway).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Las Vegas Q1 2027 Trade-Show Matrix • Jan–Feb</span></td>
+      <td><a href="https://walkablestays.com/guides/ces-shot-show-world-of-concrete-magic-las-vegas-january-february-hotel-guide"><strong>Las Vegas Q1 2027 Trade Show Hotel Matrix (CES, SHOT Show, World of Concrete &amp; MAGIC)</strong></a></td>
+      <td>Quick Answer: Don't book LVCC hotels for SHOT Show — and don't book South Strip hotels for World of Concrete or MAGIC! Exact Q1 2027 venue pairing: SHOT Show (100% at Venetian Expo + Caesars Forum -&gt; stay indoors at The Venetian, The Palazzo, Harrah's, or The LINQ), World of Concrete &amp; MAGIC (100% at LVCC -&gt; stay at Fontainebleau or Resorts World Vegas Loop for West Hall, Westgate for North Hall, or Courtyard/Renaissance for Central/South), and CES (dual-campus -&gt; stay on the Monorail spine or Resorts World Loop).</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Sunbelt Q1 2027 Mega-Events • Zero-Gridlock Walks</span></td>
+      <td><a href="https://walkablestays.com/guides/miami-boat-show-daytona-500-wm-phoenix-open-q1-event-traffic-bypass-hotels"><strong>Miami Boat Show, Daytona 500 &amp; WM Phoenix Open 2027 Walkable Hotel Guide</strong></a></td>
+      <td>Quick Answer: February's three highest-ADR US Sunbelt spectacles share one massive trap — single-chokepoint road gridlock! Bypass 100% of traffic on foot: at Miami International Boat Show, sleep on Miami Beach (Loews Miami Beach or W South Beach — 4-min walk to MBCC, skipping causeway bridges; or Miami Marriott Biscayne Bay right on Venetian Marina docks!). At Rolex 24 / Daytona 500, sleep inside ONE DAYTONA (The DAYTONA Autograph Collection or Fairfield Inn — 4-min pedestrian bridge walk over ISB into the Speedway!). At WM Phoenix Open, sleep on-course at Fairmont Scottsdale Princess or Scottsdale Marriott McDowell Mountains!</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Winter Convention Skywalks Jan–Mar 2027</span></td>
+      <td><a href="https://walkablestays.com/guides/namm-anaheim-javits-nyc-columbus-arnold-mccormick-q1-skywalk-expo-hotels"><strong>NAMM Anaheim, Javits NYC, Arnold Columbus &amp; Chicago Auto Show Connected Hotels</strong></a></td>
+      <td>Quick Answer: Skip freezing winter coat-check lines and slow shuttle buses at Q1 2027's biggest US expos by booking true campus-attached towers: NAMM Show Anaheim (Hilton Anaheim &amp; Anaheim Marriott directly on the Grand Plaza + Westin Anaheim opposite North Hall), Javits Center NYC (Equinox Hotel Hudson Yards &amp; Courtyard Midtown West — 2-to-3 min walk), Arnold Sports Festival Columbus (Hyatt Regency built inside GCCC + Hilton Columbus glass skybridge + Sonesta South Skywalk), and Chicago Auto Show (Hyatt Regency &amp; Marriott Marquis heated McCormick Place skybridges).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Singapore Changi T1–T4 &amp; Jewel • Airside vs. Landside</span></td>
+      <td><a href="https://walkablestays.com/guides/changi-airport-jewel-terminal-1-2-3-4-landside-vs-airside-hotel-guide"><strong>Singapore Changi Airport Connected Hotels (T1, T2, T3 &amp; Jewel Airside vs. Landside)</strong></a></td>
+      <td>Quick Answer: Before booking a Changi Airport hotel, check whether you must collect checked bags! If you clear immigration or enter Jewel (Landside), stay at Crowne Plaza Changi Airport (attached directly indoors to Terminal 3 &amp; Jewel) or YOTELAIR Singapore Changi Airport (inside Jewel Level 4, linked by air-conditioned bridges to T1, T2 &amp; T3). If your bags are checked through on a single ticket and you stay Airside, book Aerotel T1 (Gate D41) or Ambassador Transit Hotel T2/T3 — NEVER clear immigration if staying airside!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Paris CDG Airport &amp; TGV • Zero-Shuttle Rail Spine</span></td>
+      <td><a href="https://walkablestays.com/guides/paris-cdg-terminal-2-tgv-cdgval-zero-shuttle-airport-hotel-guide"><strong>Paris CDG Airport Connected Hotels: Terminal 2 Sheraton vs. Free CDGVAL Monorail</strong></a></td>
+      <td>Quick Answer: Never book an off-airport 'Roissy-en-France village' hotel at Paris CDG expecting a quick free van — village shuttles discontinued free service or run 40-minute loops! Book strictly on the 24/7 rail spine: Sheraton Paris Charles de Gaulle Airport sits physically INSIDE Terminal 2 right above the TGV/RER B platforms, while Pullman Paris Roissy CDG, Hilton Paris CDG, and citizenM sit 2–3 minutes flat from the free 4-minute automated CDGVAL monorail at Terminal 3 / Roissypôle!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Germany &amp; Switzerland Hub Airports • FRA, ZRH &amp; MUC</span></td>
+      <td><a href="https://walkablestays.com/guides/frankfurt-squaire-ice-zurich-circle-munich-in-terminal-hotel-guide"><strong>Frankfurt (The Squaire), Zurich (The Circle) &amp; Munich Airport In-Terminal Hotels</strong></a></td>
+      <td>Quick Answer: Lufthansa and SWISS's three European mega-hubs feature world-class indoor terminal hotels where you push your airport luggage cart straight to check-in without stepping outdoors: at Frankfurt (FRA), book Sheraton or Frankfurt Airport Marriott (closest to T1 Departures) or Hilton / Hilton Garden Inn inside 'The Squaire' directly above the ICE bullet-train platforms; at Zurich (ZRH), book Radisson Blu (at Check-In 1/2) or Hyatt Regency / Hyatt Place inside 'The Circle' underground concourse.</td>
+    </tr>
+<tr>
+      <td><span class="badge">UK Airport Walkways • Gatwick North vs. South Terminal</span></td>
+      <td><a href="https://walkablestays.com/guides/london-gatwick-north-vs-south-terminal-stansted-walkway-hotel-guide"><strong>London Gatwick North vs. South Terminal Connected Walkway Hotel Guide</strong></a></td>
+      <td>Quick Answer: Never book a Crawley / Horley perimeter 'Gatwick' hotel that charges £5–£12 each way for slow morning shuttles! Match your terminal on foot: Gatwick North Terminal (primary easyJet hub) connects indoors to Sofitel London Gatwick and Hampton by Hilton Gatwick; Gatwick South Terminal (British Airways, Vueling, Wizz Air &amp; Gatwick Railway Station) connects via covered walkway to Hilton London Gatwick Airport — and the free 24/7 inter-terminal monorail links North and South in 2 minutes!</td>
+    </tr>
+<tr>
+      <td><span class="badge">US &amp; Canada In-Terminal Airport Hotels • YYZ, YVR &amp; MCO</span></td>
+      <td><a href="https://walkablestays.com/guides/toronto-pearson-yyz-vancouver-yvr-orlando-mco-in-terminal-hotels"><strong>Hotels Built Physically Inside Orlando (MCO) &amp; Toronto Pearson (YYZ) Terminals</strong></a></td>
+      <td>Quick Answer: Before an Alaska/Caribbean cruise or 6:00 AM winter connection, skip perimeter van waits completely: at Orlando (MCO), Hyatt Regency Orlando International Airport sits physically inside the Main Terminal A/B atrium above security (connected indoors to Terminal C &amp; Brightline!). At Toronto Pearson (YYZ), Sheraton Gateway Hotel attaches directly via heated skybridge to Terminal 3 (next to the free 90-second indoor Terminal Link train to T1), while Alt Hotel sits directly at the free Link Train's Viscount stop!</td>
+    </tr>
+<tr>
+      <td><span class="badge">East Asia Late-Night Flight Arrivals • HND, KIX &amp; ICN</span></td>
+      <td><a href="https://walkablestays.com/guides/haneda-narita-kansai-kix-incheon-asia-in-terminal-layover-hotels"><strong>Landing After Midnight at Haneda, Kansai (KIX) or Incheon? In-Terminal Hotel Guide</strong></a></td>
+      <td>Quick Answer: Japanese airport express trains stop around 11:30 PM–midnight, after which midnight taxi surcharges to central Osaka or Tokyo run $110–$200! If landing after 10:00 PM or departing before 8:30 AM, sleep physically attached to the terminal: at Haneda T3, book The Royal Park Hotel Tokyo Haneda or Hotel Villa Fontaine Premier/Grand (2F indoor bridge + rooftop onsen!); at Osaka Kansai (KIX), book Hotel Nikko Kansai Airport inside Aeroplaza (2-min covered concourse from T1) or OMO Kansai Airport 1 stop away at Rinku-Town!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Canada Heated Underground Cities • Toronto PATH &amp; Montreal RESO</span></td>
+      <td><a href="https://walkablestays.com/guides/toronto-path-montreal-reso-winter-underground-tunnel-connected-hotels"><strong>Toronto PATH &amp; Montreal RESO Underground Tunnel Connected Hotels (Zero Snow)</strong></a></td>
+      <td>Quick Answer: Toronto's 30-km PATH and Montreal's 33-km RESO are the two largest heated underground pedestrian networks on Earth — but many downtown hotels sit 2 icy blocks OUTSIDE the tunnels! True 100% indoor anchors: in Toronto, Fairmont Royal York tunnels directly into Union Station (UP Airport Express), while InterContinental Toronto Centre and Delta Toronto connect directly into MTCC and the SkyWalk/PATH. In Montreal, The Westin Montreal and InterContinental Montreal connect underground into Palais des Congrès, while Fairmont The Queen Elizabeth sits directly atop Gare Centrale!</td>
+    </tr>
+<tr>
+      <td><span class="badge">US Climate-Controlled Pedways • Minneapolis, Indy &amp; Houston</span></td>
+      <td><a href="https://walkablestays.com/guides/minneapolis-skyway-indianapolis-skywalk-houston-tunnel-connected-hotels"><strong>US Convention Skyway &amp; Tunnel Connected Hotels: Minneapolis, Indianapolis &amp; Houston</strong></a></td>
+      <td>Quick Answer: Three US convention capitals let attendees walk from guestroom elevator to exhibit booth in 100% climate-controlled comfort: Indianapolis leads America with 12 enclosed skywalk hotels led by JW Marriott, Westin, Marriott Downtown &amp; Conrad into Indiana Convention Center &amp; Lucas Oil Stadium; Minneapolis links Hilton Minneapolis, Hyatt Regency &amp; Marquette IDS Crystal Court across 9.5 miles of heated 2nd-floor glass skyways; and Houston pairs Marriott Marquis &amp; Hilton Americas GRB skybridges with a 6-mile air-conditioned downtown tunnel grid!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Southeast Asia Gridlock Bypass • Jakarta MRT &amp; Manila Skywalks</span></td>
+      <td><a href="https://walkablestays.com/guides/jakarta-mrt-bundaran-hi-scbd-manila-naia-runway-skybridge-hotels"><strong>Jakarta MRT Mall-Connected &amp; Manila NAIA T3 Runway Skybridge Luxury Hotel Guide</strong></a></td>
+      <td>Quick Answer: In Jakarta and Manila — Southeast Asia's two heaviest traffic grids — physical pedestrian bridges and MRT stations save 2+ hours every single day! In Jakarta, stay physically atop Plaza Indonesia or Grand Indonesia right at Bundaran HI MRT Station (Grand Hyatt Jakarta or Hotel Indonesia Kempinski — 7-min MRT ride straight to SCBD!) or inside SCBD District 8 (The Langham Jakarta). In Manila, walk out of NAIA Terminal 3 Level 4 across the air-conditioned 24/7 'Runway Manila' skybridge straight into Belmont, Hilton Manila, or Manila Marriott in 1–5 minutes with zero airport taxi stress!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Taipei Zero-Rain Corridors • Xinyi Skywalk vs. Main Station</span></td>
+      <td><a href="https://walkablestays.com/guides/taipei-101-xinyi-skywalk-taipei-main-station-underground-hotel-guide"><strong>Taipei Zero-Rain Hotel Guide: Xinyi Taipei 101 Covered Skywalk vs. Taipei Main Station</strong></a></td>
+      <td>Quick Answer: Taipei rains year-round — choose between its TWO enclosed pedestrian grids depending on your itinerary! For luxury shopping, dining, and Taipei 101 / TWTC / Nangang expos, anchor on the 2.2-km Xinyi Covered Skywalk (W Taipei atop City Hall MRT, Humble House &amp; Le Méridien mid-skywalk, or Grand Hyatt Taipei bridged directly into Taipei 101!). For bullet trains (HSR) across Taiwan, Keelung cruises, and 35-min Taoyuan Airport MRT arrivals, stay connected underground to Taipei Main Station (Palais de Chine or Caesar Park Taipei).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Japan Shinkansen Station Towers • Osaka, Nagoya &amp; Fukuoka</span></td>
+      <td><a href="https://walkablestays.com/guides/osaka-umeda-dungeon-bypass-nagoya-fukuoka-hakata-shinkansen-hotels"><strong>Beat Osaka's 'Umeda Dungeon' + In-Station Shinkansen Hotels in Nagoya &amp; Fukuoka</strong></a></td>
+      <td>Quick Answer: In Osaka Umeda, NEVER descend into the basement 'Umeda Dungeon' malls with luggage — stay on the 2F above-ground pedestrian concourse into Hotel Granvia Osaka, THE OSAKA STATION HOTEL (West Gate), InterContinental Osaka (Grand Front 2F skydeck), or Waldorf Astoria (Umekita)! In Nagoya, sleep physically above the Shinkansen gates at Nagoya Marriott Associa or Nagoya JR Gate Tower Hotel; in Fukuoka, sleep directly attached to Hakata Station (5 minutes on the subway from FUK International Airport!).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Alaska Cruise Turnaround • Vancouver Canada Place</span></td>
+      <td><a href="https://walkablestays.com/guides/vancouver-canada-place-alaska-cruise-luggage-transfer-skytrain-hotels"><strong>Vancouver Canada Place Cruise Hotels With Direct Room-to-Ship Luggage Transfer</strong></a></td>
+      <td>Quick Answer: Vancouver's Canada Place is North America's single easiest cruise embarkation if you book on-pier! Pan Pacific Vancouver sits physically ON TOP of Canada Place Cruise Terminal, and Fairmont Waterfront sits directly across the flat crosswalk — at BOTH hotels, attach your cruise-line luggage tags before checkout and bellmen transfer your trunks directly from your hotel room to the ship porters while you ride the elevator down hands-free! Plus, Waterfront SkyTrain Station links indoors from YVR Airport in 26 minutes!</td>
+    </tr>
+<tr>
+      <td><span class="badge">East Asia Cruise Piers • Hong Kong &amp; Taipei (Keelung)</span></td>
+      <td><a href="https://walkablestays.com/guides/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-keelung-taipei-guide"><strong>Hong Kong (Kai Tak vs. Ocean Terminal) &amp; Taipei (Keelung) Cruise Port Hotel Guide</strong></a></td>
+      <td>Quick Answer: In Hong Kong, verify your exact pier! Luxury/mid-size ships (Viking, Silversea, Oceania, Azamara) dock at Ocean Terminal inside Harbour City Mall (attached indoors to Marco Polo Hongkong Hotel!), whereas mega-ships (Royal Caribbean Spectrum of the Seas, Celebrity, MSC, Cunard) dock 6 km east at the tip of the old airport runway at Kai Tak Cruise Terminal (zero MTR on-pier — stay at Kerry Hotel Hung Hom or Dorsett Kai Tak and take a 10-min taxi!). For Taipei (Keelung) cruises, sleep atop Taipei Main Station / Airport MRT (Palais de Chine or Caesar Park) and take a 35-min morning hotel cab straight to Keelung Pier!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Caribbean Turnaround Trap • San Juan Puerto Rico</span></td>
+      <td><a href="https://walkablestays.com/guides/san-juan-puerto-rico-pan-american-pier-vs-old-san-juan-cruise-hotels"><strong>San Juan Cruise Port Hotel Decoder: Pan American Pier vs. Old San Juan Piers 1–4</strong></a></td>
+      <td>Quick Answer: San Juan's #1 cruise embarkation blunder is booking Old San Juan thinking you'll roll your bags across the street to Royal Caribbean or Celebrity! Day-stop ships (and Virgin Voyages) use Old San Juan Piers 1–4 right opposite Sheraton Old San Juan — BUT nearly all Royal Caribbean, Celebrity, Norwegian, and Princess cruises starting/ending in San Juan use Pan American Pier I &amp; II across the bay channel on Isla Grande! For Pan American Pier, stay 3 minutes away at Sheraton Puerto Rico Resort &amp; Casino or Aloft San Juan (Distrito T-Mobile), or 6 minutes away on the beach at Caribe Hilton!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Tokyo Disney Resort &amp; Fantasy Springs • Monorail Loop</span></td>
+      <td><a href="https://walkablestays.com/guides/tokyo-disneyland-disneysea-fantasy-springs-monorail-hotel-decoder"><strong>Tokyo Disneyland &amp; DisneySea Monorail Hotel Guide (Happy Entry &amp; Airport Bus)</strong></a></td>
+      <td>Quick Answer: Never stay in central Tokyo and fight 7:15 AM rush-hour Keiyo Line transfers at Tokyo Station (a 15-minute internal underground hike!) for Tokyo DisneySea! Stay directly on the Disney Resort Line Monorail at Bayside Station: Hilton Tokyo Bay, Sheraton Grande Tokyo Bay, and Grand Nikko Tokyo Bay Maihama offer spacious 4-bed family rooms at half the price of Disney-owned hotels, direct Haneda &amp; Narita Airport Limousine Buses to the lobby door, AND free luggage delivery from the Maihama Station Welcome Center!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Universal Studios Japan (USJ Osaka) • 7:00 AM Rope Drop</span></td>
+      <td><a href="https://walkablestays.com/guides/universal-studios-japan-osaka-rope-drop-citywalk-hotel-guide"><strong>Closest Hotels to Universal Studios Japan (USJ) Gates for 7 AM Rope Drop</strong></a></td>
+      <td>Quick Answer: Universal Studios Japan routinely opens turnstiles at 7:15 AM–7:30 AM even when the calendar says 8:30 AM or 9:00 AM! Sleeping in Namba or Umeda means fighting three commuter trains at 6:20 AM, whereas sleeping on pedestrian-only Universal CityWalk puts you at the gates in 60 seconds: The Park Front Hotel sits #1 directly facing the USJ arches, Oriental Hotel Universal City &amp; Singulari Hotel (with rooftop river-view onsen!) link straight to JR Universal City Station, and Hotel Universal Port offers oversized 4-bed family wet-rooms + direct KIX Airport Limousine Bus!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Disneyland Paris &amp; CDG 9-Min TGV • Flat Walk vs. Val d'Europe</span></td>
+      <td><a href="https://walkablestays.com/guides/disneyland-paris-marne-la-vallee-chessy-tgv-val-d-europe-hotel-guide"><strong>Disneyland Paris Walkable Hotels From Chessy TGV &amp; The 2-Min Val d'Europe RER Trick</strong></a></td>
+      <td>Quick Answer: First, skip 60-minute CDG shuttle coaches — high-speed TGV trains rocket from CDG Terminal 2 straight into Marne-la-Vallée Chessy (literally 100 meters outside Disneyland gates!) in 9 minutes! Once there, avoid evening yellow-bus crushes with strollers by either walking flat: Disneyland Hotel (forms the park entrance gate!) or Disney Hotel New York - The Art of Marvel (8-min flat walk through Disney Village) — OR save 50% by riding RER A 1 single stop (2 minutes!) to Val d'Europe (Relais Spa or Hôtel l'Elysée right outside the station lift!).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Canada Academic Medical Core • Toronto University Ave</span></td>
+      <td><a href="https://walkablestays.com/guides/toronto-hospital-row-uhn-sickkids-princess-margaret-patient-hotel-guide"><strong>Hotels Near Toronto General, SickKids, Mount Sinai &amp; Princess Margaret (Hospital Row)</strong></a></td>
+      <td>Quick Answer: Four of Canada's premier referral hospitals — Toronto General (UHN), Princess Margaret Cancer Centre, Mount Sinai, and The Hospital for Sick Children (SickKids) — cluster within two flat blocks at University Ave &amp; Gerrard/College! DoubleTree by Hilton Toronto Downtown (108 Chestnut St) and Chelsea Hotel Toronto (33 Gerrard St W) sit just 4 minutes flat on foot with 1-bedroom kitchenette suites and dedicated hospital patient/family rate programs.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Cleveland Clinic Main Campus • Skyway &amp; All-Suite Stays</span></td>
+      <td><a href="https://walkablestays.com/guides/cleveland-clinic-intercontinental-walkway-patient-shuttle-suite-guide"><strong>Hotels Connected to Cleveland Clinic Main Campus (Skyway &amp; Patient Suites)</strong></a></td>
+      <td>Quick Answer: Never book a Downtown Cleveland hotel 4 miles west for an early-morning cardiac or surgical procedure at Cleveland Clinic Main Campus (9500 Euclid Ave)! Three purpose-built hotels sit physically ON the Cleveland Clinic campus: InterContinental Cleveland connects via enclosed climate-controlled skyway straight to the Sydell &amp; Arnold Miller Family Pavilion (Heart Institute) and Crile Building; InterContinental Suites Hotel Cleveland sits 1 block away on Carnegie Ave exclusively for suite recovery; and Holiday Inn Cleveland Clinic sits directly on Euclid Ave!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Mayo Clinic Rochester MN • Heated Underground 'Subway'</span></td>
+      <td><a href="https://walkablestays.com/guides/mayo-clinic-rochester-kahler-subway-tunnel-wheelchair-hotel-decoder"><strong>Mayo Clinic Rochester Heated 'Subway' Tunnel &amp; Skyway Connected Hotel Map</strong></a></td>
+      <td>Quick Answer: First-time Mayo Clinic patients are often confused by signs for 'The Subway' — in Rochester, MN, The Subway is a carpeted, climate-controlled, wheelchair-accessible UNDERGROUND WALKING CONCOURSE linking hotels straight into the Gonda, Mayo, Charlton, and Hilton lab buildings without ever touching -20°F snow! Closest zero-coat connections: The Kahler Grand Hotel &amp; Kahler Inn &amp; Suites (literally directly across/under 1st Ave from Gonda &amp; Charlton!), Rochester Marriott Mayo Clinic Area, Hilton Rochester Mayo Clinic Area, and Towers at Kahler Grand.</td>
+    </tr>
+<tr>
+      <td><span class="badge">Amalfi Coast Zero-Stair Luxury • Positano, Amalfi &amp; Ravello</span></td>
+      <td><a href="https://walkablestays.com/guides/amalfi-coast-positano-ravello-cliff-elevator-road-access-luxury-guide"><strong>Positano &amp; Amalfi Coast Luxury Hotels With Road Drop-Off &amp; Rock Cliff Elevators</strong></a></td>
+      <td>Quick Answer: Never book an Amalfi Coast villa or boutique without checking two things: (1) can your private Mercedes sedan pull directly up to the lobby door, and (2) is there an elevator down to the sea? Verified zero-arrival-stair icons: in Positano, Le Sirenuse, Hotel Marincanto, and Il San Pietro di Positano (which ALSO features a private elevator carved inside solid cliff rock straight down to its private sea cove!); in Amalfi, Hotel Santa Caterina and Borgo Santandrea both pair direct road-level car drop-offs with rock-carved cliff elevators straight down to private beach clubs!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Santorini Caldera Without Stairs • Oia, Imerovigli &amp; Fira</span></td>
+      <td><a href="https://walkablestays.com/guides/santorini-oia-fira-imenovigli-zero-stair-caldera-hotel-decoder"><strong>Santorini Caldera Luxury Hotels With Low/Zero Stairs &amp; Direct Car Drop-Off</strong></a></td>
+      <td>Quick Answer: Because Santorini's whitewashed cave suites hang vertically down a sheer volcanic crater rim, 85% of caldera hotels have NO elevators and require climbing 80 to 250 steep steps in blazing Aegean heat every time you leave for dinner! Rare low-stair / elevator caldera exceptions: Katikies Garden Santorini &amp; Athina Luxury Suites (elevator/ridge access in Fira), Canaves Epitome &amp; Santo Pure Oia Suites (dead-flat level resort grounds on Oia's sunset headland!), and Grace Hotel / Cavo Tagoo (direct car pull-up right at the top ridge in Imerovigli!).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Croatia Zero-Stair Old Town • Dubrovnik Pile &amp; Ploče Gates</span></td>
+      <td><a href="https://walkablestays.com/guides/dubrovnik-old-town-pile-ploce-gate-zero-stair-cruise-hotel-guide"><strong>Dubrovnik Hotels Without 150 Old Town Stairs: Pile Gate, Ploce Gate &amp; Gruz Cruise Port</strong></a></td>
+      <td>Quick Answer: Never book an Airbnb or guesthouse on the northern hillside lanes inside Dubrovnik's Old Town walls with heavy bags — wheeled cars are banned inside the walls and narrow stone alleys climb 100 to 200 steps up toward the city wall! Instead, book a direct taxi-door 5-star icon 100–300 meters OUTSIDE the level gates: Hilton Imperial Dubrovnik (2-minute gentle slope to Pile Gate) or Hotel Excelsior Dubrovnik / Villa Orsula (5-minute level scenic walk into Ploče Gate with cliff elevators straight into the Adriatic!).</td>
+    </tr>
+<tr>
+      <td><span class="badge">Portugal Flat-Walk Luxury • Lisbon Baixa vs. Alfama Hills</span></td>
+      <td><a href="https://walkablestays.com/guides/lisbon-flat-baixa-chiado-elevator-hotels-avoid-alfama-hills"><strong>Flat-Walk Lisbon Hotels (Avoid Slippery Alfama &amp; Bairro Alto Cobblestone Hills)</strong></a></td>
+      <td>Quick Answer: Lisbon's mosaic limestone sidewalks ('calçada portuguesa') become dangerously slippery in drizzle on the steep 18% slopes of Alfama, Graça, and Bairro Alto — where narrow alleys also block Uber pickups! For 100% dead-flat walking to cafés, Rossio train station (Sintra trains), and the Tagus riverfront, book strictly on the flat valley floor of Baixa &amp; lower Avenida da Liberdade (Corpo Santo Lisbon Historical Hotel, Pousada de Lisboa at Praça do Comércio, Altis Avenida, or Valverde Lisboa) — and use Lisbon's free hidden indoor department-store &amp; Metro elevators to reach Chiado!</td>
+    </tr>
+<tr>
+      <td><span class="badge">Colorado Heated-Street Ski Logistics • Vail Gondola One</span></td>
+      <td><a href="https://walkablestays.com/guides/vail-gondola-one-lionshead-true-ski-boot-yard-count-hotel-guide"><strong>True Ski-In Ski-Out Vail Hotels: Exact Heated-Walkway Yards to Gondola One &amp; Lionshead</strong></a></td>
+      <td>Quick Answer: Clomping 500 yards across unheated parking lots in stiff alpine ski boots with kids' poles is miserable — and dozens of 'Vail Village area' hotels actually sit north of I-70 requiring shuttle buses! For true zero-bus, heated-pavement morning step-on access: at Vail Village Gondola One, The Sebastián/Four Seasons (private ski concierge right at the base!) and Lodge at Vail sit 30–80 yards on heated pavers from Gondola One; at Lionshead (best for ski school!), The Arrabelle at Vail Square and The Hythe ski-valet sit steps from Eagle Bahn Gondola!</td>
+    </tr>
+<tr>
+      <td><span class="badge">London Docklands Expo Logistics • ExCeL &amp; Elizabeth Line</span></td>
+      <td><a href="https://walkablestays.com/guides/excel-london-custom-house-elizabeth-line-canary-wharf-exhibitor-hotels"><strong>ExCeL London Connected Hotels &amp; The 3-Minute Canary Wharf Elizabeth Line Strategy</strong></a></td>
+      <td>Quick Answer: Forget outdated travel blogs telling you to take the slow DLR from Bank to ExCeL London — the high-speed, step-free Elizabeth Line drops directly into Custom House for ExCeL (3 minutes from Canary Wharf, 10 minutes from Liverpool Street, 20 minutes from Paddington, and direct from Heathrow!). Stay physically attached to ExCeL (Aloft London Excel, Novotel London Excel, Crowne Plaza Docklands, or Sunborn Yacht Hotel), OR stay 1 Elizabeth Line stop (3 minutes!) away in Canary Wharf surrounded by 60+ restaurants!</td>
+    </tr>
+<tr>
+      <td><span class="badge">UK Q1 Major Events • Cheltenham, NEC Birmingham &amp; 180 Strand</span></td>
+      <td><a href="https://walkablestays.com/guides/cheltenham-festival-nec-birmingham-london-fashion-week-uk-event-hotels"><strong>UK Spring Major Events Hotel Guide: Cheltenham Festival, NEC Birmingham &amp; 180 Strand</strong></a></td>
+      <td>Quick Answer: At Cheltenham Festival (March), Evesham Road locks solid 2 hours before the first race — either book Ellenborough Park (which operates a private boot-room lane onto the racecourse!) or anchor beside The Promenade official shuttle stop (Queens Hotel &amp; Malmaison Cheltenham). At NEC Birmingham (Crufts &amp; Spring Fair), never commute up the M42 at 8:30 AM — walk 2–5 minutes lakeside inside the NEC campus from The Genting Hotel, Hilton Birmingham Metropole, Crowne Plaza NEC, or Moxy NEC (steps from Birmingham International Rail &amp; BHX Air-Rail Link!).</td>
+    </tr></tbody>
+    </table>
+
+    <h2>2. Verified In-Terminal Airport, Underground City &amp; Zero-Shuttle Hotel Matrices</h2>
+    <section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels">Singapore Changi Airport (T1, T2, T3 &amp; Jewel) — Indoor-Connected Terminal Hotels Without Shuttle Buses &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Jewel Changi Airport &amp; Terminal 1 / 2 / 3 Landside Linkbridges</strong> (Singapore) · <a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels#hotel-crowne-plaza-changi-airport-an-ihg-hotel-1"><strong>Crowne Plaza Changi Airport, an IHG Hotel</strong></a><div class="sub">75 Airport Blvd (Physically Connected Indoors to Terminal 3 &amp; Jewel!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Jewel Changi Airport &amp; Terminal 1 / 2 / 3 Landside Linkbridges</strong></td>
+          <td>Voted World's Best Airport Hotel — roll your trolley 2 minutes indoors from Changi T3 Arrival/Departure Hall or Jewel without stepping into tropical heat.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels#hotel-yotelair-singapore-changi-airport-2"><strong>YOTELAIR Singapore Changi Airport</strong></a><div class="sub">78 Airport Blvd, #04-280 (Inside Jewel Changi Airport Level 4!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Jewel Changi Airport &amp; Terminal 1 / 2 / 3 Landside Linkbridges</strong></td>
+          <td>Located physically inside Jewel Changi Level 4 overlooking the Rain Vortex periphery — connected via air-conditioned linkbridges to T1 (direct), T2, and T3.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels#hotel-aerotel-singapore-transit-hotel-in-termi-3"><strong>Aerotel Singapore - Transit Hotel in Terminal 1</strong></a><div class="sub">Terminal 1 Level 3 (Airside Departure Transit Hall Near Gate D41)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Jewel Changi Airport &amp; Terminal 1 / 2 / 3 Landside Linkbridges</strong></td>
+          <td>Airside transit hotel (DO NOT clear immigration or collect checked bags!) featuring the world's only outdoor runway-view swimming pool inside a terminal.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels#hotel-dorsett-changi-city-singapore-4"><strong>Dorsett Changi City Singapore</strong></a><div class="sub">3 Changi Business Park Central 1 (1 Direct MRT Stop From Changi T2/T3!)</div></td>
+          <td class="mono">7 min</td>
+          <td><strong>7 min direct rail/transfer to Jewel Changi Airport &amp; Terminal 1 / 2 / 3 Landside Linkbridges</strong></td>
+          <td>Smart spacious full-suite alternative 1 direct stop (4 minutes) on the Changi Airport MRT branch at Expo Station when terminal rooms sell out.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels">Paris Charles de Gaulle (CDG) — Terminal 2 TGV-Inside &amp; Free 24/7 CDGVAL Rail-Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>CDG Terminal 2 TGV Station &amp; Free CDGVAL Automated Rail</strong> (Paris, France) · <a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels#hotel-sheraton-paris-charles-de-gaulle-airport-1"><strong>Sheraton Paris Charles de Gaulle Airport Hotel</strong></a><div class="sub">Built Physically Inside CDG Terminal 2 (Directly Above TGV/RER B Station!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to CDG Terminal 2 TGV Station &amp; Free CDGVAL Automated Rail</strong></td>
+          <td>Zero train or shuttle needed for Terminal 2C/2D/2E/2F or morning TGV high-speed trains — take the terminal elevator straight from check-in desks to your soundproofed room!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels#hotel-pullman-paris-roissy-cdg-airport-2"><strong>Pullman Paris Roissy CDG Airport</strong></a><div class="sub">3 Bis Rue de la Haye, Roissypôle (2-Min Covered Walk From Free CDGVAL Stop!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min direct rail/transfer to CDG Terminal 2 TGV Station &amp; Free CDGVAL Automated Rail</strong></td>
+          <td>Exit the free 4-minute CDGVAL monorail at Terminal 3 / Roissypôle and roll 150 meters on flat covered walkways into a 5-star-caliber indoor pool &amp; sauna oasis.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels#hotel-hilton-paris-charles-de-gaulle-airport-3"><strong>Hilton Paris Charles de Gaulle Airport</strong></a><div class="sub">Roissypôle Rue de Rome (3-Min Flat Walk From Free CDGVAL Terminal 3 Stop)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min direct rail/transfer to CDG Terminal 2 TGV Station &amp; Free CDGVAL Automated Rail</strong></td>
+          <td>Oversized skylit atrium rooms steps from Roissypôle CDGVAL &amp; RER B station — completely bypasses unreliable off-airport shuttle vans.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/charles-de-gaulle-cdg-terminal-2-tgv-cdgval-connected-hotels#hotel-citizenm-paris-charles-de-gaulle-airport-4"><strong>citizenM Paris Charles de Gaulle Airport</strong></a><div class="sub">7 Rue de Rome, Roissypôle (3-Min Covered Walk From Free CDGVAL)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min direct rail/transfer to CDG Terminal 2 TGV Station &amp; Free CDGVAL Automated Rail</strong></td>
+          <td>XL king beds and blackout blinds 3 minutes on level pavement from the free CDGVAL Terminal 3 / Roissypôle station.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels">Frankfurt Airport (FRA Terminal 1 &amp; ICE Fernbahnhof) — Direct Indoor Skywalk Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Frankfurt Airport Terminal 1 &amp; Long-Distance ICE Train Station (The Squaire)</strong> (Frankfurt, Germany) · <a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels#hotel-frankfurt-airport-marriott-hotel-1"><strong>Frankfurt Airport Marriott Hotel</strong></a><div class="sub">Hugo-Eckener-Ring 15 (Indoor Covered Skybridge Straight to Terminal 1!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Frankfurt Airport Terminal 1 &amp; Long-Distance ICE Train Station (The Squaire)</strong></td>
+          <td>Push your airport luggage trolley 2 minutes across the enclosed skybridge from Terminal 1 Departures straight to reception!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels#hotel-sheraton-frankfurt-airport-hotel-confere-2"><strong>Sheraton Frankfurt Airport Hotel &amp; Conference Center</strong></a><div class="sub">Hugo-Eckener-Ring 15 (Attached Directly to Terminal 1 Skybridge)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Frankfurt Airport Terminal 1 &amp; Long-Distance ICE Train Station (The Squaire)</strong></td>
+          <td>Shares the direct Terminal 1 Concourse A/B pedestrian bridge and leads indoors onward to the ICE Fernbahnhof.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels#hotel-hilton-frankfurt-airport-3"><strong>Hilton Frankfurt Airport</strong></a><div class="sub">The Squaire Am Flughafen (Directly Atop Frankfurt Airport ICE High-Speed Station!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Frankfurt Airport Terminal 1 &amp; Long-Distance ICE Train Station (The Squaire)</strong></td>
+          <td>Built physically above the ICE bullet-train platforms inside The Squaire and linked by covered moving walkways to Terminal 1.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/frankfurt-airport-terminal-1-squaire-ice-connected-hotels#hotel-hilton-garden-inn-frankfurt-airport-4"><strong>Hilton Garden Inn Frankfurt Airport</strong></a><div class="sub">The Squaire Am Flughafen (Inside The Squaire Atop ICE Fernbahnhof)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Frankfurt Airport Terminal 1 &amp; Long-Distance ICE Train Station (The Squaire)</strong></td>
+          <td>Same zero-rain indoor Squaire location above ICE rail and connected to Terminal 1 at smart mid-tier corporate rates.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels">Zurich Airport (The Circle / T1-T2) &amp; Munich Airport (MAC Forum) — True In-Terminal Walkway Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Zurich Airport Check-In 1/2 &amp; The Circle Underground Concourse</strong> (Zurich, Switzerland) · <a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels#hotel-radisson-blu-hotel-zurich-airport-1"><strong>Radisson Blu Hotel, Zurich Airport</strong></a><div class="sub">Flughafenstrasse (Directly Connected Indoors to ZRH Check-In 1/2 &amp; Rail!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Zurich Airport Check-In 1/2 &amp; The Circle Underground Concourse</strong></td>
+          <td>Famous 16-meter glass wine-tower atrium literally 60 seconds indoors from Zurich Airport Check-In and SBB underground platforms.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels#hotel-hyatt-regency-zurich-airport-the-circle-2"><strong>Hyatt Regency Zurich Airport The Circle</strong></a><div class="sub">The Circle 41 (3-Min Covered Walkway From ZRH Terminals &amp; SBB Rail)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Zurich Airport Check-In 1/2 &amp; The Circle Underground Concourse</strong></td>
+          <td>5-star Swiss luxury built into Zurich Airport's architectural 'The Circle' complex — push airport luggage carts straight to reception under cover!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels#hotel-hyatt-place-zurich-airport-the-circle-3"><strong>Hyatt Place Zurich Airport The Circle</strong></a><div class="sub">The Circle 45 (3-Min Covered Airport Walkway)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Zurich Airport Check-In 1/2 &amp; The Circle Underground Concourse</strong></td>
+          <td>Family sofa-bed layouts inside The Circle connected 100% under cover to Zurich Airport terminals.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/zurich-kloten-munich-airport-terminal-walkway-hotels#hotel-capsule-hotel-alpine-garden-zurich-airpo-4"><strong>Capsule Hotel Alpine Garden Zurich Airport</strong></a><div class="sub">Directly Opposite ZRH Check-In 1 (60 Seconds Indoors!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Zurich Airport Check-In 1/2 &amp; The Circle Underground Concourse</strong></td>
+          <td>Swiss-engineered private cabin pods inside the airport landside complex for ultra-early 6:00 AM departures.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels">London Gatwick (North/South), Stansted &amp; Manchester Airport — True Covered-Walkway Terminal Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>London Gatwick South &amp; North Terminal Covered Walkways</strong> (London, United Kingdom) · <a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels#hotel-sofitel-london-gatwick-1"><strong>Sofitel London Gatwick</strong></a><div class="sub">North Terminal (Connected Directly via Indoor Covered Skybridge to North Terminal!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to London Gatwick South &amp; North Terminal Covered Walkways</strong></td>
+          <td>Walk 2 minutes through an enclosed glass walkway straight into Gatwick North Terminal check-in (or ride the free 2-min monorail to South Terminal!).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels#hotel-hilton-london-gatwick-airport-2"><strong>Hilton London Gatwick Airport</strong></a><div class="sub">South Terminal (Connected via Covered Walkway to South Terminal &amp; Rail Station!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to London Gatwick South &amp; North Terminal Covered Walkways</strong></td>
+          <td>Step off Gatwick Express / Thameslink at South Terminal and walk 3 minutes under cover straight to reception — zero paid shuttle buses!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels#hotel-hampton-by-hilton-london-gatwick-airport-3"><strong>Hampton by Hilton London Gatwick Airport</strong></a><div class="sub">Longbridge House, North Terminal (Attached Directly Inside North Terminal!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to London Gatwick South &amp; North Terminal Covered Walkways</strong></td>
+          <td>Walk indoors straight into North Terminal departures with complimentary hot breakfast starting early for 6:30 AM flights.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/london-gatwick-stansted-manchester-terminal-skybridge-hotels#hotel-courtyard-by-marriott-london-gatwick-air-4"><strong>Courtyard by Marriott London Gatwick Airport</strong></a><div class="sub"> Buckingham Gate, South Terminal Perimeter (8-Min Walk / Quick Hop)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min indoor/flat walk to London Gatwick South &amp; North Terminal Covered Walkways</strong></td>
+          <td>Quiet soundproofed alternative right outside South Terminal perimeter when terminal-attached rooms fill.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels">Toronto Pearson (YYZ Terminal 3 / Link Train) &amp; Vancouver Airport (YVR) — In-Terminal Zero-Shuttle Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Toronto Pearson Terminal 3 Skywalk &amp; Free Terminal Link Train to T1</strong> (Toronto, Canada) · <a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels#hotel-sheraton-gateway-hotel-in-toronto-intern-1"><strong>Sheraton Gateway Hotel in Toronto International Airport</strong></a><div class="sub">Terminal 3 (Connected via Enclosed Climate Skybridge to T3 &amp; T1 Link Train!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Toronto Pearson Terminal 3 Skywalk &amp; Free Terminal Link Train to T1</strong></td>
+          <td>The ONLY hotel attached directly to a Toronto Pearson terminal — roll your cart indoors across the skybridge to Terminal 3 or ride the free 90-second Link Train to Terminal 1!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels#hotel-alt-hotel-toronto-airport-2"><strong>Alt Hotel Toronto Airport</strong></a><div class="sub">6080 Viscount Rd (Directly Attached to Free Pearson Terminal Link Viscount Stop!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min direct rail/transfer to Toronto Pearson Terminal 3 Skywalk &amp; Free Terminal Link Train to T1</strong></td>
+          <td>Zero cold shuttle van wait — ride Pearson's free 24/7 heated Terminal Link monorail from T1 or T3 straight to Viscount Station at the hotel front door!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels#hotel-hilton-toronto-airport-hotel-suites-3"><strong>Hilton Toronto Airport Hotel &amp; Suites</strong></a><div class="sub">5875 Airport Rd (Directly Across From Pearson Perimeter)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Toronto Pearson Terminal 3 Skywalk &amp; Free Terminal Link Train to T1</strong></td>
+          <td>Spacious family two-room suites 5 minutes from T1/T3 with dedicated 24/7 airport shuttle loop.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-pearson-up-express-vancouver-yvr-skytrain-terminal-hotels#hotel-the-westin-toronto-airport-4"><strong>The Westin Toronto Airport</strong></a><div class="sub">950 Dixon Rd, Pearson Airport Strip</div></td>
+          <td class="mono">7 min</td>
+          <td><strong>7 min direct rail/transfer to Toronto Pearson Terminal 3 Skywalk &amp; Free Terminal Link Train to T1</strong></td>
+          <td>Heavenly Bed soundproofed recovery rooms along Dixon Road minutes from Pearson terminals.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels">Orlando International Airport (MCO Terminals A/B &amp; Brightline C) — True In-Terminal &amp; 5-Min Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Orlando International Airport (MCO Main Terminal Atrium &amp; Terminal Link to C)</strong> (Orlando, FL) · <a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels#hotel-hyatt-regency-orlando-international-airp-1"><strong>Hyatt Regency Orlando International Airport</strong></a><div class="sub">9300 Jeff Fuqua Blvd (Built Physically Inside MCO Main Terminal A/B Atrium!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Orlando International Airport (MCO Main Terminal Atrium &amp; Terminal Link to C)</strong></td>
+          <td>Take the atrium elevator downstairs directly to MCO TSA checkpoints, baggage claim, Port Canaveral cruise coaches, or the free indoor tram to Terminal C &amp; Brightline!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels#hotel-marriott-orlando-airport-lakeside-2"><strong>Marriott Orlando Airport Lakeside</strong></a><div class="sub">7499 Augusta National Dr (4-Min Shuttle North of MCO)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min direct rail/transfer to Orlando International Airport (MCO Main Terminal Atrium &amp; Terminal Link to C)</strong></td>
+          <td>Resort-style lakeside pool oasis 1.5 miles north of MCO terminals with complimentary 24/7 airport shuttle.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels#hotel-renaissance-orlando-airport-hotel-3"><strong>Renaissance Orlando Airport Hotel</strong></a><div class="sub">5445 Forbes Pl (5-Min Shuttle From MCO Terminals A/B/C)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min direct rail/transfer to Orlando International Airport (MCO Main Terminal Atrium &amp; Terminal Link to C)</strong></td>
+          <td>Oversized soundproofed rooms and early-bird breakfast 5 minutes north of Orlando International Airport.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/orlando-mco-dfw-atlanta-denver-in-terminal-airport-hotels#hotel-hyatt-house-orlando-airport-4"><strong>Hyatt House Orlando Airport</strong></a><div class="sub">5374 Avion Park Dr (6-Min MCO Shuttle + Free Breakfast Suites)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Orlando International Airport (MCO Main Terminal Atrium &amp; Terminal Link to C)</strong></td>
+          <td>Pre-cruise family residential suites with complimentary hot breakfast and 24-hour MCO shuttle.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels">Kansai International Airport (KIX Terminal 1 &amp; Aeroplaza) — Direct Indoor Walkway Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Kansai Airport Station Concourse (Links T1, JR Haruka, Nankai Rapi:t &amp; Aeroplaza)</strong> (Osaka, Japan) · <a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels#hotel-hotel-nikko-kansai-airport-1"><strong>Hotel Nikko Kansai Airport</strong></a><div class="sub">1 Senshu-kuko Kita (Built Inside Aeroplaza — 2-Min Covered Walk From KIX T1!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Kansai Airport Station Concourse (Links T1, JR Haruka, Nankai Rapi:t &amp; Aeroplaza)</strong></td>
+          <td>Roll your airport baggage cart 100% under cover across the 2F concourse from KIX Terminal 1 &amp; JR/Nankai train gates straight into reception!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels#hotel-omo-kansai-airport-by-hoshino-resorts-2"><strong>OMO Kansai Airport by Hoshino Resorts</strong></a><div class="sub">1-833 Rinku Orai-kita (Connected Directly by Skywalk to Rinku-Town Station — 1 Stop From KIX!)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Kansai Airport Station Concourse (Links T1, JR Haruka, Nankai Rapi:t &amp; Aeroplaza)</strong></td>
+          <td>1 train stop (5 minutes across the bay bridge) from KIX with a full public onsen bathhouse and covered pedestrian bridge into reception!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels#hotel-star-gate-hotel-kansai-airport-3"><strong>Star Gate Hotel Kansai Airport</strong></a><div class="sub">1 Rinkuoraikita (54-Story Tower Connected Directly to Rinku-Town Station)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Kansai Airport Station Concourse (Links T1, JR Haruka, Nankai Rapi:t &amp; Aeroplaza)</strong></td>
+          <td>Soaring Osaka Bay views connected indoors to Rinku-Town JR/Nankai station plus early-morning complimentary shuttle to KIX T1 &amp; T2.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-kansai-kix-centrair-nagoya-fukuoka-airport-connected-hotels#hotel-odysis-suites-osaka-airport-hotel-4"><strong>Odysis Suites Osaka Airport Hotel</strong></a><div class="sub">Inside Star Gate Tower Floors 15–26 (Connected to Rinku-Town Station, 5-Min Train to KIX)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Kansai Airport Station Concourse (Links T1, JR Haruka, Nankai Rapi:t &amp; Aeroplaza)</strong></td>
+          <td>Newly renovated oversized bay-view rooms 1 rail stop from Kansai Airport Terminal 1.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels">Toronto PATH Underground Network, Union Station (UP Express) &amp; MTCC — Direct Indoor-Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Union Station (UP Airport Express) &amp; Metro Toronto Convention Centre (MTCC)</strong> (Toronto, Canada) · <a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels#hotel-fairmont-royal-york-1"><strong>Fairmont Royal York</strong></a><div class="sub">100 Front St W (Direct Heated Underground Tunnel Into Union Station &amp; PATH!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Union Station (UP Airport Express) &amp; Metro Toronto Convention Centre (MTCC)</strong></td>
+          <td>Step off the 25-minute Pearson UP Express train at Union Station and walk 60 seconds through the heated underground tunnel straight into Fairmont Royal York!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels#hotel-intercontinental-toronto-centre-an-ihg-h-2"><strong>InterContinental Toronto Centre, an IHG Hotel</strong></a><div class="sub">225 Front St W (Physically Attached to MTCC &amp; Indoor SkyWalk to Union Station!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Union Station (UP Airport Express) &amp; Metro Toronto Convention Centre (MTCC)</strong></td>
+          <td>Built directly into the Metro Toronto Convention Centre and linked via the enclosed glass SkyWalk straight to Union Station UP Express!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels#hotel-delta-hotels-by-marriott-toronto-3"><strong>Delta Hotels by Marriott Toronto</strong></a><div class="sub">75 Lower Simcoe St (Connected Directly Indoors to PATH SkyWalk &amp; MTCC South!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Union Station (UP Airport Express) &amp; Metro Toronto Convention Centre (MTCC)</strong></td>
+          <td>Modern glass flagship with floor-to-ceiling CN Tower views linked 100% indoors to Union Station, Scotiabank Arena, and MTCC.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-path-underground-union-station-mtcc-connected-hotels#hotel-sheraton-centre-toronto-hotel-4"><strong>Sheraton Centre Toronto Hotel</strong></a><div class="sub">123 Queen St W (Direct Underground PATH Connection to Financial District &amp; Eaton Centre)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min indoor/flat walk to Union Station (UP Airport Express) &amp; Metro Toronto Convention Centre (MTCC)</strong></td>
+          <td>Sits directly atop the central PATH spine opposite City Hall — walk indoors in January snow from Union Station all the way to your elevator.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels">Montreal Underground City (RESO) &amp; Palais des Congrès — Direct Tunnel-Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Palais des Congrès de Montréal &amp; Gare Centrale RESO Underground Network</strong> (Montreal, Canada) · <a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels#hotel-the-westin-montreal-1"><strong>The Westin Montreal</strong></a><div class="sub">270 Saint-Antoine St W (Direct Heated Underground Link Into Palais des Congrès!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Palais des Congrès de Montréal &amp; Gare Centrale RESO Underground Network</strong></td>
+          <td>Leave winter boots upstairs — take the basement passage directly into Palais des Congrès exhibit halls without stepping outdoors in -15°C snow!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels#hotel-intercontinental-montreal-an-ihg-hotel-2"><strong>InterContinental Montreal, an IHG Hotel</strong></a><div class="sub">360 Saint-Antoine St W (Attached to World Trade Centre &amp; Underground Link to Palais!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Palais des Congrès de Montréal &amp; Gare Centrale RESO Underground Network</strong></td>
+          <td>Connected indoors through the stunning glass-roofed World Trade Centre atrium straight into Palais des Congrès and Square-Victoria Metro.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels#hotel-fairmont-the-queen-elizabeth-3"><strong>Fairmont The Queen Elizabeth</strong></a><div class="sub">900 René-Lévesque Blvd W (Physically Atop Gare Centrale Rail &amp; Core RESO Tunnels!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min indoor/flat walk to Palais des Congrès de Montréal &amp; Gare Centrale RESO Underground Network</strong></td>
+          <td>Step off VIA Rail / Amtrak at Gare Centrale and take the hotel elevator directly into Montreal's flagship luxury landmark.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/montreal-reso-underground-city-palais-des-congres-hotels#hotel-montreal-marriott-chateau-champlain-4"><strong>Montreal Marriott Chateau Champlain</strong></a><div class="sub">1050 Rue de la Gauchetière O (Directly Connected to Bonaventure Metro &amp; RESO)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min indoor/flat walk to Palais des Congrès de Montréal &amp; Gare Centrale RESO Underground Network</strong></td>
+          <td>Direct indoor elevator into Bonaventure Metro, Bell Centre corridor, and 1,000+ RESO shops and restaurants.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels">Minneapolis Convention Center &amp; Downtown — Direct 2nd-Floor Heated Skyway Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Minneapolis Convention Center (MCC Heated Skyway Spine)</strong> (Minneapolis, MN) · <a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels#hotel-hilton-minneapolis-1"><strong>Hilton Minneapolis</strong></a><div class="sub">1001 Marquette Ave (Direct Heated Skyway Straight Into Minneapolis Convention Center!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Minneapolis Convention Center (MCC Heated Skyway Spine)</strong></td>
+          <td>Walk 2 minutes through enclosed heated glass skybridges straight into Minneapolis Convention Center auditoriums in shirt sleeves in January!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels#hotel-hyatt-regency-minneapolis-2"><strong>Hyatt Regency Minneapolis</strong></a><div class="sub">1300 Nicollet Mall (Connected Indoors via Heated Skyway to MCC!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Minneapolis Convention Center (MCC Heated Skyway Spine)</strong></td>
+          <td>Positioned on Nicollet Mall with direct enclosed skyway access into the west concourse of Minneapolis Convention Center.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels#hotel-the-marquette-hotel-curio-collection-by--3"><strong>The Marquette Hotel, Curio Collection by Hilton</strong></a><div class="sub">710 S Marquette Ave (Built Inside IDS Center Crystal Court — Heart of the 4-Way Skyway!)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min indoor/flat walk to Minneapolis Convention Center (MCC Heated Skyway Spine)</strong></td>
+          <td>Located physically inside the iconic IDS Center where all four directions of Minneapolis's 9.5-mile skyway network intersect.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/minneapolis-skyway-convention-center-connected-hotels#hotel-the-royal-sonesta-minneapolis-downtown-4"><strong>The Royal Sonesta Minneapolis Downtown</strong></a><div class="sub">35 S 7th St (Directly Connected to Nicollet/Radisson Skyway Spine)</div></td>
+          <td class="mono">7 min</td>
+          <td><strong>7 min indoor/flat walk to Minneapolis Convention Center (MCC Heated Skyway Spine)</strong></td>
+          <td>Direct 2nd-floor heated skyway access to Target Center, Nicollet Mall dining, and south through IDS to the Convention Center.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels">George R. Brown Convention Center &amp; Downtown Houston Tunnel System — Indoor-Connected Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>George R. Brown Convention Center (GRB) &amp; 6-Mile Air-Conditioned Tunnel Network</strong> (Houston, TX) · <a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels#hotel-marriott-marquis-houston-1"><strong>Marriott Marquis Houston</strong></a><div class="sub">1777 Walker St (Direct Air-Conditioned Skybridge Into GRB North + Texas Lazy River!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to George R. Brown Convention Center (GRB) &amp; 6-Mile Air-Conditioned Tunnel Network</strong></td>
+          <td>Walk 60 seconds through the enclosed skybridge into George R. Brown Hall A/B while enjoying Houston's famous Texas-shaped rooftop lazy river.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels#hotel-hilton-americas-houston-2"><strong>Hilton Americas-Houston</strong></a><div class="sub">1600 Lamar St (Direct Air-Conditioned Skybridge Into GRB South + Toyota Center Corridor!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to George R. Brown Convention Center (GRB) &amp; 6-Mile Air-Conditioned Tunnel Network</strong></td>
+          <td>1,207-room convention powerhouse linked directly by enclosed skybridge into GRB South Concourse — zero 98°F Gulf humidity!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels#hotel-four-seasons-hotel-houston-3"><strong>Four Seasons Hotel Houston</strong></a><div class="sub">1300 Lamar St (3 Blocks Walk to GRB + Direct Access to Houston Center Air-Conditioned Tunnels)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to George R. Brown Convention Center (GRB) &amp; 6-Mile Air-Conditioned Tunnel Network</strong></td>
+          <td>5-star luxury bridging both Discovery Green / GRB and downtown Houston's air-conditioned corporate skywalk/tunnel spine.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/houston-downtown-tunnel-george-r-brown-skybridge-hotels#hotel-hyatt-regency-houston-downtown-4"><strong>Hyatt Regency Houston Downtown</strong></a><div class="sub">1200 Louisiana St (Direct Elevator Drop Into Downtown Houston's 6-Mile Underground Tunnel System!)</div></td>
+          <td class="mono">8 min</td>
+          <td><strong>8 min direct rail/transfer to George R. Brown Convention Center (GRB) &amp; 6-Mile Air-Conditioned Tunnel Network</strong></td>
+          <td>Take the lobby escalator straight down into Houston's air-conditioned subterranean restaurant &amp; energy-corridor tunnel system.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels">Indiana Convention Center &amp; Lucas Oil Stadium — Top Direct-Connected Indoor Skywalk Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Indiana Convention Center (ICC) &amp; Lucas Oil Stadium Enclosed Skywalk</strong> (Indianapolis, IN) · <a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels#hotel-jw-marriott-indianapolis-1"><strong>JW Marriott Indianapolis</strong></a><div class="sub">10 S West St (Direct Enclosed Glass Skywalk Into ICC West Halls!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Indiana Convention Center (ICC) &amp; Lucas Oil Stadium Enclosed Skywalk</strong></td>
+          <td>33-story convention flagship linked directly via enclosed climate-controlled skybridge into the Indiana Convention Center (and indoors onward to Lucas Oil Stadium!).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels#hotel-the-westin-indianapolis-2"><strong>The Westin Indianapolis</strong></a><div class="sub">241 W Washington St (Direct Skybridge Into ICC North Halls)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Indiana Convention Center (ICC) &amp; Lucas Oil Stadium Enclosed Skywalk</strong></td>
+          <td>Cross Maryland Street inside a heated glass skybridge straight into ICC — zero winter coat needed for Gen Con, FDIC, or NFL Combine.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels#hotel-indianapolis-marriott-downtown-3"><strong>Indianapolis Marriott Downtown</strong></a><div class="sub">350 W Maryland St (Direct Enclosed Skywalk Into ICC)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Indiana Convention Center (ICC) &amp; Lucas Oil Stadium Enclosed Skywalk</strong></td>
+          <td>Shares the Marriott Place skywalk nexus directly opposite the Convention Center main rotunda.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/indianapolis-skywalk-convention-center-lucas-oil-hotels#hotel-conrad-indianapolis-4"><strong>Conrad Indianapolis</strong></a><div class="sub">50 W Washington St (Connected Indoors Through Circle Centre Mall Skywalk to ICC!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min indoor/flat walk to Indiana Convention Center (ICC) &amp; Lucas Oil Stadium Enclosed Skywalk</strong></td>
+          <td>5-star luxury suites connected 100% indoors through Artsgarden &amp; Circle Centre skywalks all the way to ICC and Lucas Oil Stadium.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels">Jakarta MRT Bundaran HI (Plaza Indonesia / Grand Indonesia) &amp; SCBD — Direct Mall-Connected Luxury Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Bundaran HI MRT Station (Plaza Indonesia / Grand Indonesia) &amp; Istora Mandiri SCBD</strong> (Jakarta, Indonesia) · <a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels#hotel-grand-hyatt-jakarta-1"><strong>Grand Hyatt Jakarta</strong></a><div class="sub">Jl. M.H. Thamrin Kav. 28-30 (Built Physically Atop Plaza Indonesia at Bundaran HI MRT!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Bundaran HI MRT Station (Plaza Indonesia / Grand Indonesia) &amp; Istora Mandiri SCBD</strong></td>
+          <td>Take your hotel lift straight into Plaza Indonesia dining &amp; luxury boutiques, with Bundaran HI MRT Station right outside to zip south to SCBD in 7 minutes bypassing 60-minute Sudirman gridlock!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels#hotel-hotel-indonesia-kempinski-jakarta-2"><strong>Hotel Indonesia Kempinski Jakarta</strong></a><div class="sub">Jl. M.H. Thamrin No. 1 (Physically Attached to Grand Indonesia Mall &amp; Bundaran HI MRT!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Bundaran HI MRT Station (Plaza Indonesia / Grand Indonesia) &amp; Istora Mandiri SCBD</strong></td>
+          <td>Direct indoor entrance into Grand Indonesia East/West Mall and immediate elevator access to Bundaran HI MRT &amp; Airport Rail Link (BNI City).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels#hotel-the-langham-jakarta-3"><strong>The Langham, Jakarta</strong></a><div class="sub">District 8, SCBD Lot 28 (Physically Connected to District 8 / ASHTA Mall in SCBD!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to Bundaran HI MRT Station (Plaza Indonesia / Grand Indonesia) &amp; Istora Mandiri SCBD</strong></td>
+          <td>Jakarta's highest sky-lobby luxury hotel inside car-controlled SCBD — connected indoors to ASHTA District 8 dining and minutes from Senayan/Istora MRT.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/jakarta-scbd-mrt-thamrin-plaza-indonesia-connected-hotels#hotel-the-st-regis-jakarta-4"><strong>The St. Regis Jakarta</strong></a><div class="sub">Rajawali Place, Kuningan (Adjacent to Setiabudi LRT/MRT Business Triangle)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Bundaran HI MRT Station (Plaza Indonesia / Grand Indonesia) &amp; Istora Mandiri SCBD</strong></td>
+          <td>Ultra-luxury butler suites positioned at the Golden Triangle junction for embassy and Kuningan corporate meetings.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels">Manila NAIA Terminal 3 (Runway Manila Skybridge) &amp; Makati Greenbelt Covered-Walkway Luxury Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Runway Manila (NAIA T3 Air-Conditioned Skybridge) &amp; Ayala Center Makati Elevated Walkway</strong> (Manila, Philippines) · <a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels#hotel-manila-marriott-hotel-at-newport-world-r-1"><strong>Manila Marriott Hotel at Newport World Resorts</strong></a><div class="sub">2 Resorts Drive (5-Min Flat Walk From NAIA Terminal 3 Runway Manila Skybridge!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min indoor/flat walk to Runway Manila (NAIA T3 Air-Conditioned Skybridge) &amp; Ayala Center Makati Elevated Walkway</strong></td>
+          <td>Cross the air-conditioned Runway Manila skybridge from NAIA Terminal 3 Level 4 with luggage trolleys and walk flat inside Newport City straight to 5-star Marriott suites!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels#hotel-hilton-manila-2"><strong>Hilton Manila</strong></a><div class="sub">1 Newport Blvd (Connected Indoors Within Newport World Resorts Near Runway Manila Exit!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to Runway Manila (NAIA T3 Air-Conditioned Skybridge) &amp; Ayala Center Makati Elevated Walkway</strong></td>
+          <td>Resort lagoon pool and oversized rooms 4 minutes from the NAIA T3 Runway Manila pedestrian skybridge.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels#hotel-belmont-hotel-manila-3"><strong>Belmont Hotel Manila</strong></a><div class="sub">Newport Blvd (Closest Hotel — Literally 60 Seconds Outside Runway Manila Skybridge Elevator!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Runway Manila (NAIA T3 Air-Conditioned Skybridge) &amp; Ayala Center Makati Elevated Walkway</strong></td>
+          <td>Step off the Runway Manila elevator from NAIA T3 and walk 50 meters across the pedestrian plaza straight into reception — unbeatable for overnight Manila connections!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/manila-bgc-makati-greenbelt-naia-runway-skybridge-hotels#hotel-makati-shangri-la-manila-4"><strong>Makati Shangri-La, Manila</strong></a><div class="sub">Ayala Ave, Makati (Connected Directly to Dela Rosa / Greenbelt-Glorietta Covered Elevated Walkway!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Runway Manila (NAIA T3 Air-Conditioned Skybridge) &amp; Ayala Center Makati Elevated Walkway</strong></td>
+          <td>Reopened 5-star Makati CBD icon linked to Ayala Center's elevated covered pedestrian skywalk system across Glorietta, Landmark, and Greenbelt.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels">Taipei Xinyi District &amp; Taipei 101 — 2.2-km Covered Elevated Skywalk Connected Luxury Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Taipei 101 / World Trade Center &amp; Xinyi Elevated Pedestrian Skywalk Network</strong> (Taipei, Taiwan) · <a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels#hotel-grand-hyatt-taipei-1"><strong>Grand Hyatt Taipei</strong></a><div class="sub">No. 2 Songshou Rd (Direct Covered Skybridge Into Taipei 101 Mall &amp; World Trade Center!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Taipei 101 / World Trade Center &amp; Xinyi Elevated Pedestrian Skywalk Network</strong></td>
+          <td>Walk 2 minutes across the covered elevated bridge straight into Taipei 101 Mall, Din Tai Fung 101, and Taipei 101/World Trade Center Red Line MRT!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels#hotel-w-taipei-2"><strong>W Taipei</strong></a><div class="sub">10 Zhongxiao East Rd Sec. 5 (Physically Atop Taipei City Hall MRT &amp; Xinyi Skywalk Start!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Taipei 101 / World Trade Center &amp; Xinyi Elevated Pedestrian Skywalk Network</strong></td>
+          <td>Built directly above Taipei City Hall Blue Line MRT &amp; Bus Terminal — step onto the covered Xinyi Skywalk and stroll 100% dry through 8 department stores to Taipei 101!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels#hotel-le-m-ridien-taipei-3"><strong>Le Méridien Taipei</strong></a><div class="sub">No. 38 Songren Rd (Connected to Shin Kong Mitsukoshi &amp; Xinyi Covered Skywalk!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Taipei 101 / World Trade Center &amp; Xinyi Elevated Pedestrian Skywalk Network</strong></td>
+          <td>Spacious art-filled 5-star suites tucked right into the central Shin Kong Mitsukoshi / Breeze Nan Shan covered skywalk grid.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-xinyi-taipei-101-skywalk-nangang-hsr-connected-hotels#hotel-humble-house-taipei-curio-collection-by--4"><strong>Humble House Taipei, Curio Collection by Hilton</strong></a><div class="sub">No. 18 Songgao Rd (Inside Breeze Songgao on the Xinyi Covered Skywalk)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Taipei 101 / World Trade Center &amp; Xinyi Elevated Pedestrian Skywalk Network</strong></td>
+          <td>Heated outdoor rooftop pool framing Taipei 101 with direct indoor elevator access to Xinyi's covered department-store skybridges.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels">JR Osaka Station (Umeda) — Above-Ground Deck &amp; Direct-In-Station Hotels (Skip the Underground Maze) &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>JR Osaka Station Central/Umekita Gates &amp; Airport Limousine Bus Herbis/Shin-Hankyu</strong> (Osaka, Japan) · <a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels#hotel-the-osaka-station-hotel-autograph-collec-1"><strong>THE OSAKA STATION HOTEL, Autograph Collection</strong></a><div class="sub">3-2-2 Umeda (JP Tower Osaka — Direct Covered Bridge From JR Osaka Station West Gate!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to JR Osaka Station Central/Umekita Gates &amp; Airport Limousine Bus Herbis/Shin-Hankyu</strong></td>
+          <td>Osaka's spectacular new 5-star railway-heritage flagship directly linked via level 2F enclosed walkway to JR Osaka Station West Gate &amp; Kansai Haruka platforms!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels#hotel-intercontinental-hotel-osaka-an-ihg-hote-2"><strong>InterContinental Hotel Osaka, an IHG Hotel</strong></a><div class="sub">3-60 Ofuka-cho (Grand Front Osaka — Direct 2F Covered Skydeck From JR Osaka North Gate!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to JR Osaka Station Central/Umekita Gates &amp; Airport Limousine Bus Herbis/Shin-Hankyu</strong></td>
+          <td>Exit JR Osaka Central Concourse onto the 2F North Gate Building plaza and roll completely flat across elevated glass skybridges through Grand Front straight to the 20F lobby lift!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels#hotel-hotel-granvia-osaka-3"><strong>Hotel Granvia Osaka</strong></a><div class="sub">3-1-1 Umeda (Built Physically Inside JR Osaka Station South Gate Building!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to JR Osaka Station Central/Umekita Gates &amp; Airport Limousine Bus Herbis/Shin-Hankyu</strong></td>
+          <td>Zero navigation stress — step out of JR Osaka Central Ticket Gate and walk 30 seconds indoors straight to hotel elevators!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/osaka-umeda-grand-front-underground-shinsaibashi-covered-hotels#hotel-the-waldorf-astoria-osaka-4"><strong>The Waldorf Astoria Osaka</strong></a><div class="sub">Grand Green Osaka Umekita Park (Connected via Elevated Pedestrian Deck to JR Osaka Umekita!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to JR Osaka Station Central/Umekita Gates &amp; Airport Limousine Bus Herbis/Shin-Hankyu</strong></td>
+          <td>Ultra-luxury Umekita Park icon directly accessible from JR Osaka Station's step-free Umekita/West concourse.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels">Nagoya Station Shinkansen &amp; Centrair Airport Express — Twin In-Station Tower Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>JR Nagoya Station Shinkansen Concourse &amp; Meitetsu Centrair µ-SKY Platform</strong> (Nagoya, Japan) · <a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels#hotel-nagoya-marriott-associa-hotel-1"><strong>Nagoya Marriott Associa Hotel</strong></a><div class="sub">1-1-4 Meieki (Physically Atop JR Nagoya Shinkansen Station — Central Concourse Lift!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to JR Nagoya Station Shinkansen Concourse &amp; Meitetsu Centrair µ-SKY Platform</strong></td>
+          <td>Exit Nagoya Shinkansen ticket gates, roll 45 seconds flat down the main concourse, and ride the express lift to the 15th-floor sky lobby — zero rain, zero taxis!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels#hotel-nagoya-jr-gate-tower-hotel-2"><strong>Nagoya JR Gate Tower Hotel</strong></a><div class="sub">1-1-3 Meieki (Built Directly Above JR Nagoya Station Sakura-dori Exit!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to JR Nagoya Station Shinkansen Concourse &amp; Meitetsu Centrair µ-SKY Platform</strong></td>
+          <td>Shares the exact Nagoya Station podium with Bic Camera, Uniqlo, 35+ restaurants on Floors 12–13, and direct indoor elevator down to the Ghibli Park bus terminal!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels#hotel-mitsui-garden-hotel-nagoya-premier-3"><strong>Mitsui Garden Hotel Nagoya Premier</strong></a><div class="sub">4-11-27 Meieki (Symphony Toyota Bldg — Connected via Heated Underground Sun Road Tunnel!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min indoor/flat walk to JR Nagoya Station Shinkansen Concourse &amp; Meitetsu Centrair µ-SKY Platform</strong></td>
+          <td>Connected 100% indoors via Nagoya Station's underground Miyako/Sun Road passage featuring a 18th-floor sky public bath (onsen-style).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/nagoya-station-shinkansen-sakae-underground-connected-hotels#hotel-nikko-style-nagoya-4"><strong>Nikko Style Nagoya</strong></a><div class="sub">5-20-13 Meieki, Yanagibashi (Lifestyle Boutique 8-Min Flat Walk From Nagoya Station)</div></td>
+          <td class="mono">8 min</td>
+          <td><strong>8 min indoor/flat walk to JR Nagoya Station Shinkansen Concourse &amp; Meitetsu Centrair µ-SKY Platform</strong></td>
+          <td>Oversized 30m²+ design rooms on flat pavement between Nagoya Station and historic Yanagibashi Market.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels">Vancouver Canada Place Cruise Terminal &amp; Waterfront SkyTrain — On-Pier Luggage-Transfer Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Canada Place Cruise Ship Terminal (999 Canada Place Baggage Drop &amp; Waterfront SkyTrain)</strong> (Vancouver, Canada) · <a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels#hotel-pan-pacific-vancouver-1"><strong>Pan Pacific Vancouver</strong></a><div class="sub">999 Canada Pl (Built Physically Atop Canada Place Cruise Ship Terminal!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Canada Place Cruise Ship Terminal (999 Canada Place Baggage Drop &amp; Waterfront SkyTrain)</strong></td>
+          <td>Wake up watching your Alaska cruise ship dock literally underneath your window — bellmen pick up tagged trunks from your bedroom and deliver them to your ship stateroom!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels#hotel-fairmont-waterfront-2"><strong>Fairmont Waterfront</strong></a><div class="sub">900 Canada Place Way (60 Seconds Directly Across Crosswalk From Canada Place + Indoor SkyTrain Link!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Canada Place Cruise Ship Terminal (999 Canada Place Baggage Drop &amp; Waterfront SkyTrain)</strong></td>
+          <td>Connected via underground concourse to Waterfront Canada Line SkyTrain (26 min non-stop from YVR Airport!) AND includes bell-desk bag transfer across the street to Canada Place!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels#hotel-fairmont-pacific-rim-3"><strong>Fairmont Pacific Rim</strong></a><div class="sub">1038 Canada Pl (2-Min Flat Harbourfront Walk to Canada Place Cruise Pier)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Canada Place Cruise Ship Terminal (999 Canada Place Baggage Drop &amp; Waterfront SkyTrain)</strong></td>
+          <td>Vancouver's #1 rated contemporary 5-star icon — 200 meters flat along Canada Place Way to cruise check-in.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/vancouver-canada-place-cruise-terminal-skytrain-connected-hotels#hotel-auberge-vancouver-hotel-4"><strong>Auberge Vancouver Hotel</strong></a><div class="sub">837 W Hastings St (3-Min Flat Walk to Both Waterfront SkyTrain &amp; Canada Place)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Canada Place Cruise Ship Terminal (999 Canada Place Baggage Drop &amp; Waterfront SkyTrain)</strong></td>
+          <td>Quiet classical suites with indoor pool just 1.5 flat blocks from Canada Place cruise embarkation.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels">Hong Kong Pre-Cruise Hotel Decoder — Kai Tak Cruise Terminal vs. Ocean Terminal (Harbour City) &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Kai Tak Cruise Terminal (Former Runway Tip) &amp; Ocean Terminal Tsim Sha Tsui</strong> (Hong Kong) · <a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels#hotel-marco-polo-hongkong-hotel-1"><strong>Marco Polo Hongkong Hotel</strong></a><div class="sub">3 Canton Rd, Harbour City (Physically Attached Indoors to Ocean Terminal Cruise Gangway!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Kai Tak Cruise Terminal (Former Runway Tip) &amp; Ocean Terminal Tsim Sha Tsui</strong></td>
+          <td>For ships docking at Ocean Terminal (Silversea, Viking, Azamara, Oceania), your ship literally ties up to this hotel/mall complex — zero taxi, 1-minute indoor walk!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels#hotel-kerry-hotel-hong-kong-2"><strong>Kerry Hotel, Hong Kong</strong></a><div class="sub">38 Hung Luen Rd, Hung Hom Bay (Shangri-La Waterfront Resort — 12-Min Cab Straight to Kai Tak Cruise Terminal!)</div></td>
+          <td class="mono">12 min</td>
+          <td><strong>12 min direct rail/transfer to Kai Tak Cruise Terminal (Former Runway Tip) &amp; Ocean Terminal Tsim Sha Tsui</strong></td>
+          <td>Ideal pre-cruise luxury base for Royal Caribbean / Celebrity mega-ships at Kai Tak Cruise Terminal — expansive harbour infinity pool + spacious motorcoach/taxi port driveway.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels#hotel-dorsett-kai-tak-hong-kong-3"><strong>Dorsett Kai Tak, Hong Kong</strong></a><div class="sub">43 Shing Kai Rd (Closest Full-Service Hotel on the Kai Tak Peninsula — 7-Min Cab to Kai Tak Pier!)</div></td>
+          <td class="mono">7 min</td>
+          <td><strong>7 min direct rail/transfer to Kai Tak Cruise Terminal (Former Runway Tip) &amp; Ocean Terminal Tsim Sha Tsui</strong></td>
+          <td>Shortest morning taxi ride down Shing Fung Road straight to Kai Tak Cruise Terminal baggage drop.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/hong-kong-kai-tak-cruise-terminal-vs-ocean-terminal-hotels#hotel-the-peninsula-hong-kong-4"><strong>The Peninsula Hong Kong</strong></a><div class="sub">Salisbury Rd, Tsim Sha Tsui (3-Min Roll to Ocean Terminal / 15-Min Drive to Kai Tak Pier)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Kai Tak Cruise Terminal (Former Runway Tip) &amp; Ocean Terminal Tsim Sha Tsui</strong></td>
+          <td>World-famous pre-cruise icon with Rolls-Royce / spacious van transfers directly to either Ocean Terminal or Kai Tak Cruise Terminal.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels">Taipei (Keelung) Cruise Port Hotel Guide — Taipei Main Station Direct-Rail vs. Keelung Harbor Stays &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Keelung Port West/East Passenger Terminals &amp; Taipei Main Station Direct TRA Rail</strong> (Taipei, Taiwan) · <a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels#hotel-palais-de-chine-hotel-1"><strong>Palais de Chine Hotel</strong></a><div class="sub">No. 3 Sec. 1 Chengde Rd (Connected Indoors via Q Square to Taipei Main Station &amp; Airport MRT A1!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Keelung Port West/East Passenger Terminals &amp; Taipei Main Station Direct TRA Rail</strong></td>
+          <td>Roll suitcases 100% indoors from Taoyuan Airport MRT into this Michelin-3-star-dining luxury tower, then take an effortless 35-minute door-to-gangway morning cab to Keelung Cruise Pier!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels#hotel-caesar-park-hotel-taipei-2"><strong>Caesar Park Hotel Taipei</strong></a><div class="sub">No. 38 Sec. 1 Zhongxiao W Rd (Direct Underground Elevator Into Taipei Main Station TRA Platforms to Keelung!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Keelung Port West/East Passenger Terminals &amp; Taipei Main Station Direct TRA Rail</strong></td>
+          <td>Direct basement link to Taipei Main Station where direct TRA commuter trains run every 15–20 minutes straight to Keelung Harbor waterfront.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels#hotel-sheraton-grand-taipei-hotel-3"><strong>Sheraton Grand Taipei Hotel</strong></a><div class="sub">No. 12 Sec. 1 Zhongxiao E Rd (1 Stop / 3-Min Cab From Taipei Main Station &amp; Fast Freeway Ramp to Keelung!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min direct rail/transfer to Keelung Port West/East Passenger Terminals &amp; Taipei Main Station Direct TRA Rail</strong></td>
+          <td>Oversized suites and attentive bell desk right beside the Huashan freeway entrance for a smooth 32-minute highway run to Keelung East/West Cruise Terminals.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/taipei-keelung-cruise-port-taipei-station-express-hotels#hotel-evergreen-laurel-hotel-keelung-4"><strong>Evergreen Laurel Hotel Keelung</strong></a><div class="sub">No. 62-1 Zhongzheng Rd, Keelung Harbor (Directly Overlooking Keelung East Cruise Terminal!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Keelung Port West/East Passenger Terminals &amp; Taipei Main Station Direct TRA Rail</strong></td>
+          <td>Prefer waking up right on Keelung Harbor viewing your cruise ship? This is Keelung's #1 full-service harborfront hotel 400 meters from East Passenger Terminal.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels">San Juan Puerto Rico Pre-Cruise Hotel Decoder — Old San Juan Piers 1–4 vs. Pan American Pier &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Pan American Cruise Terminal (Isla Grande Turnaround) &amp; Old San Juan Piers 1–4</strong> (San Juan, PR) · <a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels#hotel-sheraton-puerto-rico-resort-casino-1"><strong>Sheraton Puerto Rico Resort &amp; Casino</strong></a><div class="sub">200 Convention Blvd (Closest Luxury Hotel to Pan American Cruise Pier — 3-Min Cab!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min direct rail/transfer to Pan American Cruise Terminal (Isla Grande Turnaround) &amp; Old San Juan Piers 1–4</strong></td>
+          <td>Overlooks Pan American Pier I &amp; II across the marina at Distrito T-Mobile — 3-minute morning taxi ride straight to Royal Caribbean, Celebrity, and NCL turnaround check-in!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels#hotel-aloft-san-juan-2"><strong>Aloft San Juan</strong></a><div class="sub">250 Convention Blvd, Distrito T-Mobile (3-Min Ride to Pan American Cruise Pier!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min direct rail/transfer to Pan American Cruise Terminal (Isla Grande Turnaround) &amp; Old San Juan Piers 1–4</strong></td>
+          <td>Surrounded by Distrito T-Mobile dining &amp; live music literally at the base of the Isla Grande / Pan American Pier peninsula.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels#hotel-sheraton-old-san-juan-hotel-3"><strong>Sheraton Old San Juan Hotel</strong></a><div class="sub">100 Brumbaugh St (Literally Across the Crosswalk From Old San Juan Cruise Piers 1–4!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Pan American Cruise Terminal (Isla Grande Turnaround) &amp; Old San Juan Piers 1–4</strong></td>
+          <td>For Virgin Voyages &amp; ships embarking at Old San Juan Pier 4, roll your suitcase across one crosswalk straight to the ship (or take an 8-min cab around the bay to Pan American Pier).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/san-juan-puerto-rico-old-san-juan-pier-vs-pan-american-pier-hotels#hotel-caribe-hilton-4"><strong>Caribe Hilton</strong></a><div class="sub">1 San Geronimo St (Private Beach Cove Midpoint — 6 Min to Both Pan American &amp; Old San Juan Piers!)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Pan American Cruise Terminal (Isla Grande Turnaround) &amp; Old San Juan Piers 1–4</strong></td>
+          <td>Resort beach cove &amp; birthplace of the Piña Colada sitting 6 minutes from SJU direction and 6 minutes from BOTH cruise piers!</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels">Tokyo Disneyland &amp; DisneySea (Maihama) — In-Park, Monorail-Connected &amp; Limousine-Bus Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Tokyo DisneySea / Disneyland Gates &amp; Disney Resort Line Monorail Loop</strong> (Urayasu / Tokyo, Japan) · <a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels#hotel-hilton-tokyo-bay-1"><strong>Hilton Tokyo Bay</strong></a><div class="sub">1-8 Maihama (Directly Opposite Bayside Monorail Station — 1 Stop to DisneySea!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Tokyo DisneySea / Disneyland Gates &amp; Disney Resort Line Monorail Loop</strong></td>
+          <td>Official Tokyo Disney Resort Hotel with on-site Lawson 24h convenience store, family bunk-bed rooms, free shuttle/2-min walk to Bayside Monorail, and direct Haneda/Narita Limousine Bus!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels#hotel-sheraton-grande-tokyo-bay-hotel-2"><strong>Sheraton Grande Tokyo Bay Hotel</strong></a><div class="sub">1-9 Maihama (Directly Across From Bayside Monorail Station + Maihama Welcome Center Bag Drop!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Tokyo DisneySea / Disneyland Gates &amp; Disney Resort Line Monorail Loop</strong></td>
+          <td>Drop your suitcases at the Tokyo Disney Resort Welcome Center outside JR Maihama Station for free delivery to your Sheraton room and walk straight into the parks!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels#hotel-grand-nikko-tokyo-bay-maihama-3"><strong>Grand Nikko Tokyo Bay Maihama</strong></a><div class="sub">1-7 Maihama (2-Min Flat Walk to Bayside Monorail Station)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Tokyo DisneySea / Disneyland Gates &amp; Disney Resort Line Monorail Loop</strong></td>
+          <td>Famous 9-story pink atrium with massive Japanese-Western breakfast buffet and direct 1-stop Monorail ride to DisneySea &amp; Fantasy Springs.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/tokyo-disney-resort-monorail-maihama-official-partner-hotels#hotel-tokyo-disneyland-hotel-4"><strong>Tokyo Disneyland Hotel</strong></a><div class="sub">29-1 Maihama (Literally Directly Across From Tokyo Disneyland Turnstiles &amp; Monorail Station!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Tokyo DisneySea / Disneyland Gates &amp; Disney Resort Line Monorail Loop</strong></td>
+          <td>Victorian Disney flagship 60 seconds flat from Tokyo Disneyland gates with 15-minute early 'Happy Entry' park admission.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels">Universal Studios Japan (USJ Osaka) — 1-to-3 Minute Universal CityWalk Official Gate Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Universal Studios Japan Main Arch &amp; JR Universal City Station</strong> (Osaka, Japan) · <a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels#hotel-the-park-front-hotel-at-universal-studio-1"><strong>The Park Front Hotel at Universal Studios Japan</strong></a><div class="sub">6-2-52 Shimaya (60 Seconds Directly Facing Universal Studios Japan Main Gate!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Universal Studios Japan Main Arch &amp; JR Universal City Station</strong></td>
+          <td>The #1 closest hotel to USJ — step out the park-side doors onto flat pavement 60 meters from USJ security for effortless 7:15 AM Super Nintendo World rope-drop!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels#hotel-oriental-hotel-universal-city-2"><strong>Oriental Hotel Universal City</strong></a><div class="sub">6-2-78 Shimaya (Inside Universal CityWalk — 1-Min Flat Walk Between Train &amp; Park!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Universal Studios Japan Main Arch &amp; JR Universal City Station</strong></td>
+          <td>Newly renovated nature-chic rooms directly inside pedestrian-only Universal CityWalk with free luggage lockers before check-in and after checkout.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels#hotel-hotel-universal-port-3"><strong>Hotel Universal Port</strong></a><div class="sub">1-1-111 Sakurajima (3-Min Flat Roll From USJ Gates + Direct KIX Airport Limousine Bus!)</div></td>
+          <td class="mono">3 min</td>
+          <td><strong>3 min indoor/flat walk to Universal Studios Japan Main Arch &amp; JR Universal City Station</strong></td>
+          <td>Beloved by families for spacious 4-bed layouts, separate Japanese tub/shower wet-rooms (crucial after 25,000 theme-park steps!), and Minion lobby decor.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/universal-studios-japan-osaka-citywalk-jr-yumesaki-hotels#hotel-the-singulari-hotel-skyspa-at-universal--4"><strong>The Singulari Hotel &amp; Skyspa at Universal Studios Japan</strong></a><div class="sub">6-2-25 Shimaya (Physically Attached to JR Universal City Station Exit + Rooftop Onsen!)</div></td>
+          <td class="mono">2 min</td>
+          <td><strong>2 min indoor/flat walk to Universal Studios Japan Main Arch &amp; JR Universal City Station</strong></td>
+          <td>Step off the JR Yumesaki train directly into the lobby and soak tired legs in the 14th-floor panoramic open-air Skyspa hot spring!</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels">Disneyland Paris &amp; Marne-la-Vallée Chessy TGV/RER — Zero-Bus Flat Lake-Walk &amp; 1-Stop RER Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>Disneyland Paris Park Gates &amp; Marne-la-Vallée Chessy TGV / Eurostar / RER A Station</strong> (Chessy / Paris, France) · <a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels#hotel-disneyland-hotel-1"><strong>Disneyland Hotel</strong></a><div class="sub">Rue de la Marnière (Forms the Physical Entrance Archway of Disneyland Park — 0m Walk!)</div></td>
+          <td class="mono">1 min</td>
+          <td><strong>1 min indoor/flat walk to Disneyland Paris Park Gates &amp; Marne-la-Vallée Chessy TGV / Eurostar / RER A Station</strong></td>
+          <td>Newly reopened royal 5-star icon sitting directly over the Disneyland Park turnstiles and 150 meters flat from Marne-la-Vallée Chessy TGV / CDG 9-min bullet train!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels#hotel-disney-hotel-new-york-the-art-of-marvel-2"><strong>Disney Hotel New York - The Art of Marvel</strong></a><div class="sub">Avenue René Goscinny (Closest Lake Disney Hotel — 8-Min Flat Walk Through Disney Village!)</div></td>
+          <td class="mono">8 min</td>
+          <td><strong>8 min indoor/flat walk to Disneyland Paris Park Gates &amp; Marne-la-Vallée Chessy TGV / Eurostar / RER A Station</strong></td>
+          <td>Zero shuttle bus needed — roll flat along paved Disney Village straight from Chessy TGV/RER station and use Disney Express station bag drop!</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels#hotel-relais-spa-val-d-europe-3"><strong>Relais Spa Val d'Europe</strong></a><div class="sub">1 Rue des Grands Prés, Chessy (100m From Val d'Europe RER A — 1 Stop / 2 Min to Disney Gates!)</div></td>
+          <td class="mono">5 min</td>
+          <td><strong>5 min direct rail/transfer to Disneyland Paris Park Gates &amp; Marne-la-Vallée Chessy TGV / Eurostar / RER A Station</strong></td>
+          <td>Insider luxury-value secret: oversized family kitchenette suites + indoor spa pool 100 meters from Val d'Europe RER A (a 2-minute 1-stop train straight to Disneyland gates!).</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/disneyland-paris-marne-la-vallee-chessy-tgv-rer-walkable-hotels#hotel-h-tel-l-elys-e-val-d-europe-4"><strong>Hôtel l'Elysée Val d'Europe</strong></a><div class="sub">7 Cours du Danube, Serris (Opposite Val d'Europe Mall &amp; RER A + Free Disney Shuttle)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min direct rail/transfer to Disneyland Paris Park Gates &amp; Marne-la-Vallée Chessy TGV / Eurostar / RER A Station</strong></td>
+          <td>Parisian-style family rooms opposite Val d'Europe bakery/supermarket (stock snacks!) with both 2-minute RER A and free shuttle access to Disney.</td>
+        </tr></tbody>
+      </table>
+    </section>
+<section class="hub-block">
+      <h3><a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels">Toronto Hospital Row (Toronto General, Princess Margaret, Mount Sinai &amp; SickKids) — Walkable &amp; Subway Hotels &rarr;</a></h3>
+      <p class="anchor-meta">Anchor: <strong>University Ave Hospital Row (Queen's Park &amp; St. Patrick Subway Tunnel Axis)</strong> (Toronto, Canada) · <a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels">Interactive Map &amp; Free-Cancel Filter</a></p>
+      <table>
+        <thead><tr><th>Verified Property</th><th>Walk / Link</th><th>Physical Connection</th><th>Micro-Logistics Verdict</th></tr></thead>
+        <tbody><tr>
+          <td><a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels#hotel-doubletree-by-hilton-hotel-toronto-downt-1"><strong>DoubleTree by Hilton Hotel Toronto Downtown</strong></a><div class="sub">108 Chestnut St (4-Min Flat Walk Across Bay/University to SickKids, Mount Sinai &amp; Princess Margaret!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to University Ave Hospital Row (Queen's Park &amp; St. Patrick Subway Tunnel Axis)</strong></td>
+          <td>Quiet Chestnut Street setback just 1.5 blocks east of University Ave Hospital Row featuring 1-bedroom kitchenette suites and indoor heated pool.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels#hotel-chelsea-hotel-toronto-2"><strong>Chelsea Hotel, Toronto</strong></a><div class="sub">33 Gerrard St W (4-Min Flat Walk West Down Gerrard St Straight to Toronto General &amp; SickKids!)</div></td>
+          <td class="mono">4 min</td>
+          <td><strong>4 min indoor/flat walk to University Ave Hospital Row (Queen's Park &amp; St. Patrick Subway Tunnel Axis)</strong></td>
+          <td>Long-time Hospital Row caregiver mainstay straight down Gerrard Street from Toronto General Hospital and SickKids with family kitchen suites.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels#hotel-courtyard-by-marriott-downtown-toronto-3"><strong>Courtyard by Marriott Downtown Toronto</strong></a><div class="sub">475 Yonge St (1 Block From College Subway — 6-Min Flat Walk to Toronto General Hospital)</div></td>
+          <td class="mono">6 min</td>
+          <td><strong>6 min indoor/flat walk to University Ave Hospital Row (Queen's Park &amp; St. Patrick Subway Tunnel Axis)</strong></td>
+          <td>Spacious newly refreshed rooms right near College Street streetcar/subway straight across to Toronto General's Elizabeth St / College wing.</td>
+        </tr>
+<tr>
+          <td><a href="https://walkablestays.com/events/toronto-general-hospital-uhn-mount-sinai-queens-park-subway-hotels#hotel-shangri-la-toronto-4"><strong>Shangri-La Toronto</strong></a><div class="sub">188 University Ave (3 Blocks South Directly Down University Ave + St. Andrew Underground PATH)</div></td>
+          <td class="mono">8 min</td>
+          <td><strong>8 min indoor/flat walk to University Ave Hospital Row (Queen's Park &amp; St. Patrick Subway Tunnel Axis)</strong></td>
+          <td>Serene 5-star sanctuary directly on University Avenue (2 subway stops or 8-minute flat avenue walk to Hospital Row) for quiet caregiver &amp; executive medical consults.</td>
+        </tr></tbody>
+      </table>
+    </section>
+
+    <footer style="margin-top:40px;padding-top:16px;border-top:1px solid #e2e8f0;font-size:0.8rem;color:#64748b;">
+      Maintained by <strong>Francis Lee</strong> (<a href="mailto:concierge@walkablestays.com">concierge@walkablestays.com</a>) · Primary platform: <a href="https://walkablestays.com">https://walkablestays.com</a> · <a href="https://walkablestays.com/sitemap.xml">XML Sitemap (668 URLs)</a>.
+    </footer>
+  </main>
+</body>
+</html>
