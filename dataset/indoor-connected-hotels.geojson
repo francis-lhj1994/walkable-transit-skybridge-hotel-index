@@ -3426,6 +3426,2856 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -73.9968,
+          40.7676
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels",
+        "name": "Manhattan Cruise Terminal (Piers 88 & 90, W 48th–50th St & 12th Ave)",
+        "city": "New York, NY",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9958,
+          40.7646
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels",
+        "anchor_name": "Manhattan Cruise Terminal (Piers 88 & 90, W 48th–50th St & 12th Ave)",
+        "city": "New York, NY",
+        "hotel_name": "Ink 48 Hotel",
+        "address_corridor": "653 11th Ave at W 48th St (1 Avenue Block Flat From Manhattan Cruise Pier 88!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Manhattan Cruise Terminal",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Closest upscale boutique hotel to Manhattan Cruise Terminal Piers 88 & 90 — 4 minutes flat west on W 48th St to the ship drop-off ramp!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels#hotel-ink-48-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9888,
+          40.6934
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels",
+        "anchor_name": "Manhattan Cruise Terminal (Piers 88 & 90, W 48th–50th St & 12th Ave)",
+        "city": "New York, NY",
+        "hotel_name": "New York Marriott at the Brooklyn Bridge",
+        "address_corridor": "333 Adams St, Downtown Brooklyn (10-Min Cab to Brooklyn Red Hook Cruise Terminal!)",
+        "minutes_to_anchor": 10,
+        "connection_type": "10 min direct rail/transfer to Manhattan Cruise Terminal",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Top full-service pre-cruise base for Cunard Queen Mary 2, Princess, and MSC sailings departing Brooklyn Cruise Terminal in Red Hook — bypasses Manhattan bridge bottlenecks.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels#hotel-new-york-marriott-at-the-brooklyn-bridge-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0431,
+          40.7192
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels",
+        "anchor_name": "Manhattan Cruise Terminal (Piers 88 & 90, W 48th–50th St & 12th Ave)",
+        "city": "New York, NY",
+        "hotel_name": "Residence Inn by Marriott Jersey City",
+        "address_corridor": "80 Christopher Columbus Dr, Grove St PATH (15-Min Straight down NJ-440 to Cape Liberty Bayonne!)",
+        "minutes_to_anchor": 15,
+        "connection_type": "15 min direct rail/transfer to Manhattan Cruise Terminal",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Smartest pre-cruise base for Royal Caribbean & Celebrity at Cape Liberty (Bayonne, NJ): sit directly atop Grove St PATH for NYC sightseeing, then ride 15 minutes south to Bayonne with zero interstate bridge/tunnel Uber surcharges!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels#hotel-residence-inn-by-marriott-jersey-city-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1806,
+          40.6899
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels",
+        "anchor_name": "Manhattan Cruise Terminal (Piers 88 & 90, W 48th–50th St & 12th Ave)",
+        "city": "New York, NY",
+        "hotel_name": "Newark Liberty International Airport Marriott",
+        "address_corridor": "1 Hotel Rd (Inside EWR Airport Grounds — 14-Min Cab to Cape Liberty Cruise Port!)",
+        "minutes_to_anchor": 14,
+        "connection_type": "14 min direct rail/transfer to Manhattan Cruise Terminal",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Best late-flight arrival pick for Cape Liberty Bayonne cruises — sleep right inside Newark Airport grounds and take a quick 14-minute morning transfer straight to the Royal Caribbean/Celebrity pier.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nyc-manhattan-pier-88-brooklyn-red-hook-cape-liberty-bayonne-cruise-hotels#hotel-newark-liberty-international-airport-marriot-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2775,
+          33.7469
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels",
+        "name": "World Cruise Center San Pedro (Berths 91–93) & Long Beach Cruise Terminal",
+        "city": "Los Angeles, CA",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2821,
+          33.7388
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels",
+        "anchor_name": "World Cruise Center San Pedro (Berths 91–93) & Long Beach Cruise Terminal",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Crowne Plaza Los Angeles Harbor Hotel, an IHG Hotel",
+        "address_corridor": "601 S Palos Verdes St, Downtown San Pedro (3 Blocks From San Pedro World Cruise Center!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min direct rail/transfer to World Cruise Center San Pedro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "3 blocks from San Pedro Berths 91–93 (Royal Caribbean, Princess, NCL, Disney, Celebrity) with Park-and-Cruise packages and dedicated morning pier shuttle!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels#hotel-crowne-plaza-los-angeles-harbor-hotel-an-ihg-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2818,
+          33.7196
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels",
+        "anchor_name": "World Cruise Center San Pedro (Berths 91–93) & Long Beach Cruise Terminal",
+        "city": "Los Angeles, CA",
+        "hotel_name": "DoubleTree by Hilton San Pedro - Port of Los Angeles",
+        "address_corridor": "2800 Via Cabrillo-Marina, Cabrillo Marina San Pedro (Complimentary San Pedro Pier Shuttle!)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min direct rail/transfer to World Cruise Center San Pedro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Quiet yacht-marina resort setting in San Pedro offering complimentary scheduled shuttle service straight to World Cruise Center Berths 91–93.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels#hotel-doubletree-by-hilton-san-pedro-port-of-los-a-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1989,
+          33.7575
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels",
+        "anchor_name": "World Cruise Center San Pedro (Berths 91–93) & Long Beach Cruise Terminal",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Hotel Maya - a DoubleTree by Hilton Hotel",
+        "address_corridor": "700 Queensway Dr, Long Beach Waterfront (600 Yards Flat Walk to Carnival Long Beach Cruise Dome!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to World Cruise Center San Pedro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Waterfront resort right beside the Carnival Long Beach Cruise Terminal dome — watch your Carnival ship dock from breakfast and roll over in 4 minutes!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels#hotel-hotel-maya-a-doubletree-by-hilton-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1932,
+          33.7642
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels",
+        "anchor_name": "World Cruise Center San Pedro (Berths 91–93) & Long Beach Cruise Terminal",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Hyatt Centric The Pike Long Beach",
+        "address_corridor": "285 Bay St, Long Beach Harbor (5-Min Harbor Hop to Long Beach Carnival Pier & Dining Walkable)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min direct rail/transfer to World Cruise Center San Pedro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Walkable pre-cruise dining & aquarium district base 5 minutes across the Queensway Bridge from Carnival's Long Beach Cruise Terminal.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/los-angeles-san-pedro-world-cruise-center-vs-long-beach-cruise-hotels#hotel-hyatt-centric-the-pike-long-beach-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3148,
+          51.1162
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels",
+        "name": "Dover Western Docks Cruise Terminals 1 & 2",
+        "city": "Dover, United Kingdom",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3156,
+          51.1232
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels",
+        "anchor_name": "Dover Western Docks Cruise Terminals 1 & 2",
+        "city": "Dover, United Kingdom",
+        "hotel_name": "Best Western Plus Dover Marina Hotel & Spa",
+        "address_corridor": "Waterloo Crescent, Dover Seafront (3-Min Cab / Sightline View of Dover Cruise Terminals 1 & 2!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min direct rail/transfer to Dover Western Docks Cruise Terminals 1 & 2",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Wake up on Dover's Victorian seafront looking straight across the harbor at your cruise ship at Western Docks Terminals 1 & 2 — 3-minute morning taxi to luggage drop!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels#hotel-best-western-plus-dover-marina-hotel-spa-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3212,
+          51.1264
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels",
+        "anchor_name": "Dover Western Docks Cruise Terminals 1 & 2",
+        "city": "Dover, United Kingdom",
+        "hotel_name": "Premier Inn Dover Central (Eastern Ferry Terminal) hotel",
+        "address_corridor": "Marine Parade, Dover Waterfront (5-Min Taxi Along Esplanade to Dover Cruise Terminals)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min direct rail/transfer to Dover Western Docks Cruise Terminals 1 & 2",
+        "star_rating": 3,
+        "micro_logistics_verdict": "Reliable, clean seafront value base on Dover Marine Parade with flat elevator access and 5-minute cab transfer to Western Docks cruise check-in.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels#hotel-premier-inn-dover-central-eastern-ferry-term-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2334,
+          51.1428
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels",
+        "anchor_name": "Dover Western Docks Cruise Terminals 1 & 2",
+        "city": "Dover, United Kingdom",
+        "hotel_name": "The Marquis of Alkham",
+        "address_corridor": "Alkham Valley Rd, Dover Downs Countryside (12-Min Scenic Transfer to Dover Cruise Terminal)",
+        "minutes_to_anchor": 12,
+        "connection_type": "12 min direct rail/transfer to Dover Western Docks Cruise Terminals 1 & 2",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Boutique 5-star Kentish gastro-inn tucked into the chalk hills 12 minutes from Dover Western Docks when seafront hotels sell out on 2-ship turnaround Saturdays.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels#hotel-the-marquis-of-alkham-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1258,
+          51.5301
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels",
+        "anchor_name": "Dover Western Docks Cruise Terminals 1 & 2",
+        "city": "Dover, United Kingdom",
+        "hotel_name": "St. Pancras Renaissance Hotel London",
+        "address_corridor": "Euston Rd, London (Direct Indoor Access to 66-Min Southeastern Highspeed Train to Dover Priory!)",
+        "minutes_to_anchor": 70,
+        "connection_type": "70 min direct rail/transfer to Dover Western Docks Cruise Terminals 1 & 2",
+        "star_rating": 5,
+        "micro_logistics_verdict": "The classic 2-night London pre-cruise splurge: roll your bags 60 seconds indoors onto the Southeastern Highspeed platform at St Pancras and reach Dover Priory in 66 minutes flat!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dover-cruise-terminal-tilbury-london-st-pancras-highspeed-rail-hotels#hotel-st-pancras-renaissance-hotel-london-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.8878,
+          61.2214
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels",
+        "name": "Anchorage Historic Depot (Alaska Railroad Coastal Classic & Glacier Discovery)",
+        "city": "Anchorage, AK",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.8918,
+          61.2194
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels",
+        "anchor_name": "Anchorage Historic Depot (Alaska Railroad Coastal Classic & Glacier Discovery)",
+        "city": "Anchorage, AK",
+        "hotel_name": "Hilton Anchorage",
+        "address_corridor": "500 W 3rd Ave (2 Blocks Above Anchorage Historic Alaska Railroad Depot!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Anchorage Historic Depot",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Closest full-service hotel to the Anchorage Alaska Railroad Depot — roll bags 3 minutes down to the 6:45 AM Seward Coastal Classic or 9:45 AM Whittier cruise train (and houses dedicated cruise hospitality desks!).",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels#hotel-hilton-anchorage-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.8998,
+          61.2176
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels",
+        "anchor_name": "Anchorage Historic Depot (Alaska Railroad Coastal Classic & Glacier Discovery)",
+        "city": "Anchorage, AK",
+        "hotel_name": "The Hotel Captain Cook",
+        "address_corridor": "939 W 5th Ave, Downtown Anchorage (Premier Alaska Luxury + Cruise Motorcoach Hub)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min direct rail/transfer to Anchorage Historic Depot",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Anchorage's flagship landmark hotel with Cook Inlet views, three on-site restaurants, and seamless morning transfer staging for both Whittier and Seward cruise departures.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels#hotel-the-hotel-captain-cook-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.8984,
+          61.2156
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels",
+        "anchor_name": "Anchorage Historic Depot (Alaska Railroad Coastal Classic & Glacier Discovery)",
+        "city": "Anchorage, AK",
+        "hotel_name": "Anchorage Marriott Downtown",
+        "address_corridor": "820 W 7th Ave, Downtown Anchorage (6-Min Hop to Alaska Railroad Depot & Egan Center)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min direct rail/transfer to Anchorage Historic Depot",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Modern soundproofed high-rise floors (crucial during Alaska's 20-hour midnight sun!) right beside downtown cruise transfer staging centers.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels#hotel-anchorage-marriott-downtown-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.4392,
+          60.1172
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels",
+        "anchor_name": "Anchorage Historic Depot (Alaska Railroad Coastal Classic & Glacier Discovery)",
+        "city": "Anchorage, AK",
+        "hotel_name": "Harbor 360 Hotel Seward",
+        "address_corridor": "1412 4th Ave, Seward Small Boat Harbor (On-Waterfront Seward Hotel 3 Min From Seward Cruise Ship Terminal!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min direct rail/transfer to Anchorage Historic Depot",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Riding down to Seward 1 day early for a Kenai Fjords glacier boat tour? Step straight off the boat into Harbor 360 with complimentary shuttle to the Seward Cruise Terminal next morning!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anchorage-whittier-seward-alaska-railroad-cruise-transfer-hotels#hotel-harbor-360-hotel-seward-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8832,
+          13.0818
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels",
+        "name": "Laem Chabang International Cruise Terminal (Chonburi / 25 Min North of Pattaya)",
+        "city": "Bangkok, Thailand",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8854,
+          12.9612
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels",
+        "anchor_name": "Laem Chabang International Cruise Terminal (Chonburi / 25 Min North of Pattaya)",
+        "city": "Bangkok, Thailand",
+        "hotel_name": "Cape Dara Resort Pattaya",
+        "address_corridor": "256 Dara Beach, Soi 20 Pattaya-Naklua Rd (North Pattaya — Closest 5★ Resort 22 Min From Laem Chabang Pier!)",
+        "minutes_to_anchor": 22,
+        "connection_type": "22 min direct rail/transfer to Laem Chabang International Cruise Terminal",
+        "star_rating": 5,
+        "micro_logistics_verdict": "North Naklua headland location shaves 25 minutes of Pattaya beach-road traffic off your morning transfer — smooth 22-minute private car straight into Laem Chabang Terminal A1/A2!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels#hotel-cape-dara-resort-pattaya-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8831,
+          12.9348
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels",
+        "anchor_name": "Laem Chabang International Cruise Terminal (Chonburi / 25 Min North of Pattaya)",
+        "city": "Bangkok, Thailand",
+        "hotel_name": "Hilton Pattaya",
+        "address_corridor": "333/101 Moo 9, Central Pattaya Beachfront (Atop Central Festival Mall — 28 Min to Laem Chabang Cruise Port)",
+        "minutes_to_anchor": 28,
+        "connection_type": "28 min direct rail/transfer to Laem Chabang International Cruise Terminal",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Built directly atop Central Pattaya Mall for easy last-minute cruise pharmacy/sunscreen shopping with panoramic Gulf views and fixed-rate hotel limo transfers to Laem Chabang.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels#hotel-hilton-pattaya-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7482,
+          13.6876
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels",
+        "anchor_name": "Laem Chabang International Cruise Terminal (Chonburi / 25 Min North of Pattaya)",
+        "city": "Bangkok, Thailand",
+        "hotel_name": "Hyatt Regency Bangkok Suvarnabhumi Airport",
+        "address_corridor": "999 Suvarnabhumi Airport Hotel Bldg (3-Min Underground Walkway From BKK Arrivals — Direct Motorway 7 Exit!)",
+        "minutes_to_anchor": 75,
+        "connection_type": "75 min direct rail/transfer to Laem Chabang International Cruise Terminal",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Smartest late-flight pick: walk 3 minutes underground from BKK baggage claim to bed, then hop straight onto Motorway 7 east next morning (skipping 90 minutes of downtown Bangkok jams!).",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels#hotel-hyatt-regency-bangkok-suvarnabhumi-airport-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5142,
+          13.7208
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels",
+        "anchor_name": "Laem Chabang International Cruise Terminal (Chonburi / 25 Min North of Pattaya)",
+        "city": "Bangkok, Thailand",
+        "hotel_name": "Shangri-La Bangkok",
+        "address_corridor": "89 Soi Wat Suan Plu, Chao Phraya Riverside (Adjacent to Saphan Taksin BTS & Sirat Expressway Ramp to Motorway 7)",
+        "minutes_to_anchor": 115,
+        "connection_type": "115 min direct rail/transfer to Laem Chabang International Cruise Terminal",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Spending 2–3 nights touring Bangkok temples pre-cruise? Shangri-La's Krung Thep/Shangri-La Wing sits 2 minutes from the Sirat Expressway on-ramp for an early morning private van transfer to Laem Chabang.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/bangkok-suvarnabhumi-laem-chabang-cruise-port-pattaya-transfer-hotels#hotel-shangri-la-bangkok-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1112,
+          49.4858
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels",
+        "name": "Paris Gare Saint-Lazare (Direct 2h12m Nomad Train) & Le Havre Pointe de Floride Cruise Pier",
+        "city": "Paris, France",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1024,
+          49.4882
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels",
+        "anchor_name": "Paris Gare Saint-Lazare (Direct 2h12m Nomad Train) & Le Havre Pointe de Floride Cruise Pier",
+        "city": "Paris, France",
+        "hotel_name": "Hilton Garden Inn Le Havre Centre",
+        "address_corridor": "17 Rue Anfray, Le Havre Seafront (4-Min Taxi to Pointe de Floride Cruise Terminal!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min direct rail/transfer to Paris Gare Saint-Lazare",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Newest modern 4-star seafront hotel in Le Havre overlooking the English Channel approach — 4-minute cab straight across the harbor bridge to Pointe de Floride cruise check-in!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels#hotel-hilton-garden-inn-le-havre-centre-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1038,
+          49.4896
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels",
+        "anchor_name": "Paris Gare Saint-Lazare (Direct 2h12m Nomad Train) & Le Havre Pointe de Floride Cruise Pier",
+        "city": "Paris, France",
+        "hotel_name": "Hôtel & Spa Vent d'Ouest",
+        "address_corridor": "4 Rue de Caligny, Perret UNESCO Quarter Le Havre (4-Min Hop to Cruise Terminal + Nuxe Spa)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min direct rail/transfer to Paris Gare Saint-Lazare",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Charming maritime boutique hotel beside St. Joseph's Church with Nuxe marine spa and effortless 5-minute morning cab to the cruise pier.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels#hotel-h-tel-spa-vent-d-ouest-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1242,
+          49.4922
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels",
+        "anchor_name": "Paris Gare Saint-Lazare (Direct 2h12m Nomad Train) & Le Havre Pointe de Floride Cruise Pier",
+        "city": "Paris, France",
+        "hotel_name": "Novotel Le Havre Centre Gare",
+        "address_corridor": "20 Cours La Fayette (100 Meters Flat Across From Le Havre SNCF Train Station!)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min direct rail/transfer to Paris Gare Saint-Lazare",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Arriving on the evening Nomad train from Paris Saint-Lazare? Roll 100 meters flat out of Le Havre station into reception, then take a 7-minute morning cab to your ship.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels#hotel-novotel-le-havre-centre-gare-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3258,
+          48.8756
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels",
+        "anchor_name": "Paris Gare Saint-Lazare (Direct 2h12m Nomad Train) & Le Havre Pointe de Floride Cruise Pier",
+        "city": "Paris, France",
+        "hotel_name": "Hilton Paris Opera",
+        "address_corridor": "108 Rue Saint-Lazare, 8th Arr. Paris (Physically Adjacent to Gare Saint-Lazare Normandy Train Concourse!)",
+        "minutes_to_anchor": 135,
+        "connection_type": "135 min direct rail/transfer to Paris Gare Saint-Lazare",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Landmark Haussmann palace connected directly at Paris Gare Saint-Lazare — roll bags 90 seconds to the direct 2h12m Le Havre train platform!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-gare-saint-lazare-le-havre-cherbourg-normandy-cruise-rail-hotels#hotel-hilton-paris-opera-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0628,
+          29.9412
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels",
+        "name": "Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "city": "New Orleans, LA",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0628,
+          29.9472
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels",
+        "anchor_name": "Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "city": "New Orleans, LA",
+        "hotel_name": "Hilton New Orleans Riverside",
+        "address_corridor": "2 Poydras St (Physically Connected via Riverwalk Concourse to Julia St Cruise Terminal!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Unbeatable #1 Port NOLA pre-cruise hotel: walk indoors through the attached Riverwalk concourse straight to Julia Street Cruise Terminal (and enjoy Drago's charbroiled oysters downstairs!).",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels#hotel-hilton-new-orleans-riverside-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0645,
+          29.9428
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels",
+        "anchor_name": "Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "city": "New Orleans, LA",
+        "hotel_name": "Omni Riverfront Hotel",
+        "address_corridor": "701 Convention Center Blvd (2 Blocks Flat From Julia St Terminal & 5 Min From Carnival Erato St!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Boutique Warehouse District gem sitting dead-level across Convention Center Blvd from Julia Street Cruise Terminal — away from Bourbon Street midnight noise.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels#hotel-omni-riverfront-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0648,
+          29.9416
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels",
+        "anchor_name": "Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "city": "New Orleans, LA",
+        "hotel_name": "New Orleans Marriott Warehouse Arts District",
+        "address_corridor": "859 Convention Center Blvd (3-Min Flat Walk to Both Julia St & Erato St Cruise Terminals!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Sits directly opposite the cruise terminal corridor between Julia St and Erato St — effortless 3-minute morning roll or 2-minute porter hop to Carnival, NCL, or Royal Caribbean.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels#hotel-new-orleans-marriott-warehouse-arts-district-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0624,
+          29.9496
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels",
+        "anchor_name": "Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "city": "New Orleans, LA",
+        "hotel_name": "Four Seasons Hotel New Orleans",
+        "address_corridor": "2 Canal St, Mississippi Riverfront (3-Min Hop Upriver to Port NOLA Cruise Terminals)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min direct rail/transfer to Port of New Orleans Julia Street & Erato Street Cruise Terminals",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star riverfront flagship watching cruise ships navigate the Mississippi bend from the 34th-floor observation deck and pool terrace.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-julia-street-erato-street-cruise-terminal-riverwalk-hotels#hotel-four-seasons-hotel-new-orleans-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0312,
+          42.3438
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels",
+        "name": "Flynn Cruiseport Boston (1 Black Falcon Ave, Seaport District)",
+        "city": "Boston, MA",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0358,
+          42.3439
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels",
+        "anchor_name": "Flynn Cruiseport Boston (1 Black Falcon Ave, Seaport District)",
+        "city": "Boston, MA",
+        "hotel_name": "Homewood Suites by Hilton Boston Seaport District",
+        "address_corridor": "670 Summer St, Seaport Marine Park (Closest Hotel — 6-Min Flat Walk to Flynn Cruiseport Black Falcon!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Flynn Cruiseport Boston",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Closest hotel on Earth to Boston's Black Falcon Cruise Terminal — complimentary hot breakfast, spacious studio suites, and a 6-minute flat roll along Drydock Ave straight to cruise porters!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels#hotel-homewood-suites-by-hilton-boston-seaport-dis-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0359,
+          42.3441
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels",
+        "anchor_name": "Flynn Cruiseport Boston (1 Black Falcon Ave, Seaport District)",
+        "city": "Boston, MA",
+        "hotel_name": "Hampton Inn Boston Seaport District",
+        "address_corridor": "670 Summer St (Co-Located Dual-Brand Tower 6 Min Flat Walk From Flynn Cruiseport!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Flynn Cruiseport Boston",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Shares the same waterfront Seaport building 500 yards from Flynn Cruiseport Boston with free breakfast and views of cruise ships docked in the Reserve Channel.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels#hotel-hampton-inn-boston-seaport-district-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0388,
+          42.3474
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels",
+        "anchor_name": "Flynn Cruiseport Boston (1 Black Falcon Ave, Seaport District)",
+        "city": "Boston, MA",
+        "hotel_name": "Renaissance Boston Seaport Hotel",
+        "address_corridor": "606 Congress St, Seaport District (3-Min Cab to Flynn Cruiseport + Surrounded by Seaport Dining)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min direct rail/transfer to Flynn Cruiseport Boston",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Heart of Seaport waterfront seafood restaurants and Silver Line transit — 8 minutes from Logan Airport and 3 minutes by cab to Black Falcon Cruise Terminal.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels#hotel-renaissance-boston-seaport-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0224,
+          42.3662
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels",
+        "anchor_name": "Flynn Cruiseport Boston (1 Black Falcon Ave, Seaport District)",
+        "city": "Boston, MA",
+        "hotel_name": "Hilton Boston Logan Airport",
+        "address_corridor": "One Hotel Dr (Connected Directly Indoors via Skybridge to BOS Terminals A & E — 9-Min Tunnel Hop to Cruiseport!)",
+        "minutes_to_anchor": 9,
+        "connection_type": "9 min direct rail/transfer to Flynn Cruiseport Boston",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Landing at Logan late at night before a New England/Canada cruise? Walk indoors across the airport skybridge to bed, then zip 9 minutes through the Ted Williams Tunnel to Flynn Cruiseport next morning!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-flynn-cruiseport-black-falcon-silver-line-seaport-hotels#hotel-hilton-boston-logan-airport-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3316,
+          47.6119
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "seattle-convention-center-arch-vs-summit-building-connected-hotels",
+        "name": "Seattle Convention Center Arch (705 Pike St) & Summit (900 Pine St)",
+        "city": "Seattle, WA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/seattle-convention-center-arch-vs-summit-building-connected-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3338,
+          47.6142
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "seattle-convention-center-arch-vs-summit-building-connected-hotels",
+        "anchor_name": "Seattle Convention Center Arch (705 Pike St) & Summit (900 Pine St)",
+        "city": "Seattle, WA",
+        "hotel_name": "Hyatt Regency Seattle",
+        "address_corridor": "808 Howell St (1 Block Dead-Flat Across From the New Seattle Convention Center SUMMIT Building!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Seattle Convention Center Arch",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 pick if your event is in the new SUMMIT Building (900 Pine St) — 1,260 modern rooms just 120 seconds flat across the crosswalk (and 2 blocks from Arch)!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/seattle-convention-center-arch-vs-summit-building-connected-hotels#hotel-hyatt-regency-seattle-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3336,
+          47.6108
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "seattle-convention-center-arch-vs-summit-building-connected-hotels",
+        "anchor_name": "Seattle Convention Center Arch (705 Pike St) & Summit (900 Pine St)",
+        "city": "Seattle, WA",
+        "hotel_name": "Sheraton Grand Seattle",
+        "address_corridor": "1400 6th Ave (Directly Adjacent to Seattle Convention Center ARCH Building at 6th & Pike!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Seattle Convention Center Arch",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 pick for events inside the ARCH Building (705 Pike St) — step out the lobby doors directly into the Arch convention plaza in 60 seconds.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/seattle-convention-center-arch-vs-summit-building-connected-hotels#hotel-sheraton-grand-seattle-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3332,
+          47.6126
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "seattle-convention-center-arch-vs-summit-building-connected-hotels",
+        "anchor_name": "Seattle Convention Center Arch (705 Pike St) & Summit (900 Pine St)",
+        "city": "Seattle, WA",
+        "hotel_name": "Grand Hyatt Seattle",
+        "address_corridor": "721 Pine St (Strategically Positioned Halfway Between Arch & Summit Buildings!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Seattle Convention Center Arch",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Attending sessions in BOTH Arch and Summit? Grand Hyatt sits at 7th & Pine — literally 2 minutes from Arch and 2 minutes from Summit with 5-star soaking tubs.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/seattle-convention-center-arch-vs-summit-building-connected-hotels#hotel-grand-hyatt-seattle-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3346,
+          47.6134
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "seattle-convention-center-arch-vs-summit-building-connected-hotels",
+        "anchor_name": "Seattle Convention Center Arch (705 Pike St) & Summit (900 Pine St)",
+        "city": "Seattle, WA",
+        "hotel_name": "Hyatt at Olive 8",
+        "address_corridor": "1635 8th Ave (90 Seconds Flat From Summit Building + Full Indoor Lap Pool & Spa)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Seattle Convention Center Arch",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Eco-luxury boutique tower right between Hyatt Regency and the Summit Building entrance with saline indoor lap pool for post-expo recovery.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/seattle-convention-center-arch-vs-summit-building-connected-hotels#hotel-hyatt-at-olive-8-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1614,
+          32.7063
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels",
+        "name": "San Diego Convention Center (111 W Harbor Dr — Halls A–C West vs. Halls F–H East)",
+        "city": "San Diego, CA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1661,
+          32.7089
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels",
+        "anchor_name": "San Diego Convention Center (111 W Harbor Dr — Halls A–C West vs. Halls F–H East)",
+        "city": "San Diego, CA",
+        "hotel_name": "Marriott Marquis San Diego Marina",
+        "address_corridor": "333 W Harbor Dr (Physically Adjacent on the Bay Side to West Halls A, B & C — Zero Street Crossing!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to San Diego Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Never wait at the busy 5th Ave trolley crossing! Walk out the bayfront pool terrace straight into San Diego Convention Center Hall A in 2 minutes flat.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels#hotel-marriott-marquis-san-diego-marina-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1578,
+          32.7031
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels",
+        "anchor_name": "San Diego Convention Center (111 W Harbor Dr — Halls A–C West vs. Halls F–H East)",
+        "city": "San Diego, CA",
+        "hotel_name": "Hilton San Diego Bayfront",
+        "address_corridor": "1 Park Blvd (Directly Beside East Halls G & H — Zero Harbor Drive Traffic Crossing!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to San Diego Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 pick for Hall G, Hall H, and Sails Pavilion keynotes — sits directly on the bay side of the convention center's East lawn!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels#hotel-hilton-san-diego-bayfront-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1688,
+          32.7098
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels",
+        "anchor_name": "San Diego Convention Center (111 W Harbor Dr — Halls A–C West vs. Halls F–H East)",
+        "city": "San Diego, CA",
+        "hotel_name": "Manchester Grand Hyatt San Diego",
+        "address_corridor": "1 Market Pl (5-Min Flat Bayside Marina Promenade Walk to Hall A — Zero Traffic Lights!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to San Diego Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Walk the scenic, car-free Seaport Village marina boardwalk past Marriott Marquis straight into West Halls A–C with iconic 40th-floor Top of the Hyatt lounge views.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels#hotel-manchester-grand-hyatt-san-diego-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1584,
+          32.7068
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels",
+        "anchor_name": "San Diego Convention Center (111 W Harbor Dr — Halls A–C West vs. Halls F–H East)",
+        "city": "San Diego, CA",
+        "hotel_name": "Omni San Diego Hotel",
+        "address_corridor": "675 L St (Connected via Skybridge to Petco Park & Direct Pedestrian Skybridge Over Harbor Dr to Hall E/F!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to San Diego Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Cross high above Harbor Drive and the MTS Trolley tracks via the elevated Harbor Drive Pedestrian Skybridge straight to the convention center's mid-East doors!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-diego-convention-center-halls-a-h-gaslamp-skybridge-hotels#hotel-omni-san-diego-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0229,
+          38.9048
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "washington-dc-walter-e-washington-convention-center-tunnel-hotels",
+        "name": "Walter E. Washington Convention Center (801 Allen Y. Lew Pl NW & Mt Vernon Sq Metro)",
+        "city": "Washington, D.C.",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/washington-dc-walter-e-washington-convention-center-tunnel-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0244,
+          38.9029
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "washington-dc-walter-e-washington-convention-center-tunnel-hotels",
+        "anchor_name": "Walter E. Washington Convention Center (801 Allen Y. Lew Pl NW & Mt Vernon Sq Metro)",
+        "city": "Washington, D.C.",
+        "hotel_name": "Marriott Marquis Washington, DC",
+        "address_corridor": "901 Massachusetts Ave NW (Physically Connected Underground Straight Into the Convention Center!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Walter E. Washington Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "The ONLY official headquarters hotel with a direct climate-controlled underground walkway into the Walter E. Washington Convention Center concourse!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/washington-dc-walter-e-washington-convention-center-tunnel-hotels#hotel-marriott-marquis-washington-dc-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0242,
+          38.9041
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "washington-dc-walter-e-washington-convention-center-tunnel-hotels",
+        "anchor_name": "Walter E. Washington Convention Center (801 Allen Y. Lew Pl NW & Mt Vernon Sq Metro)",
+        "city": "Washington, D.C.",
+        "hotel_name": "Courtyard by Marriott Washington Downtown/Convention Center",
+        "address_corridor": "901 L St NW (Directly Across 9th & L St From Convention Center North/Mid Doors!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Walter E. Washington Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Modern dual-brand convention tower literally across the crosswalk from the convention center's 9th Street doors with rooftop bar.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/washington-dc-walter-e-washington-convention-center-tunnel-hotels#hotel-courtyard-by-marriott-washington-downtown-co-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0252,
+          38.9006
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "washington-dc-walter-e-washington-convention-center-tunnel-hotels",
+        "anchor_name": "Walter E. Washington Convention Center (801 Allen Y. Lew Pl NW & Mt Vernon Sq Metro)",
+        "city": "Washington, D.C.",
+        "hotel_name": "Conrad Washington, DC",
+        "address_corridor": "950 New York Ave NW, CityCenterDC (4-Min Flat Walk South of Convention Center)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Walter E. Washington Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star executive luxury in traffic-calmed CityCenterDC — 2 blocks south of the convention center for quiet VIP client dinners.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/washington-dc-walter-e-washington-convention-center-tunnel-hotels#hotel-conrad-washington-dc-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0262,
+          38.8994
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "washington-dc-walter-e-washington-convention-center-tunnel-hotels",
+        "anchor_name": "Walter E. Washington Convention Center (801 Allen Y. Lew Pl NW & Mt Vernon Sq Metro)",
+        "city": "Washington, D.C.",
+        "hotel_name": "Grand Hyatt Washington",
+        "address_corridor": "1000 H St NW (Indoor Direct Access to Metro Center Station + 6-Min Flat Walk to Convention Center)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Walter E. Washington Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Direct indoor elevator into Metro Center (direct Blue/Silver line from Reagan DCA & Dulles IAD!) plus an easy 4-block flat walk north up 10th/9th St to the expo halls.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/washington-dc-walter-e-washington-convention-center-tunnel-hotels#hotel-grand-hyatt-washington-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0465,
+          42.3455
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels",
+        "name": "Boston Convention & Exhibition Center (BCEC, 415 Summer St) vs. Hynes (900 Boylston St)",
+        "city": "Boston, MA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0442,
+          42.3462
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels",
+        "anchor_name": "Boston Convention & Exhibition Center (BCEC, 415 Summer St) vs. Hynes (900 Boylston St)",
+        "city": "Boston, MA",
+        "hotel_name": "The Westin Boston Seaport District",
+        "address_corridor": "425 Summer St (Physically Attached via Enclosed Skybridge Directly Into BCEC Seaport!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Boston Convention & Exhibition Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 connected headquarters hotel for BCEC Seaport — walk indoors across the heated glass skybridge straight to BCEC registration in 60 seconds!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels#hotel-the-westin-boston-seaport-district-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0432,
+          42.3465
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels",
+        "anchor_name": "Boston Convention & Exhibition Center (BCEC, 415 Summer St) vs. Hynes (900 Boylston St)",
+        "city": "Boston, MA",
+        "hotel_name": "Omni Boston Hotel at the Seaport",
+        "address_corridor": "450 Summer St (Directly Across Summer St Crosswalk From BCEC Main Atrium!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Boston Convention & Exhibition Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "1,054-room twin-tower flagship sitting directly opposite BCEC's Summer Street glass facade with rooftop heated pool and 7 dining venues.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels#hotel-omni-boston-hotel-at-the-seaport-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0844,
+          42.3464
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels",
+        "anchor_name": "Boston Convention & Exhibition Center (BCEC, 415 Summer St) vs. Hynes (900 Boylston St)",
+        "city": "Boston, MA",
+        "hotel_name": "Sheraton Boston Hotel",
+        "address_corridor": "39 Dalton St, Back Bay (Physically Connected Indoors Directly to HYNES Convention Center & Prudential Mall!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Boston Convention & Exhibition Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 indoor-connected hotel for HYNES Convention Center (Back Bay) — walk from your elevator into Hynes halls and Prudential dining without a winter coat!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels#hotel-sheraton-boston-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0789,
+          42.3474
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels",
+        "anchor_name": "Boston Convention & Exhibition Center (BCEC, 415 Summer St) vs. Hynes (900 Boylston St)",
+        "city": "Boston, MA",
+        "hotel_name": "Boston Marriott Copley Place",
+        "address_corridor": "110 Huntington Ave, Back Bay (100% Indoor Heated Mall Skywalk Connection to HYNES Convention Center!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Boston Convention & Exhibition Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Walk entirely indoors through Copley Place & Prudential Center glass skybridges to Hynes Convention Center and Back Bay Amtrak/Orange Line station!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-bcec-seaport-skybridge-vs-hynes-prudential-skywalk-hotels#hotel-boston-marriott-copley-place-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1592,
+          39.9544
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels",
+        "name": "Pennsylvania Convention Center (1101 Arch St) & Jefferson Regional Rail Concourse",
+        "city": "Philadelphia, PA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1602,
+          39.9529
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels",
+        "anchor_name": "Pennsylvania Convention Center (1101 Arch St) & Jefferson Regional Rail Concourse",
+        "city": "Philadelphia, PA",
+        "hotel_name": "Philadelphia Marriott Downtown",
+        "address_corridor": "1201 Market St (Direct Enclosed Skybridge Into Pennsylvania Convention Center & Jefferson Airport Rail!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Pennsylvania Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Zero outdoor steps from PHL Airport train to expo booth: ride SEPTA Airport Line to Jefferson Station, take the indoor concourse up to Marriott, and cross the skybridge into the Convention Center!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels#hotel-philadelphia-marriott-downtown-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1624,
+          39.9532
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels",
+        "anchor_name": "Pennsylvania Convention Center (1101 Arch St) & Jefferson Regional Rail Concourse",
+        "city": "Philadelphia, PA",
+        "hotel_name": "The Notary Hotel, Philadelphia, Autograph Collection",
+        "address_corridor": "21 N Juniper St (Directly Opposite Convention Center Grand Hall & City Hall!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Pennsylvania Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Historic 1926 boutique landmark directly across Filbert/Arch St from the Pennsylvania Convention Center's West/Grand Hall entrances.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels#hotel-the-notary-hotel-philadelphia-autograph-coll-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1604,
+          39.9522
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels",
+        "anchor_name": "Pennsylvania Convention Center (1101 Arch St) & Jefferson Regional Rail Concourse",
+        "city": "Philadelphia, PA",
+        "hotel_name": "Loews Philadelphia Hotel",
+        "address_corridor": "1200 Market St (Directly Across 12th & Market From Marriott Skybridge & Reading Terminal Market)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Pennsylvania Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Iconic PSFS Art Deco skyscraper 90 seconds across Market Street from Reading Terminal Market and the Convention Center doors.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels#hotel-loews-philadelphia-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1628,
+          39.9544
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels",
+        "anchor_name": "Pennsylvania Convention Center (1101 Arch St) & Jefferson Regional Rail Concourse",
+        "city": "Philadelphia, PA",
+        "hotel_name": "Aloft Philadelphia Downtown",
+        "address_corridor": "101 N Broad St (physically Attached to the Historic Liberty Title Building Adjacent to Convention Center West!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Pennsylvania Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Step out the door right beside the Broad & Arch Street entrance of the Pennsylvania Convention Center — unbeatable for Broad Street Hall F exhibitors!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/philadelphia-pennsylvania-convention-center-marriott-skybridge-hotels#hotel-aloft-philadelphia-downtown-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8006,
+          32.7745
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels",
+        "name": "Kay Bailey Hutchison Convention Center Dallas (650 S Griffin St)",
+        "city": "Dallas, TX",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8038,
+          32.7755
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels",
+        "anchor_name": "Kay Bailey Hutchison Convention Center Dallas (650 S Griffin St)",
+        "city": "Dallas, TX",
+        "hotel_name": "Omni Dallas Hotel",
+        "address_corridor": "555 S Lamar St (Physically Connected via Air-Conditioned Skybridge Into Dallas Convention Center!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Kay Bailey Hutchison Convention Center Dallas",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "The ONLY attached headquarters hotel at KBHCC — cross the air-conditioned skybridge directly into the convention concourse with 9 dining spots on-site!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels#hotel-omni-dallas-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7991,
+          32.7798
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels",
+        "anchor_name": "Kay Bailey Hutchison Convention Center Dallas (650 S Griffin St)",
+        "city": "Dallas, TX",
+        "hotel_name": "The Adolphus, Autograph Collection",
+        "address_corridor": "1321 Commerce St, Downtown Dallas (5-Min Flat Walk or 1 DART Stop to Convention Center)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Kay Bailey Hutchison Convention Center Dallas",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Storied 5-star Dallas Beaux-Arts icon 3 blocks north of KBHCC — ideal for executive hospitality suites away from expo lobby crowds.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels#hotel-the-adolphus-autograph-collection-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7968,
+          32.7704
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels",
+        "anchor_name": "Kay Bailey Hutchison Convention Center Dallas (650 S Griffin St)",
+        "city": "Dallas, TX",
+        "hotel_name": "Lorenzo Hotel Dallas, Tapestry Collection by Hilton",
+        "address_corridor": "1011 S Akard St, Cedars District (4-Min Walk to KBHCC South Halls E/F!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Kay Bailey Hutchison Convention Center Dallas",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Art-filled boutique hotel immediately south of the convention center with resort pool and fast pedestrian access to Halls D, E, and F.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels#hotel-lorenzo-hotel-dallas-tapestry-collection-by--3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8012,
+          32.7808
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels",
+        "anchor_name": "Kay Bailey Hutchison Convention Center Dallas (650 S Griffin St)",
+        "city": "Dallas, TX",
+        "hotel_name": "The Westin Dallas Downtown",
+        "address_corridor": "1201 Main St (1 Direct DART Orange Line Stop From DFW Airport & Convention Center Station)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Kay Bailey Hutchison Convention Center Dallas",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Oversized modern rooms right on the DART Orange Line (ride straight in from DFW Airport Terminal A and hop 1 stop or walk 6 minutes to KBHCC).",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dallas-kay-bailey-hutchison-omni-skybridge-convention-hotels#hotel-the-westin-dallas-downtown-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4838,
+          29.4208
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels",
+        "name": "Henry B. González Convention Center (900 E Market St, River Walk)",
+        "city": "San Antonio, TX",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4852,
+          29.4216
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels",
+        "anchor_name": "Henry B. González Convention Center (900 E Market St, River Walk)",
+        "city": "San Antonio, TX",
+        "hotel_name": "Grand Hyatt San Antonio River Walk",
+        "address_corridor": "600 E Market St (Physically Attached Directly to Henry B. González Convention Center!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Henry B. González Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Built directly onto the HBGCC West/Central plaza — take your room elevator downstairs and walk 60 seconds into the exhibit halls or straight onto the River Walk!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels#hotel-grand-hyatt-san-antonio-river-walk-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4841,
+          29.4224
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels",
+        "anchor_name": "Henry B. González Convention Center (900 E Market St, River Walk)",
+        "city": "San Antonio, TX",
+        "hotel_name": "San Antonio Marriott Riverwalk",
+        "address_corridor": "889 E Market St (Directly Across Market St Crosswalk From HBGCC Main Registration!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Henry B. González Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Sits literally across the crosswalk from the convention center's main glass atrium with River Walk balconies.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels#hotel-san-antonio-marriott-riverwalk-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4832,
+          29.4232
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels",
+        "anchor_name": "Henry B. González Convention Center (900 E Market St, River Walk)",
+        "city": "San Antonio, TX",
+        "hotel_name": "San Antonio Marriott Rivercenter on the River Walk",
+        "address_corridor": "101 Bowie St (Connected via Rivercenter Mall & 2-Min Walk Into HBGCC East Halls!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Henry B. González Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Towering 1,000-room convention anchor directly opposite HBGCC's newer East Expansion Halls & Stars at Night Ballroom!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels#hotel-san-antonio-marriott-rivercenter-on-the-rive-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4882,
+          29.4214
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels",
+        "anchor_name": "Henry B. González Convention Center (900 E Market St, River Walk)",
+        "city": "San Antonio, TX",
+        "hotel_name": "Hilton Palacio del Rio",
+        "address_corridor": "200 S Alamo St (Directly Across S Alamo St From HBGCC West Doors & Hemisfair!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Henry B. González Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Famous modular River Walk landmark directly facing the convention center's West entrance and La Villita.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/san-antonio-henry-b-gonzalez-convention-center-riverwalk-connected-hotels#hotel-hilton-palacio-del-rio-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9958,
+          39.7432
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels",
+        "name": "Colorado Convention Center (700 14th St — Blue Bear Lobby & Theatre District Rail)",
+        "city": "Denver, CO",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9948,
+          39.7438
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels",
+        "anchor_name": "Colorado Convention Center (700 14th St — Blue Bear Lobby & Theatre District Rail)",
+        "city": "Denver, CO",
+        "hotel_name": "Embassy Suites by Hilton Denver Downtown Convention Center",
+        "address_corridor": "1420 Stout St (Directly Across 14th St Crosswalk From the Famous Blue Bear Convention Entrance!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Colorado Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Look out your window directly at the 40-foot Blue Bear! 60 seconds flat across 14th St to registration with free made-to-order omelet breakfast for early 7:30 AM sessions.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels#hotel-embassy-suites-by-hilton-denver-downtown-con-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9936,
+          39.7441
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels",
+        "anchor_name": "Colorado Convention Center (700 14th St — Blue Bear Lobby & Theatre District Rail)",
+        "city": "Denver, CO",
+        "hotel_name": "Hyatt Regency Denver at Colorado Convention Center",
+        "address_corridor": "650 15th St (Official 1,100-Room Headquarters Tower 90 Seconds From Convention Center!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Colorado Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Denver's premier convention headquarters hotel with 27th-floor Peaks Lounge Rocky Mountain views and a 90-second flat walk to the exhibit halls.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels#hotel-hyatt-regency-denver-at-colorado-convention--2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9938,
+          39.7446
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels",
+        "anchor_name": "Colorado Convention Center (700 14th St — Blue Bear Lobby & Theatre District Rail)",
+        "city": "Denver, CO",
+        "hotel_name": "Le Méridien Denver Downtown",
+        "address_corridor": "1475 California St (2-Min Flat Walk Across California St to Convention Center & Light Rail!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Colorado Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Upscale European-style boutique tower 1 block from the Colorado Convention Center with Denver's highest open-air rooftop bar (54thirty).",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels#hotel-le-m-ridien-denver-downtown-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0002,
+          39.7528
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels",
+        "anchor_name": "Colorado Convention Center (700 14th St — Blue Bear Lobby & Theatre District Rail)",
+        "city": "Denver, CO",
+        "hotel_name": "The Crawford Hotel",
+        "address_corridor": "1701 Wynkoop St (Built Physically Inside Denver Union Station — Direct 37-Min A-Line Train From DEN Airport!)",
+        "minutes_to_anchor": 10,
+        "connection_type": "10 min direct rail/transfer to Colorado Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Step off the DEN Airport A-Line train straight into your luxury room inside Union Station, then ride the free 16th St Shuttle or 5-min Light Rail directly to the Convention Center!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/denver-colorado-convention-center-hyatt-skywalk-light-rail-hotels#hotel-the-crawford-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0638,
+          29.9398
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels",
+        "name": "New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd)",
+        "city": "New Orleans, LA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0648,
+          29.9416
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels",
+        "anchor_name": "New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd)",
+        "city": "New Orleans, LA",
+        "hotel_name": "New Orleans Marriott Warehouse Arts District",
+        "address_corridor": "859 Convention Center Blvd (Directly Across the Boulevard Crosswalk From Great Hall & Halls A–C!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to New Orleans Ernest N. Morial Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Literally step across the Convention Center Blvd crosswalk into the Great Hall & Lobby A/B in 60 seconds — closest full-service Marriott to Morial!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels#hotel-new-orleans-marriott-warehouse-arts-district-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0651,
+          29.9411
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels",
+        "anchor_name": "New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd)",
+        "city": "New Orleans, LA",
+        "hotel_name": "Hyatt Place New Orleans / Convention Center",
+        "address_corridor": "881 Convention Center Blvd (Directly Opposite Halls B, C & D With Free Breakfast!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to New Orleans Ernest N. Morial Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Oversized studio rooms directly across the street from Morial Halls B–D — drop off heavy swag bags between sessions in 90 seconds!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels#hotel-hyatt-place-new-orleans-convention-center-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0664,
+          29.9372
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels",
+        "anchor_name": "New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd)",
+        "city": "New Orleans, LA",
+        "hotel_name": "Hampton Inn & Suites New Orleans-Convention Center",
+        "address_corridor": "1201 Convention Center Blvd (Directly Opposite Mid/South Halls F, G, H & I!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to New Orleans Ernest N. Morial Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "#1 time-saver if your medical or trade conference is assigned to South Halls F–J — saves a 1-mile daily trek from Canal Street hotels!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels#hotel-hampton-inn-suites-new-orleans-convention-ce-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0628,
+          29.9472
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels",
+        "anchor_name": "New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd)",
+        "city": "New Orleans, LA",
+        "hotel_name": "Hilton New Orleans Riverside",
+        "address_corridor": "2 Poydras St (Indoor Riverwalk Concourse Walk to Hall A North Entrance!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to New Orleans Ernest N. Morial Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Massive 1,600-room resort-scale anchor linked indoors via the air-conditioned Riverwalk Outlets straight down to Julia Street & Hall A.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/new-orleans-ernest-n-morial-convention-center-hall-a-j-connected-hotels#hotel-hilton-new-orleans-riverside-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1162,
+          49.2892
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels",
+        "name": "Vancouver Convention Centre West (1055 Canada Pl) & East (999 Canada Pl)",
+        "city": "Vancouver, Canada",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1136,
+          49.2874
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels",
+        "anchor_name": "Vancouver Convention Centre West (1055 Canada Pl) & East (999 Canada Pl)",
+        "city": "Vancouver, Canada",
+        "hotel_name": "Fairmont Waterfront",
+        "address_corridor": "900 Canada Pl (Enclosed Underground Walkway Connecting East Building, West Plaza & YVR SkyTrain!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Vancouver Convention Centre West",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Connected underground to Waterfront Canada Line Station (direct from YVR Airport!), Canada Place East Building, and 90 seconds from the West Building doors!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels#hotel-fairmont-waterfront-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1168,
+          49.2882
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels",
+        "anchor_name": "Vancouver Convention Centre West (1055 Canada Pl) & East (999 Canada Pl)",
+        "city": "Vancouver, Canada",
+        "hotel_name": "Fairmont Pacific Rim",
+        "address_corridor": "1038 Canada Pl (Directly Opposite Vancouver Convention Centre WEST Building Main Glass Doors!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Vancouver Convention Centre West",
+        "star_rating": 5,
+        "micro_logistics_verdict": "#1 luxury pick for TED, SIGGRAPH, and West Building conferences — step across Canada Place straight into the West Building atrium in 60 seconds!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels#hotel-fairmont-pacific-rim-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1128,
+          49.2884
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels",
+        "anchor_name": "Vancouver Convention Centre West (1055 Canada Pl) & East (999 Canada Pl)",
+        "city": "Vancouver, Canada",
+        "hotel_name": "Pan Pacific Vancouver",
+        "address_corridor": "999 Canada Pl, #300 (Built Physically On Top of Vancouver Convention Centre EAST Building!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Vancouver Convention Centre West",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Ride your hotel elevator straight down into Vancouver Convention Centre East — zero outdoor exposure and panoramic Burrard Inlet mountain views.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels#hotel-pan-pacific-vancouver-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1206,
+          49.2885
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels",
+        "anchor_name": "Vancouver Convention Centre West (1055 Canada Pl) & East (999 Canada Pl)",
+        "city": "Vancouver, Canada",
+        "hotel_name": "Pinnacle Hotel Harbourfront",
+        "address_corridor": "1133 W Hastings St (3-Min Flat Walk to West Building at Smart Corporate Rates)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Vancouver Convention Centre West",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Best mid-tier harbor-view value 1.5 blocks west of the Vancouver Convention Centre West Building when Fairmont/Pan Pacific blocks sell out.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/vancouver-convention-centre-west-vs-east-skytrain-waterfront-hotels#hotel-pinnacle-hotel-harbourfront-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8572,
+          1.2931
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels",
+        "name": "Sands Expo & Convention Centre (Bayfront MRT) vs. Suntec Singapore (Promenade/Esplanade MRT)",
+        "city": "Singapore",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8592,
+          1.2918
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels",
+        "anchor_name": "Sands Expo & Convention Centre (Bayfront MRT) vs. Suntec Singapore (Promenade/Esplanade MRT)",
+        "city": "Singapore",
+        "hotel_name": "Pan Pacific Singapore",
+        "address_corridor": "7 Raffles Blvd (Direct Air-Conditioned Covered Skybridge Into Suntec Singapore Level 2/3!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Sands Expo & Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Walk 2 minutes through an air-conditioned elevated glass linkbridge straight from Pan Pacific's atrium into Suntec Singapore Convention Centre — zero sweat or rain!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels#hotel-pan-pacific-singapore-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8586,
+          1.2934
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels",
+        "anchor_name": "Sands Expo & Convention Centre (Bayfront MRT) vs. Suntec Singapore (Promenade/Esplanade MRT)",
+        "city": "Singapore",
+        "hotel_name": "Conrad Singapore Marina Bay",
+        "address_corridor": "2 Temasek Blvd (Adjacent to Suntec Towers With Indoor Millenia Walk & Promenade MRT Connection!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Sands Expo & Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Sits literally across the Suntec fountain roundabout with indoor underground mall/MRT access to both Suntec Singapore and 1 MRT stop to Sands Expo!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels#hotel-conrad-singapore-marina-bay-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8574,
+          1.2912
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels",
+        "anchor_name": "Sands Expo & Convention Centre (Bayfront MRT) vs. Suntec Singapore (Promenade/Esplanade MRT)",
+        "city": "Singapore",
+        "hotel_name": "PARKROYAL COLLECTION Marina Bay, Singapore",
+        "address_corridor": "6 Raffles Blvd (Connected Indoors Through Marina Square Mall Straight to Suntec Singapore!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Sands Expo & Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Famous garden-in-a-hotel atrium connected completely under air-conditioning via Marina Square Mall to Suntec Convention Centre and Esplanade MRT.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels#hotel-parkroyal-collection-marina-bay-singapore-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8607,
+          1.2834
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels",
+        "anchor_name": "Sands Expo & Convention Centre (Bayfront MRT) vs. Suntec Singapore (Promenade/Esplanade MRT)",
+        "city": "Singapore",
+        "hotel_name": "Marina Bay Sands",
+        "address_corridor": "10 Bayfront Ave (Physically Attached Indoors via The Shoppes & Bayfront MRT to Sands Expo!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Sands Expo & Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "#1 connected headquarters for Sands Expo & Convention Centre — walk indoors across the glass atrium bridge without stepping outdoors once!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/singapore-marina-bay-sands-expo-vs-suntec-convention-skybridge-hotels#hotel-marina-bay-sands-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7932,
+          35.6301
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels",
+        "name": "Tokyo Big Sight (Kokusai-Tenjijo / Tokyo Big Sight Station) & Makuhari Messe (Kaihin-Makuhari)",
+        "city": "Tokyo, Japan",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7916,
+          35.6334
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels",
+        "anchor_name": "Tokyo Big Sight (Kokusai-Tenjijo / Tokyo Big Sight Station) & Makuhari Messe (Kaihin-Makuhari)",
+        "city": "Tokyo, Japan",
+        "hotel_name": "Sotetsu Grand Fresa Tokyo-Bay Ariake",
+        "address_corridor": "3-6-6 Ariake, Koto-ku (4-Min Flat Pedestrian Deck Walk Directly to Tokyo Big Sight Main Gate!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Tokyo Big Sight",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Closest exhibitor favorite at Tokyo Big Sight — step out beside Kokusai-Tenjijo & Tokyo Big Sight stations and walk 4 minutes flat onto the Big Sight inverted-pyramid plaza!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels#hotel-sotetsu-grand-fresa-tokyo-bay-ariake-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7918,
+          35.6378
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels",
+        "anchor_name": "Tokyo Big Sight (Kokusai-Tenjijo / Tokyo Big Sight Station) & Makuhari Messe (Kaihin-Makuhari)",
+        "city": "Tokyo, Japan",
+        "hotel_name": "Hotel Villa Fontaine Grand Tokyo Ariake",
+        "address_corridor": "2-1-5 Ariake, Ariake Garden Complex (6-Min Elevated Walkway to Tokyo Big Sight + Natural Hot Spring Onsen!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Tokyo Big Sight",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Modern full-service Ariake Garden complex tower featuring Izumi Tenku natural hot-spring onsen spa for exhausted exhibitors plus direct Haneda Airport bus!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels#hotel-hotel-villa-fontaine-grand-tokyo-ariake-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.0368,
+          35.6462
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels",
+        "anchor_name": "Tokyo Big Sight (Kokusai-Tenjijo / Tokyo Big Sight Station) & Makuhari Messe (Kaihin-Makuhari)",
+        "city": "Tokyo, Japan",
+        "hotel_name": "Hotel New Otani Makuhari",
+        "address_corridor": "2-120-3 Hibino, Mihama-ku Chiba (Physically Connected via Covered Skybridge Directly Into Makuhari Messe!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Tokyo Big Sight",
+        "star_rating": 5,
+        "micro_logistics_verdict": "#1 connected luxury headquarters for Makuhari Messe (Tokyo Game Show / CEATEC) — walk 2 minutes across the covered skywalk straight into Halls 1–8!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels#hotel-hotel-new-otani-makuhari-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.0384,
+          35.6448
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels",
+        "anchor_name": "Tokyo Big Sight (Kokusai-Tenjijo / Tokyo Big Sight Station) & Makuhari Messe (Kaihin-Makuhari)",
+        "city": "Tokyo, Japan",
+        "hotel_name": "APA Hotel & Resort Tokyo Bay Makuhari",
+        "address_corridor": "2-3 Hibino, Mihama-ku Chiba (2-Min Covered Pedestrian Deck Walk Into Makuhari Messe!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Tokyo Big Sight",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "50-story landmark directly adjacent to Makuhari Messe with on-site convenience stores, communal baths, and direct Narita/Haneda airport limousine buses.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/tokyo-big-sight-ariake-makuhari-messe-rinkai-line-exhibitor-hotels#hotel-apa-hotel-resort-tokyo-bay-makuhari-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7196,
+          52.4532
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "nec-birmingham-international-rail-skybridge-resort-world-hotels",
+        "name": "NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "city": "Birmingham, United Kingdom",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/nec-birmingham-international-rail-skybridge-resort-world-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7244,
+          52.4508
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nec-birmingham-international-rail-skybridge-resort-world-hotels",
+        "anchor_name": "NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "city": "Birmingham, United Kingdom",
+        "hotel_name": "Hilton Birmingham Metropole",
+        "address_corridor": "Pendigo Way, National Exhibition Centre Campus (3-Min Campus Walk to NEC Piazza & Halls 1–5!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "star_rating": 4,
+        "micro_logistics_verdict": "The flagship on-campus NEC headquarters hotel — newly refurbished rooms, indoor pool, and a 3-minute walk or continuous free hotel shuttle loop to every NEC hall!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nec-birmingham-international-rail-skybridge-resort-world-hotels#hotel-hilton-birmingham-metropole-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7178,
+          52.4526
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nec-birmingham-international-rail-skybridge-resort-world-hotels",
+        "anchor_name": "NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "city": "Birmingham, United Kingdom",
+        "hotel_name": "Genting Hotel at Resorts World Birmingham",
+        "address_corridor": "Pendigo Way, NEC Campus (Directly Opposite NEC Lakeside Halls & Arena With Dining Mall Below!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Boutique 4-star luxury built into Resorts World right on Pendigo Lake — 15+ restaurants downstairs and a 3-minute flat walk into NEC Halls!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nec-birmingham-international-rail-skybridge-resort-world-hotels#hotel-genting-hotel-at-resorts-world-birmingham-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7212,
+          52.4536
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nec-birmingham-international-rail-skybridge-resort-world-hotels",
+        "anchor_name": "NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "city": "Birmingham, United Kingdom",
+        "hotel_name": "Moxy Birmingham NEC",
+        "address_corridor": "Pendigo Way, NEC Campus (2-Min Flat Walk to NEC Piazza & Resorts World!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Closest modern lifestyle hotel to the NEC Piazza & Hall 1–4 entrances — step out the lobby and walk straight into morning exhibitor setup!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nec-birmingham-international-rail-skybridge-resort-world-hotels#hotel-moxy-birmingham-nec-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7458,
+          52.4534
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nec-birmingham-international-rail-skybridge-resort-world-hotels",
+        "anchor_name": "NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "city": "Birmingham, United Kingdom",
+        "hotel_name": "Novotel Birmingham Airport",
+        "address_corridor": "Birmingham Airport Terminal Frontage (60 Seconds to Free 90-Second Air-Rail Monorail Straight Into NEC Bridgelink!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min direct rail/transfer to NEC Birmingham Piazza & Skywalk Bridgelink to Birmingham International Station",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Flying into BHX? Sleep directly opposite the airport terminal and ride the free 90-second Air-Rail Link monorail under cover straight into Birmingham International & the NEC Bridgelink!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/nec-birmingham-international-rail-skybridge-resort-world-hotels#hotel-novotel-birmingham-airport-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2464,
+          53.4765
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "manchester-central-convention-complex-piccadilly-metrolink-hotels",
+        "name": "Manchester Central Convention Complex (Windmill St / St Peter's Square Metrolink)",
+        "city": "Manchester, United Kingdom",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/manchester-central-convention-complex-piccadilly-metrolink-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2452,
+          53.4774
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "manchester-central-convention-complex-piccadilly-metrolink-hotels",
+        "anchor_name": "Manchester Central Convention Complex (Windmill St / St Peter's Square Metrolink)",
+        "city": "Manchester, United Kingdom",
+        "hotel_name": "The Midland",
+        "address_corridor": "16 Peter St (Directly Across Windmill St From Manchester Central's Main Clock Entrance — 60-Sec Walk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Manchester Central Convention Complex",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Unbeatable #1 location for Manchester Central conferences — cross one narrow street into the exhibition hall plus award-winning Rena subterranean spa downstairs!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/manchester-central-convention-complex-piccadilly-metrolink-hotels#hotel-the-midland-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2468,
+          53.4778
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "manchester-central-convention-complex-piccadilly-metrolink-hotels",
+        "anchor_name": "Manchester Central Convention Complex (Windmill St / St Peter's Square Metrolink)",
+        "city": "Manchester, United Kingdom",
+        "hotel_name": "The Edwardian Manchester, A Radisson Collection Hotel",
+        "address_corridor": "Free Trade Hall, Peter St (90-Second Flat Walk Around Corner Into Manchester Central!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Manchester Central Convention Complex",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star luxury inside Manchester's historic Free Trade Hall literally beside Manchester Central's Peter Street plaza.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/manchester-central-convention-complex-piccadilly-metrolink-hotels#hotel-the-edwardian-manchester-a-radisson-collecti-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2504,
+          53.4754
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "manchester-central-convention-complex-piccadilly-metrolink-hotels",
+        "anchor_name": "Manchester Central Convention Complex (Windmill St / St Peter's Square Metrolink)",
+        "city": "Manchester, United Kingdom",
+        "hotel_name": "Hilton Manchester Deansgate",
+        "address_corridor": "303 Deansgate, Beetham Tower (3-Min Flat Walk via Great Northern Square to Manchester Central)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Manchester Central Convention Complex",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Floor-to-ceiling glass rooms in Beetham Tower with Cloud 23 sky bar — 3-minute flat pedestrian walk across Deansgate to Manchester Central.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/manchester-central-convention-complex-piccadilly-metrolink-hotels#hotel-hilton-manchester-deansgate-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2478,
+          53.4734
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "manchester-central-convention-complex-piccadilly-metrolink-hotels",
+        "anchor_name": "Manchester Central Convention Complex (Windmill St / St Peter's Square Metrolink)",
+        "city": "Manchester, United Kingdom",
+        "hotel_name": "INNSiDE by Meliá Manchester",
+        "address_corridor": "1 First St (4-Min Flat Walk South of Manchester Central & 2 Min From Deansgate Rail Station!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Manchester Central Convention Complex",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Modern business rooms at First Street cultural plaza — hop off direct Manchester Airport trains at Deansgate Station and walk 4 minutes flat to Manchester Central!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/manchester-central-convention-complex-piccadilly-metrolink-hotels#hotel-innside-by-meli-manchester-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9792,
+          50.9434
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels",
+        "name": "Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "city": "Cologne, Germany",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9848,
+          50.9448
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels",
+        "anchor_name": "Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "city": "Cologne, Germany",
+        "hotel_name": "Dorint An der Messe Köln",
+        "address_corridor": "Deutz-Mülheimer Str. 22-24 (Directly Opposite Koelnmesse East Entrance — 60-Second Walk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Step across the street directly into Koelnmesse Entrance East & Congress-Centrum Ost with full Bavarian/Rhineland wellness spa!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels#hotel-dorint-an-der-messe-k-ln-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9856,
+          50.9432
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels",
+        "anchor_name": "Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "city": "Cologne, Germany",
+        "hotel_name": "Radisson Blu Hotel, Cologne",
+        "address_corridor": "Messekreisel 3 (2-Min Flat Walk to Koelnmesse Entrance East & Tram 3/4!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Glass-atrium trade-fair favorite right at Messekreisel — 120 seconds on foot to Koelnmesse halls, skipping 45-minute peak trade-fair Rhine bridge jams!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels#hotel-radisson-blu-hotel-cologne-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9746,
+          50.9404
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels",
+        "anchor_name": "Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "city": "Cologne, Germany",
+        "hotel_name": "Hyatt Regency Cologne",
+        "address_corridor": "Kennedy-Ufer 2A, Deutz Rhine Promenade (4-Min Flat Walk to Köln Messe/Deutz ICE & Koelnmesse South!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star Rhine River views of Cologne Cathedral PLUS a 5-minute flat walk to both Köln Messe/Deutz ICE high-speed platforms and Koelnmesse Entrance South!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels#hotel-hyatt-regency-cologne-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9788,
+          50.9422
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels",
+        "anchor_name": "Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "city": "Cologne, Germany",
+        "hotel_name": "Adina Apartment Hotel Cologne",
+        "address_corridor": "ischöflich-Münsterscher-Platz / Jabachstraße (3-Min Flat Walk Between Messe/Deutz ICE & Koelnmesse South!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Koelnmesse South/East Entrance & Köln Messe/Deutz ICE High-Speed Station",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Spacious studio & 1-bedroom exhibitor apartments with kitchenettes and washer/dryers literally tucked between Messe/Deutz ICE station and Koelnmesse South!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-muenchen-koelnmesse-ice-deutz-connected-exhibitor-hotels#hotel-adina-apartment-hotel-cologne-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9532,
+          -37.8256
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels",
+        "name": "Melbourne Convention and Exhibition Centre (MCEC, 1 Convention Centre Pl, South Wharf)",
+        "city": "Melbourne, Australia",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9518,
+          -37.8251
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels",
+        "anchor_name": "Melbourne Convention and Exhibition Centre (MCEC, 1 Convention Centre Pl, South Wharf)",
+        "city": "Melbourne, Australia",
+        "hotel_name": "Pan Pacific Melbourne",
+        "address_corridor": "2 Convention Centre Pl, South Wharf (Direct Indoor Level 1 Link Straight Into MCEC!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Melbourne Convention and Exhibition Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star official headquarters tower with an internal enclosed bridge straight into MCEC plenary & exhibition halls plus floor-to-ceiling Yarra/CBD views!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels#hotel-pan-pacific-melbourne-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9502,
+          -37.8254
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels",
+        "anchor_name": "Melbourne Convention and Exhibition Centre (MCEC, 1 Convention Centre Pl, South Wharf)",
+        "city": "Melbourne, Australia",
+        "hotel_name": "Novotel Melbourne South Wharf",
+        "address_corridor": "7 Convention Centre Pl (Physically Integrated Above MCEC Expansion Link & South Wharf Dining!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Melbourne Convention and Exhibition Centre",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Golden glass tower rising directly above the MCEC western concourse — take the lift straight down into the convention corridor in 60 seconds!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels#hotel-novotel-melbourne-south-wharf-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9558,
+          -37.8226
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels",
+        "anchor_name": "Melbourne Convention and Exhibition Centre (MCEC, 1 Convention Centre Pl, South Wharf)",
+        "city": "Melbourne, Australia",
+        "hotel_name": "Crowne Plaza Melbourne, an IHG Hotel",
+        "address_corridor": "1-5 Spencer St (Directly Across the Yarra Pedestrian Bridge From MCEC Clarendon St Entrance!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Melbourne Convention and Exhibition Centre",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Sits directly across Seafarers Bridge / Clarendon St from MCEC's East Exhibition doors and right inside Melbourne's Free Tram Zone!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels#hotel-crowne-plaza-melbourne-an-ihg-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9538,
+          -37.8276
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels",
+        "anchor_name": "Melbourne Convention and Exhibition Centre (MCEC, 1 Convention Centre Pl, South Wharf)",
+        "city": "Melbourne, Australia",
+        "hotel_name": "Oakwood Premier Melbourne",
+        "address_corridor": "202 Normanby Rd, Southbank (4-Min Flat Walk to MCEC South Entrance With Kitchenette Suites)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Melbourne Convention and Exhibition Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "40-story 5-star aparthotel 4 minutes south of MCEC offering studio/1BR suites with full kitchens and 40th-floor sky bar for multi-day exhibitors.",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/melbourne-convention-exhibition-centre-mcec-south-wharf-skybridge-hotels#hotel-oakwood-premier-melbourne-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1758,
+          36.0908
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels",
+        "name": "Mandalay Bay Convention Center (South Strip) vs. Venetian Expo & Caesars Forum (Mid-Strip)",
+        "city": "Las Vegas, NV",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1761,
+          36.0919
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels",
+        "anchor_name": "Mandalay Bay Convention Center (South Strip) vs. Venetian Expo & Caesars Forum (Mid-Strip)",
+        "city": "Las Vegas, NV",
+        "hotel_name": "Mandalay Bay Resort and Casino",
+        "address_corridor": "3950 S Las Vegas Blvd (Direct Indoor Attachment to the 2.1M Sq Ft Mandalay Bay Convention Center!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Mandalay Bay Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 connected headquarters for South Strip expos (SupplySide, Black Hat, Shoptalk) — walk indoors past the Shark Reef atrium straight to Bayside Halls!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels#hotel-mandalay-bay-resort-and-casino-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1754,
+          36.0906
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels",
+        "anchor_name": "Mandalay Bay Convention Center (South Strip) vs. Venetian Expo & Caesars Forum (Mid-Strip)",
+        "city": "Las Vegas, NV",
+        "hotel_name": "Four Seasons Hotel Las Vegas",
+        "address_corridor": "3960 S Las Vegas Blvd (Non-Gaming Non-Smoking Private Floors 35–39 Inside Mandalay Bay Complex!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Mandalay Bay Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Zero slot-machine smoke or 30-minute casino check-in lines: private Four Seasons elevators sit right at the convention center South end of Mandalay Bay!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels#hotel-four-seasons-hotel-las-vegas-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1697,
+          36.1212
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels",
+        "anchor_name": "Mandalay Bay Convention Center (South Strip) vs. Venetian Expo & Caesars Forum (Mid-Strip)",
+        "city": "Las Vegas, NV",
+        "hotel_name": "The Venetian Resort Las Vegas",
+        "address_corridor": "3355 S Las Vegas Blvd (Physically Attached Indoors to Venetian Expo / Sands Expo & Sphere Skybridge!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Mandalay Bay Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "All-suite 5-star suites connected completely under air-conditioning to Venetian Expo Levels 1–5 and the enclosed pedestrian bridge to Sphere & Caesars Forum!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels#hotel-the-venetian-resort-las-vegas-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1716,
+          36.1192
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels",
+        "anchor_name": "Mandalay Bay Convention Center (South Strip) vs. Venetian Expo & Caesars Forum (Mid-Strip)",
+        "city": "Las Vegas, NV",
+        "hotel_name": "Harrah's Las Vegas Hotel & Casino",
+        "address_corridor": "3475 S Las Vegas Blvd (Direct Enclosed Pedestrian Skybridge Into CAESARS FORUM Convention Center!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Mandalay Bay Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Smartest mid-tier corporate hack for Caesars Forum & Venetian Expo: walk indoors across the elevated conference skybridge straight into Caesars Forum Ballroom!",
+        "tradeoff_note": "Skybridge-connected and pier-adjacent rooms sell out earliest during major conventions and multi-ship cruise weekends; lock a Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-skybridge-hotels#hotel-harrah-s-las-vegas-hotel-casino-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.7671,
           35.6812
         ]
