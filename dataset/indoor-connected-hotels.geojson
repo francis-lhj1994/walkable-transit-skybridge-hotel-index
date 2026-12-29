@@ -6276,6 +6276,3426 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.1751,
+          37.4346
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "stanford-hospital-lucile-packard-palo-alto-patient-hotels",
+        "name": "Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd)",
+        "city": "Palo Alto, CA",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1646,
+          37.4422
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "stanford-hospital-lucile-packard-palo-alto-patient-hotels",
+        "anchor_name": "Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd)",
+        "city": "Palo Alto, CA",
+        "hotel_name": "Sheraton Palo Alto Hotel",
+        "address_corridor": "625 El Camino Real (Direct Free Stanford Marguerite Medical Shuttle at El Camino & Quarry Rd!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Stanford Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Garden-courtyard recovery oasis beside Palo Alto Caltrain & free Stanford Marguerite shuttle running straight to 500 Pasteur Dr & Lucile Packard Children's!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels#hotel-sheraton-palo-alto-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1636,
+          37.4414
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "stanford-hospital-lucile-packard-palo-alto-patient-hotels",
+        "anchor_name": "Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd)",
+        "city": "Palo Alto, CA",
+        "hotel_name": "The Westin Palo Alto",
+        "address_corridor": "675 El Camino Real (Quiet Mediterranean Courtyards 5 Min From Stanford Hospital Main Valet)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Stanford Hospital",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Peaceful low-rise acoustic rooms across from Stanford Shopping Center (easy pharmacy & Whole Foods runs for multi-day surgical caregivers).",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels#hotel-the-westin-palo-alto-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1234,
+          37.4086
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "stanford-hospital-lucile-packard-palo-alto-patient-hotels",
+        "anchor_name": "Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd)",
+        "city": "Palo Alto, CA",
+        "hotel_name": "Homewood Suites by Hilton Palo Alto",
+        "address_corridor": "4329 El Camino Real (Full In-Room Kitchens + Free Hot Breakfast 10 Min From Stanford Medical Center)",
+        "minutes_to_anchor": 10,
+        "connection_type": "10 min shuttle/rail hop to Stanford Hospital",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "#1 extended-stay medical recovery pick with full-size refrigerator, stovetop, and separate living room for 5-to-14 night Stanford transplant/oncology stays.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels#hotel-homewood-suites-by-hilton-palo-alto-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1614,
+          37.4446
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "stanford-hospital-lucile-packard-palo-alto-patient-hotels",
+        "anchor_name": "Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd)",
+        "city": "Palo Alto, CA",
+        "hotel_name": "Nobu Hotel Palo Alto",
+        "address_corridor": "180 Hamilton Ave, Downtown Palo Alto (6-Min Hop to Stanford Hospital 500 Pasteur Pavilion)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/rail hop to Stanford Hospital",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Discreet 5-star sanctuary with quiet residential floors and 24-hour room service minutes from Stanford's adult and pediatric surgical pavilions.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels#hotel-nobu-hotel-palo-alto-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4464,
+          34.0664
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "ucla-ronald-reagan-medical-center-westwood-patient-hotels",
+        "name": "Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza)",
+        "city": "Los Angeles, CA",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4436,
+          34.0612
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "ucla-ronald-reagan-medical-center-westwood-patient-hotels",
+        "anchor_name": "Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza)",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Palihotel Westwood Village",
+        "address_corridor": "1044 Tiverton Ave, Westwood Village (7-Min Flat Sidewalk Walk Straight to UCLA Medical Center!)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min indoor/flat walk to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Tucked on quiet residential Tiverton Ave in Westwood Village — walk 7 minutes flat to 757 Westwood Plaza & Peter Morton Medical Building without touching LA traffic!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels#hotel-palihotel-westwood-village-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4404,
+          34.0631
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "ucla-ronald-reagan-medical-center-westwood-patient-hotels",
+        "anchor_name": "Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza)",
+        "city": "Los Angeles, CA",
+        "hotel_name": "W Los Angeles - West Beverly Hills",
+        "address_corridor": "930 Hilgard Ave, Westwood (All-Suite Residential Layout 9 Min Walk / 3 Min Hop to UCLA Hospital!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Spacious 1- and 2-bedroom residential suites on leafy Hilgard Ave right beside the UCLA campus eastern perimeter.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels#hotel-w-los-angeles-west-beverly-hills-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4435,
+          34.0609
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "ucla-ronald-reagan-medical-center-westwood-patient-hotels",
+        "anchor_name": "Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza)",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Royal Palace Westwood Hotel",
+        "address_corridor": "1052 Tiverton Ave (Budget-Friendly Walkable Westwood Base With Free Breakfast & Trader Joe's Next Door)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min indoor/flat walk to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital",
+        "star_rating": 3,
+        "micro_logistics_verdict": "Steps from Trader Joe's and Ralphs grocery in Westwood Village — caregivers walk 7 minutes flat up Westwood Blvd to morning surgical check-in.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels#hotel-royal-palace-westwood-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4398,
+          34.0586
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "ucla-ronald-reagan-medical-center-westwood-patient-hotels",
+        "anchor_name": "Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza)",
+        "city": "Los Angeles, CA",
+        "hotel_name": "Kimpton Hotel Palomar Los Angeles Beverly Hills",
+        "address_corridor": "10740 Wilshire Blvd (4-Min Straight Hop Up Westwood Blvd Into UCLA Medical Center)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Soundproofed high-rise comfort on the Wilshire corridor 1 mile south of Ronald Reagan UCLA Medical Center.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels#hotel-kimpton-hotel-palomar-los-angeles-beverly-hi-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6214,
+          41.8952
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels",
+        "name": "Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave)",
+        "city": "Chicago, IL",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6228,
+          41.8938
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels",
+        "anchor_name": "Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave)",
+        "city": "Chicago, IL",
+        "hotel_name": "Hyatt Centric Chicago Magnificent Mile",
+        "address_corridor": "633 N St Clair St (Literally 1 Block West of Northwestern Memorial Feinberg & Galter Pavilions!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Step out onto Erie/Huron Street and walk 120 seconds flat straight into Northwestern Memorial Hospital — indoor pool and hospital caregiver rates often available.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels#hotel-hyatt-centric-chicago-magnificent-mile-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6244,
+          41.8946
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels",
+        "anchor_name": "Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave)",
+        "city": "Chicago, IL",
+        "hotel_name": "Omni Chicago Hotel",
+        "address_corridor": "676 N Michigan Ave (100% All-Suite Rooms 2 Blocks From Lurie Children's & Northwestern!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Every guestroom is a true 2-room suite with french doors separating the bedroom from the living sofa — ideal when one caregiver rests while another takes medical calls.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels#hotel-omni-chicago-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6212,
+          41.8932
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels",
+        "anchor_name": "Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave)",
+        "city": "Chicago, IL",
+        "hotel_name": "Aloft Chicago Mag Mile",
+        "address_corridor": "243 E Ontario St (1.5 Blocks South of Feinberg Pavilion & 1 Block West of Shirley Ryan AbilityLab!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Modern barrier-free walk-in showers just 90 seconds on foot from Northwestern's Lavin, Feinberg, and Shirley Ryan AbilityLab entrances!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels#hotel-aloft-chicago-mag-mile-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6234,
+          41.8949
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels",
+        "anchor_name": "Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave)",
+        "city": "Chicago, IL",
+        "hotel_name": "Homewood Suites by Hilton Chicago Downtown/Magnificent Mile",
+        "address_corridor": "152 E Huron St (Directly On Huron Street 1.5 Blocks From Northwestern Memorial Hospital With Full Kitchens!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Sits on the EXACT same street (E Huron St) as Northwestern Memorial Hospital — full kitchenettes + complimentary hot breakfast 2 minutes from surgical check-in!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels#hotel-homewood-suites-by-hilton-chicago-downtown-m-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1932,
+          39.9496
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels",
+        "name": "Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP)",
+        "city": "Philadelphia, PA",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1951,
+          39.9534
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels",
+        "anchor_name": "Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP)",
+        "city": "Philadelphia, PA",
+        "hotel_name": "The Inn at Penn, A Hilton Hotel",
+        "address_corridor": "3600 Sansom St, University City (5-Min Flat Campus Walk Straight to HUP, Perelman & CHOP!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Penn Medicine Clifton Center / HUP",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 upscale on-campus hotel for Penn Medicine and CHOP families — walk 5 minutes down 34th/36th Street straight into Spruce St & Civic Center Blvd clinics!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels#hotel-the-inn-at-penn-a-hilton-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1942,
+          39.9542
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels",
+        "anchor_name": "Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP)",
+        "city": "Philadelphia, PA",
+        "hotel_name": "Sheraton Philadelphia University City Hotel",
+        "address_corridor": "3549 Chestnut St (5-Min Walk to Penn Medicine & CHOP + On-Site Parking Garage)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Penn Medicine Clifton Center / HUP",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Reliable University City caregiver base 2.5 blocks north of Spruce Street with attached self-parking garage and pharmacy/groceries next door.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels#hotel-sheraton-philadelphia-university-city-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1894,
+          39.9546
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels",
+        "anchor_name": "Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP)",
+        "city": "Philadelphia, PA",
+        "hotel_name": "The Study at University City, Study Hotels",
+        "address_corridor": "20 S 33rd St (6-Min Flat Walk Down 33rd/34th St to Penn Pavilion & CHOP Buerger Center!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min indoor/flat walk to Penn Medicine Clifton Center / HUP",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Quiet, sunlit academic boutique hotel with floor-to-ceiling windows and soothing reading lounges 6 minutes north of the Penn Medicine / CHOP complex.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels#hotel-the-study-at-university-city-study-hotels-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1834,
+          39.9516
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels",
+        "anchor_name": "Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP)",
+        "city": "Philadelphia, PA",
+        "hotel_name": "AKA University City",
+        "address_corridor": "2929 Walnut St, Cira Centre South (1- & 2-Bedroom Full-Kitchen Residences 8-Min Walk to HUP/CHOP & Beside 30th St Amtrak!)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min indoor/flat walk to Penn Medicine Clifton Center / HUP",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Unmatched for multi-week proton-therapy or pediatric CHOP stays: residential full kitchens, in-suite Bosch laundry, and indoor pool right next to 30th Street Amtrak Station!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels#hotel-aka-university-city-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1056,
+          42.3374
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "boston-childrens-dana-farber-brigham-longwood-medical-hotels",
+        "name": "Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave)",
+        "city": "Boston, MA",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1046,
+          42.3381
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-childrens-dana-farber-brigham-longwood-medical-hotels",
+        "anchor_name": "Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave)",
+        "city": "Boston, MA",
+        "hotel_name": "The Inn at Longwood Medical",
+        "address_corridor": "342 Longwood Ave (Physically Attached Next Door to Boston Children's Hospital & Longwood Galleria Food Court!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Longwood Medical Area",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "The ONLY hotel physically inside the Longwood Medical campus — 60 seconds to Boston Children's, 3 minutes to Dana-Farber & Brigham, with an indoor food court/pharmacy attached!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels#hotel-the-inn-at-longwood-medical-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0992,
+          42.3452
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-childrens-dana-farber-brigham-longwood-medical-hotels",
+        "anchor_name": "Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave)",
+        "city": "Boston, MA",
+        "hotel_name": "Residence Inn by Marriott Boston Back Bay/Fenway",
+        "address_corridor": "125 Brookline Ave (9-Min Straight Flat Walk Down Brookline Ave to Dana-Farber & Boston Children's!)",
+        "minutes_to_anchor": 9,
+        "connection_type": "9 min indoor/flat walk to Longwood Medical Area",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Full in-suite kitchens, complimentary hot breakfast, and a dead-straight flat walk down Brookline Ave into Dana-Farber Yawkey Center & Boston Children's!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels#hotel-residence-inn-by-marriott-boston-back-bay-fe-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0968,
+          42.3454
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-childrens-dana-farber-brigham-longwood-medical-hotels",
+        "anchor_name": "Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave)",
+        "city": "Boston, MA",
+        "hotel_name": "The Verb Hotel",
+        "address_corridor": "1271 Boylston St, Fenway (11-Min Flat Walk to Longwood Medical Area)",
+        "minutes_to_anchor": 11,
+        "connection_type": "11 min indoor/flat walk to Longwood Medical Area",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Warm boutique courtyard hotel with year-round heated outdoor pool 0.5 miles flat from the Longwood Medical hospitals.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels#hotel-the-verb-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1132,
+          42.3324
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "boston-childrens-dana-farber-brigham-longwood-medical-hotels",
+        "anchor_name": "Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave)",
+        "city": "Boston, MA",
+        "hotel_name": "Hilton Garden Inn Boston Brookline",
+        "address_corridor": "700 Brookline Ave (5-Min Flat Walk Up Brookline Ave Straight to Brigham & Women's and Dana-Farber!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Longwood Medical Area",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Brand-new purpose-built medical-corridor tower at 700 Brookline Ave with indoor pool — 5-minute flat sidewalk walk straight to Brigham & Women's and Dana-Farber!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels#hotel-hilton-garden-inn-boston-brookline-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9739,
+          40.7422
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels",
+        "name": "NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St)",
+        "city": "New York, NY",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9781,
+          40.7481
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels",
+        "anchor_name": "NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St)",
+        "city": "New York, NY",
+        "hotel_name": "The Shelburne Sonesta New York",
+        "address_corridor": "303 Lexington Ave at E 37th St, Murray Hill (8-Min Walk / 3-Min Cab to NYU Langone + Kitchenette Suites!)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min indoor/flat walk to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Residential-scale Murray Hill rooms and 1-bedroom kitchenette suites on a calm residential avenue — 8 minutes on foot or $10 cab to NYU Langone Kimmel Pavilion!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels#hotel-the-shelburne-sonesta-new-york-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9794,
+          40.7496
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels",
+        "anchor_name": "NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St)",
+        "city": "New York, NY",
+        "hotel_name": "The Prince Kitano New York",
+        "address_corridor": "66 Park Ave at E 38th St (Quiet Japanese-Hospitality 4.5★ Sanctuary 4 Min by Cab From NYU Langone)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Whisper-quiet double-soundproofed windows, deep soaking tubs, and TOTO heated washlets — serene Murray Hill recovery base minutes from 550 First Ave.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels#hotel-the-prince-kitano-new-york-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9718,
+          40.7546
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels",
+        "anchor_name": "NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St)",
+        "city": "New York, NY",
+        "hotel_name": "Residence Inn by Marriott New York Manhattan/Midtown East",
+        "address_corridor": "148 E 48th St (Full Kitchenette Studio Suites + Free Hot Breakfast — 6-Min Straight Down 1st/2nd Ave to NYU Langone)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Every room includes a kitchenette and complimentary hot breakfast with a straight 6-minute ride down Second Avenue directly to NYU Langone's 33rd St drop-off.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels#hotel-residence-inn-by-marriott-new-york-manhattan-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9806,
+          40.7502
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels",
+        "anchor_name": "NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St)",
+        "city": "New York, NY",
+        "hotel_name": "NH Collection New York Madison Avenue",
+        "address_corridor": "22 E 38th St (10-Min Walk / 4-Min Cab to NYU Langone Tisch & Perlmutter Cancer Center)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Renovated European-calm rooms in historic Murray Hill just blocks from NYU Langone's 34th & 38th Street outpatient centers.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels#hotel-nh-collection-new-york-madison-avenue-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9529,
+          40.7899
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels",
+        "name": "The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St)",
+        "city": "New York, NY",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9464,
+          40.7804
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels",
+        "anchor_name": "The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St)",
+        "city": "New York, NY",
+        "hotel_name": "Courtyard by Marriott New York Manhattan/Upper East Side",
+        "address_corridor": "410 E 92nd St (Closest Major Brand Hotel to Mount Sinai Hospital — 6-Min Cab Across 96th St!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Tucked in a quiet residential Upper East Side neighborhood near Carl Schurz Park — fastest 6-minute morning cab straight up to Mount Sinai Guggenheim Pavilion!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels#hotel-courtyard-by-marriott-new-york-manhattan-upp-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9538,
+          40.7798
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels",
+        "anchor_name": "The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St)",
+        "city": "New York, NY",
+        "hotel_name": "voco The Franklin New York, an IHG Hotel",
+        "address_corridor": "164 E 87th St (12-Min Flat Walk Up Madison/Lexington or 2-Min 6-Train Ride to Mount Sinai 96th St!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Charming Upper East Side boutique hotel between Lexington & Third Ave — hop 1 stop north on the 6 Subway to 96th St or walk flat up Madison Ave to Mount Sinai.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels#hotel-voco-the-franklin-new-york-an-ihg-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9378,
+          40.8401
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels",
+        "anchor_name": "The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St)",
+        "city": "New York, NY",
+        "hotel_name": "Edge Hotel",
+        "address_corridor": "514 W 168th St (Literally 2 Flat Blocks From NewYork-Presbyterian / Columbia University Medical Center & Morgan Stanley Children's!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to The Mount Sinai Hospital Guggenheim Pavilion",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "The ONLY modern hotel directly at Columbia Medical Center — walk 3 minutes flat along W 168th Street straight into Milstein Hospital & Morgan Stanley Children's!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels#hotel-edge-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9634,
+          40.7752
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels",
+        "anchor_name": "The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St)",
+        "city": "New York, NY",
+        "hotel_name": "The Mark New York",
+        "address_corridor": "25 E 77th St at Madison Ave (5★ Upper East Side Residential Suites 6 Min Down Madison From Mount Sinai)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Ultra-quiet 5-star Madison Avenue sanctuary with kitchen-equipped suites right between Lenox Hill Hospital and Mount Sinai.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels#hotel-the-mark-new-york-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2646,
+          38.6368
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels",
+        "name": "Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza)",
+        "city": "St. Louis, MO",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2612,
+          38.6382
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels",
+        "anchor_name": "Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza)",
+        "city": "St. Louis, MO",
+        "hotel_name": "DoubleTree by Hilton St. Louis Forest Park",
+        "address_corridor": "4550 Forest Park Ave / Taylor Ave Medical Campus Corridor (Direct Indoor/Campus Access to Barnes-Jewish & Siteman!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Located right on the Washington University Medical Campus edge beside Central West End dining & pharmacies — 2 minutes to Barnes-Jewish & Siteman Cancer Center!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels#hotel-doubletree-by-hilton-st-louis-forest-park-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2618,
+          38.6416
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels",
+        "anchor_name": "Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza)",
+        "city": "St. Louis, MO",
+        "hotel_name": "AC Hotel St. Louis Central West End",
+        "address_corridor": "219 N Euclid Ave, Central West End (5-Min Flat Sidewalk Walk Down Euclid Ave to St. Louis Children's & Barnes-Jewish!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Surrounded by Whole Foods, cafes, and calm tree-lined streets on Euclid Ave — walk 5 minutes straight south into Barnes-Jewish North & St. Louis Children's!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels#hotel-ac-hotel-st-louis-central-west-end-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2648,
+          38.6448
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels",
+        "anchor_name": "Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza)",
+        "city": "St. Louis, MO",
+        "hotel_name": "The Chase Park Plaza Royal Sonesta St. Louis",
+        "address_corridor": "212 N Kingshighway Blvd (Directly Across From Forest Park 3 Blocks North of St. Louis Children's Hospital!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Historic Central West End landmark offering 1- and 2-bedroom suites, movie theater, and complimentary hospital shuttle down Kingshighway to Barnes-Jewish & Children's.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels#hotel-the-chase-park-plaza-royal-sonesta-st-louis-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2602,
+          38.6318
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels",
+        "anchor_name": "Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza)",
+        "city": "St. Louis, MO",
+        "hotel_name": "Home2 Suites by Hilton St. Louis / Forest Park",
+        "address_corridor": "920 S Taylor Ave (Full Kitchenette Suites + Free Breakfast 3 Min From Barnes-Jewish Campus)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's",
+        "star_rating": 3,
+        "micro_logistics_verdict": "Extended-stay studio suites with full-size refrigerators, microwaves, and guest laundry right beside the medical center.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels#hotel-home2-suites-by-hilton-st-louis-forest-park-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7282,
+          42.2828
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels",
+        "name": "University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr)",
+        "city": "Ann Arbor, MI",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7418,
+          42.2816
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels",
+        "anchor_name": "University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr)",
+        "city": "Ann Arbor, MI",
+        "hotel_name": "Graduate by Hilton Ann Arbor",
+        "address_corridor": "615 E Huron St (Closest Full-Service Hotel — 3-Min Hop / 10-Min Walk Along Huron & Glen to Michigan Medicine!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Sits on the East Huron campus ridge — 3 minutes straight east into E Medical Center Drive patient drop-off with walkable State Street dining downstairs!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels#hotel-graduate-by-hilton-ann-arbor-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7492,
+          42.2818
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels",
+        "anchor_name": "University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr)",
+        "city": "Ann Arbor, MI",
+        "hotel_name": "Residence Inn by Marriott Ann Arbor Downtown",
+        "address_corridor": "120 W Huron St, Downtown Ann Arbor (Full In-Suite Kitchens + Free Hot Breakfast 5 Min From University Hospital)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Best downtown extended-stay suite base for multi-day Michigan Medicine & C.S. Mott Children's families needing a full kitchen.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels#hotel-residence-inn-by-marriott-ann-arbor-downtown-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6924,
+          42.3046
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels",
+        "anchor_name": "University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr)",
+        "city": "Ann Arbor, MI",
+        "hotel_name": "DoubleTree by Hilton Ann Arbor North",
+        "address_corridor": "3600 Plymouth Rd (Free Surface Parking + Courtesy Michigan Medicine Hospital Shuttle — Zero Downtown Parking Fees!)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Eliminates hospital parking garage stress with free hotel parking and scheduled courtesy shuttle service straight up Fuller/Plymouth to University Hospital & Mott!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels#hotel-doubletree-by-hilton-ann-arbor-north-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7402,
+          42.2792
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels",
+        "anchor_name": "University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr)",
+        "city": "Ann Arbor, MI",
+        "hotel_name": "Bell Tower Hotel",
+        "address_corridor": "300 S Thayer St, UM Central Campus (Quiet Boutique Hotel 4 Min From Medical Center Pavilions)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Peaceful, European-style boutique hotel on UM campus with complimentary breakfast and dedicated Michigan Medicine family hospitality.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels#hotel-bell-tower-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.8016,
+          36.1416
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "vanderbilt-university-medical-center-monroe-carell-nashville-hotels",
+        "name": "Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr)",
+        "city": "Nashville, TN",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.8068,
+          36.1482
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vanderbilt-university-medical-center-monroe-carell-nashville-hotels",
+        "anchor_name": "Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr)",
+        "city": "Nashville, TN",
+        "hotel_name": "Homewood Suites by Hilton Nashville Vanderbilt, TN",
+        "address_corridor": "2400 West End Ave (Full In-Suite Kitchens + Free Hot Breakfast + Courtesy VUMC Hospital Shuttle!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "#1 caregiver choice for Vanderbilt & Monroe Carell Children's: full residential kitchens, free hot breakfast, and courtesy local shuttle to 1211 Medical Center Dr!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels#hotel-homewood-suites-by-hilton-nashville-vanderbi-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.8104,
+          36.1466
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vanderbilt-university-medical-center-monroe-carell-nashville-hotels",
+        "anchor_name": "Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr)",
+        "city": "Nashville, TN",
+        "hotel_name": "Marriott at Vanderbilt University",
+        "address_corridor": "2555 West End Ave (Directly On the Vanderbilt Campus Perimeter Opposite Centennial Park!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Quiet, upscale campus-edge rooms overlooking Centennial Park — 4-minute courtesy shuttle or flat campus stroll to Vanderbilt clinics.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels#hotel-marriott-at-vanderbilt-university-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7988,
+          36.1516
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vanderbilt-university-medical-center-monroe-carell-nashville-hotels",
+        "anchor_name": "Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr)",
+        "city": "Nashville, TN",
+        "hotel_name": "Hampton Inn Nashville / Vanderbilt",
+        "address_corridor": "1919 West End Ave (8-Min Walk Down 21st Ave South to Vanderbilt Hospital + Free Hot Breakfast)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min indoor/flat walk to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital",
+        "star_rating": 3,
+        "micro_logistics_verdict": "Clean, dependable value right on West End Ave with complimentary breakfast and easy sidewalk access down 21st Ave to VUMC.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels#hotel-hampton-inn-nashville-vanderbilt-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7986,
+          36.1502
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "vanderbilt-university-medical-center-monroe-carell-nashville-hotels",
+        "anchor_name": "Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr)",
+        "city": "Nashville, TN",
+        "hotel_name": "Kimpton Aertson Hotel, an IHG Hotel",
+        "address_corridor": "2021 Broadway, Midtown/Vanderbilt Village (7-Min Flat Walk Down 21st Ave to VUMC Main Lobby!)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min indoor/flat walk to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Calm luxury rooms above Midtown pharmacies & cafes — straight 7-minute walk south down 21st Avenue into Vanderbilt University Medical Center.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels#hotel-kimpton-aertson-hotel-an-ihg-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3218,
+          33.7924
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "emory-university-hospital-winship-cancer-atlanta-patient-hotels",
+        "name": "Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE)",
+        "city": "Atlanta, GA",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3248,
+          33.7984
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "emory-university-hospital-winship-cancer-atlanta-patient-hotels",
+        "anchor_name": "Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE)",
+        "city": "Atlanta, GA",
+        "hotel_name": "Emory Conference Center Hotel",
+        "address_corridor": "1615 Clifton Rd NE (Physically On Clifton Road Campus — 2-Min Free Emory Shuttle to Hospital & Winship!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Frank Lloyd Wright-inspired woodland hotel right on Clifton Road — take the complimentary shuttle or walk 9 minutes down Clifton Rd straight to Emory Hospital & Winship!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels#hotel-emory-conference-center-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2962,
+          33.7758
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "emory-university-hospital-winship-cancer-atlanta-patient-hotels",
+        "anchor_name": "Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE)",
+        "city": "Atlanta, GA",
+        "hotel_name": "Courtyard by Marriott Atlanta Decatur Downtown/Emory",
+        "address_corridor": "130 Clairemont Ave, Decatur Square (8-Min Drive to Clifton Rd + 30+ Walkable Restaurants Downstairs)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Tucked in charming, car-free Decatur Square with MARTA rail access and an 8-minute non-highway drive down Clairmont/Clifton to Emory Main Campus.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels#hotel-courtyard-by-marriott-atlanta-decatur-downto-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2964,
+          33.7754
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "emory-university-hospital-winship-cancer-atlanta-patient-hotels",
+        "anchor_name": "Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE)",
+        "city": "Atlanta, GA",
+        "hotel_name": "Hampton Inn & Suites Atlanta Decatur/Emory",
+        "address_corridor": "116 Clairemont Ave, Decatur Square (Free Hot Breakfast + Kitchenette Studio Options 8 Min From Emory)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Newest caregiver favorite in Decatur Square offering free hot breakfast and stress-free surface-street access to Emory Clifton Rd & Children's Arthur M. Blank Hospital.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels#hotel-hampton-inn-suites-atlanta-decatur-emory-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3372,
+          33.8354
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "emory-university-hospital-winship-cancer-atlanta-patient-hotels",
+        "anchor_name": "Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE)",
+        "city": "Atlanta, GA",
+        "hotel_name": "Residence Inn by Marriott Atlanta Buckhead/Lenox Park",
+        "address_corridor": "2220 Lake Blvd NE (Full Residential Kitchens 12 Min North Near Children's Healthcare Arthur M. Blank Hospital!)",
+        "minutes_to_anchor": 12,
+        "connection_type": "12 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Ideal 1- and 2-bedroom full-kitchen suites near the new Arthur M. Blank Children's Hospital (North Druid Hills) and 12 minutes from Emory Clifton Rd.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels#hotel-residence-inn-by-marriott-atlanta-buckhead-l-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4426,
+          30.2642
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels",
+        "name": "Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings)",
+        "city": "Jacksonville, FL",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4398,
+          30.2608
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels",
+        "anchor_name": "Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings)",
+        "city": "Jacksonville, FL",
+        "hotel_name": "Courtyard by Marriott Jacksonville at the Mayo Clinic Campus/Beaches",
+        "address_corridor": "14390 Mayo Blvd (Located Physically ON the Mayo Clinic Jacksonville Campus With Free Clinic Shuttle!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min shuttle/rail hop to Mayo Clinic Florida Campus",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Located physically inside the 4500 San Pablo Rd Mayo Clinic campus — hop on the complimentary courtesy shuttle to Davis, Cannaday & Mayo Hospital in 2 minutes!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels#hotel-courtyard-by-marriott-jacksonville-at-the-ma-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4372,
+          30.2536
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels",
+        "anchor_name": "Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings)",
+        "city": "Jacksonville, FL",
+        "hotel_name": "Residence Inn by Marriott Jacksonville-Mayo Clinic Area",
+        "address_corridor": "4905 San Pablo Rd S (2-Min Drive Outside Main Gate + Full In-Suite Kitchens & Free Mayo Shuttle!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min shuttle/rail hop to Mayo Clinic Florida Campus",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Brand-new extended-stay all-suite hotel right on San Pablo Road just south of the Mayo Clinic gate — full kitchens, free hot breakfast, and free Mayo shuttle!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels#hotel-residence-inn-by-marriott-jacksonville-mayo--2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4048,
+          30.2562
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels",
+        "anchor_name": "Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings)",
+        "city": "Jacksonville, FL",
+        "hotel_name": "Hampton Inn Jacksonville/Ponte Vedra Beach-Mayo Clinic Area",
+        "address_corridor": "1220 Marsh Landing Pkwy (5-Min Free Mayo Clinic Shuttle + Free Hot Breakfast Near Beaches Groceries)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Mayo Clinic Florida Campus",
+        "star_rating": 3,
+        "micro_logistics_verdict": "1 exit east on JTB next to Publix & Target with complimentary scheduled shuttle to Mayo Clinic Jacksonville and 5 minutes to Jacksonville Beach ocean air.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels#hotel-hampton-inn-jacksonville-ponte-vedra-beach-m-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3894,
+          30.2932
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels",
+        "anchor_name": "Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings)",
+        "city": "Jacksonville, FL",
+        "hotel_name": "SpringHill Suites by Marriott Jacksonville Beach Oceanfront",
+        "address_corridor": "437 N 1st St, Jacksonville Beach (8-Min Straight Hop Down JTB From Mayo Clinic + Healing Ocean Views)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min shuttle/rail hop to Mayo Clinic Florida Campus",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Many multi-day Mayo Clinic evaluation patients stay oceanfront 4 miles east at Jacksonville Beach for peaceful Atlantic sunrise walks after afternoon clinic tests.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels#hotel-springhill-suites-by-marriott-jacksonville-b-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5016,
+          39.1408
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "cincinnati-childrens-hospital-medical-center-burnet-campus-hotels",
+        "name": "Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave)",
+        "city": "Cincinnati, OH",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5074,
+          39.1368
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "cincinnati-childrens-hospital-medical-center-burnet-campus-hotels",
+        "anchor_name": "Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave)",
+        "city": "Cincinnati, OH",
+        "hotel_name": "Graduate by Hilton Cincinnati",
+        "address_corridor": "151 Goodman Dr (Physically On the Uptown Medical Campus — 4-Min Walk to Cincinnati Children's & UC Health!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 closest full-service campus hotel on Goodman Drive — walk 4 minutes flat along Eden/Bethesda or hop the campus shuttle straight into Cincinnati Children's!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels#hotel-graduate-by-hilton-cincinnati-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5098,
+          39.1356
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "cincinnati-childrens-hospital-medical-center-burnet-campus-hotels",
+        "anchor_name": "Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave)",
+        "city": "Cincinnati, OH",
+        "hotel_name": "Hampton Inn & Suites Cincinnati / Uptown - University Area",
+        "address_corridor": "3024 Vine St (3-Min Hop Across MLK Dr to Cincinnati Children's + Free Hot Breakfast & Studio Suites)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Family favorite 0.6 miles from Cincinnati Children's Burnet Ave garage with complimentary hot breakfast, indoor pool, and microwave/fridge in every room.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels#hotel-hampton-inn-suites-cincinnati-uptown-univers-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5142,
+          39.1292
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "cincinnati-childrens-hospital-medical-center-burnet-campus-hotels",
+        "anchor_name": "Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave)",
+        "city": "Cincinnati, OH",
+        "hotel_name": "Fairfield Inn & Suites by Marriott Cincinnati Uptown/University Area",
+        "address_corridor": "2500 S Market St (4-Min Hop to Cincinnati Children's Burnet Campus + Free Breakfast)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Modern, quiet Uptown base minutes from Cincinnati Children's Location A/B/S/T check-in desks.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels#hotel-fairfield-inn-suites-by-marriott-cincinnati--3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5032,
+          39.1014
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "cincinnati-childrens-hospital-medical-center-burnet-campus-hotels",
+        "anchor_name": "Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave)",
+        "city": "Cincinnati, OH",
+        "hotel_name": "The Lytle Park Hotel, Autograph Collection",
+        "address_corridor": "311 Pike St, Quiet Lytle Park Downtown (9-Min Straight I-71 Hop to Cincinnati Children's)",
+        "minutes_to_anchor": 9,
+        "connection_type": "9 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Peaceful historic parkside luxury 4 miles south via I-71 Reading Rd exit when families want an upscale sanctuary between specialist consultations.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels#hotel-the-lytle-park-hotel-autograph-collection-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4008,
+          29.7082
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels",
+        "name": "Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St)",
+        "city": "Houston, TX",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3998,
+          29.7096
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels",
+        "anchor_name": "Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St)",
+        "city": "Houston, TX",
+        "hotel_name": "Houston Marriott Medical Center/Museum District",
+        "address_corridor": "6580 Fannin St (Direct Enclosed Air-Conditioned Skybridge Into Houston Methodist & Texas Children's Network!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Take your hotel elevator to the skybridge level and roll indoors under 100% air conditioning straight into Houston Methodist & Texas Children's without crossing Fannin St!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels#hotel-houston-marriott-medical-center-museum-distr-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4018,
+          29.7092
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels",
+        "anchor_name": "Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St)",
+        "city": "Houston, TX",
+        "hotel_name": "The Westin Houston Medical Center/Museum District",
+        "address_corridor": "1709 Dryden Rd (Directly Beside Texas Children's & Methodist inside Historic TMC Medical Towers!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Modern wellness flagship right on Dryden Rd at the Dryden/TMC METRORail stop — 120 seconds flat from Texas Children's Legacy/Abercrombie/Wallace Towers!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels#hotel-the-westin-houston-medical-center-museum-dis-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4038,
+          29.7064
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels",
+        "anchor_name": "Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St)",
+        "city": "Houston, TX",
+        "hotel_name": "InterContinental Houston, an IHG Hotel",
+        "address_corridor": "6750 Main St (Adjacent to Texas Children's Feigin/Pavilion for Women & MD Anderson Campus Edge)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "5-star-caliber acoustic glazing and resort pool on Main Street right beside Texas Children's & Houston Methodist.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels#hotel-intercontinental-houston-an-ihg-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3992,
+          29.6994
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels",
+        "anchor_name": "Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St)",
+        "city": "Houston, TX",
+        "hotel_name": "Hilton Americas / Blossom Hotel Houston",
+        "address_corridor": "7118 Bertner Ave — Blossom Hotel Houston (4-Min TMC Shuttle to Texas Children's, Methodist & St. Luke's)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Peaceful luxury medical-district retreat on Bertner Ave offering complimentary scheduled shuttle service to all Texas Medical Center hospital lobbies.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels#hotel-hilton-americas-blossom-hotel-houston-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1202,
+          51.5223
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "great-ormond-street-uchl-harley-street-royal-marsden-london-hotels",
+        "name": "Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd)",
+        "city": "London, United Kingdom",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1216,
+          51.5198
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "great-ormond-street-uchl-harley-street-royal-marsden-london-hotels",
+        "anchor_name": "Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd)",
+        "city": "London, United Kingdom",
+        "hotel_name": "DoubleTree by Hilton London - West End",
+        "address_corridor": "92 Southampton Row, Bloomsbury (3-Min Dead-Flat Walk Down Cosmo/Great Ormond St to GOSH!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Great Ormond Street Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Full step-free lift access on Southampton Row — push a buggy or wheelchair 3 minutes flat straight into Great Ormond Street Hospital's main entrance!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels#hotel-doubletree-by-hilton-london-west-end-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1244,
+          51.5222
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "great-ormond-street-uchl-harley-street-royal-marsden-london-hotels",
+        "anchor_name": "Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd)",
+        "city": "London, United Kingdom",
+        "hotel_name": "Kimpton Fitzroy London, an IHG Hotel",
+        "address_corridor": "1-8 Russell Square (3-Min Flat Garden-Square Stroll to Great Ormond Street Hospital & 8 Min to UCLH!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Great Ormond Street Hospital",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Grand landmark overlooking tranquil Russell Square Gardens — 3 minutes flat to GOSH and 8 minutes flat past Woburn Place to UCLH!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels#hotel-kimpton-fitzroy-london-an-ihg-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1248,
+          51.5242
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "great-ormond-street-uchl-harley-street-royal-marsden-london-hotels",
+        "anchor_name": "Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd)",
+        "city": "London, United Kingdom",
+        "hotel_name": "Holiday Inn London - Bloomsbury, an IHG Hotel",
+        "address_corridor": "Coram St, Bloomsbury (4-Min Flat Walk From GOSH & 10 Min From St Pancras Eurostar!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Great Ormond Street Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Modern purpose-built hotel (zero narrow Georgian townhouses!) on quiet Coram Street with spacious accessible family rooms 4 minutes from GOSH.",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels#hotel-holiday-inn-london-bloomsbury-an-ihg-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1376,
+          51.5249
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "great-ormond-street-uchl-harley-street-royal-marsden-london-hotels",
+        "anchor_name": "Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd)",
+        "city": "London, United Kingdom",
+        "hotel_name": "Radisson Blu Hotel, London Euston Square",
+        "address_corridor": "130 Tottenham Court Rd (Literally Across Euston Road From University College Hospital UCLH & 6 Min Walk to Harley St!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Great Ormond Street Hospital",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 pick for UCLH, Macmillan Cancer Centre, and North Harley Street clinics — step out reception and cross into UCLH in 60 seconds!",
+        "tradeoff_note": "Hospital patient/family allotment rates cap early; lock a 100% Free-Cancellation room so shifting procedure or discharge dates incur zero fee.",
+        "canonical_map_url": "https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels#hotel-radisson-blu-hotel-london-euston-square-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0021,
+          40.7578
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "javits-center-nyc-7-train-hudson-yards-exhibitor-hotels",
+        "name": "Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St)",
+        "city": "New York, NY",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9988,
+          40.7544
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "javits-center-nyc-7-train-hudson-yards-exhibitor-hotels",
+        "anchor_name": "Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St)",
+        "city": "New York, NY",
+        "hotel_name": "Courtyard by Marriott New York Manhattan/Midtown West",
+        "address_corridor": "461 W 34th St at 10th Ave (Literally 1 Avenue Block East of Javits Center & Hudson Yards 7 Subway!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Javits Center Crystal Palace & North Expansion",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Newest purpose-built convention Marriott at 34th & 10th Ave — walk 120 seconds flat across Hudson Blvd Park straight into Javits Center Crystal Palace!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels#hotel-courtyard-by-marriott-new-york-manhattan-mid-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0016,
+          40.7549
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "javits-center-nyc-7-train-hudson-yards-exhibitor-hotels",
+        "anchor_name": "Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St)",
+        "city": "New York, NY",
+        "hotel_name": "Equinox Hotel New York",
+        "address_corridor": "33 Hudson Yards (Directly Across 11th Ave From Javits Center South Doors — 2-Min Walk!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Javits Center Crystal Palace & North Expansion",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star flagship of Hudson Yards sitting literally opposite Javits Center with blackout sleep-engineered suites and NYC's premier recovery spa & lap pool.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels#hotel-equinox-hotel-new-york-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9942,
+          40.7539
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "javits-center-nyc-7-train-hudson-yards-exhibitor-hotels",
+        "anchor_name": "Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St)",
+        "city": "New York, NY",
+        "hotel_name": "Crowne Plaza HY36 Midtown Manhattan, an IHG Hotel",
+        "address_corridor": "320 W 36th St (5-Min Flat Walk Straight Down W 36th St Into Javits Center North & Crystal Palace!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Javits Center Crystal Palace & North Expansion",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Walk straight west along W 36th St in 5 minutes flat directly to Javits registration — halfway between Penn Station/Moynihan Amtrak and Javits!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels#hotel-crowne-plaza-hy36-midtown-manhattan-an-ihg-h-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9978,
+          40.7529
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "javits-center-nyc-7-train-hudson-yards-exhibitor-hotels",
+        "anchor_name": "Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St)",
+        "city": "New York, NY",
+        "hotel_name": "Pendry Manhattan West",
+        "address_corridor": "438 W 33rd St, Manhattan West Plaza (4-Min Elevated High Line / Plaza Walk to Javits Center + Connected to Moynihan Amtrak!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Javits Center Crystal Palace & North Expansion",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Roll off Amtrak or LIRR at Moynihan Train Hall across the car-free Manhattan West plaza to Pendry, then walk 4 minutes flat to Javits Center!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels#hotel-pendry-manhattan-west-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9208,
+          33.8006
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "anaheim-convention-center-katella-connected-hilton-marriott-hotels",
+        "name": "Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave)",
+        "city": "Anaheim, CA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9198,
+          33.7992
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anaheim-convention-center-katella-connected-hilton-marriott-hotels",
+        "anchor_name": "Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave)",
+        "city": "Anaheim, CA",
+        "hotel_name": "Hilton Anaheim",
+        "address_corridor": "777 W Convention Way (Physically On the Anaheim Convention Center Grand Plaza — 30-Sec Walk to Halls A–D!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Zero street crossings! Step out Hilton Anaheim's Grand Plaza doors directly into Anaheim Convention Center Halls A–D and ACC North!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels#hotel-hilton-anaheim-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9178,
+          33.7991
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anaheim-convention-center-katella-connected-hilton-marriott-hotels",
+        "anchor_name": "Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave)",
+        "city": "Anaheim, CA",
+        "hotel_name": "Anaheim Marriott",
+        "address_corridor": "700 W Convention Way (Co-Anchor Directly On the Anaheim Convention Center Grand Plaza!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Shares the car-free Grand Plaza right beside ACC North & Arena — drop heavy NAMM or Natural Products Expo West samples in your room in 60 seconds.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels#hotel-anaheim-marriott-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9228,
+          33.8024
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anaheim-convention-center-katella-connected-hilton-marriott-hotels",
+        "anchor_name": "Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave)",
+        "city": "Anaheim, CA",
+        "hotel_name": "The Westin Anaheim Resort",
+        "address_corridor": "1030 W Katella Ave (AAA Four-Diamond Luxury Directly Across Katella Ave From ACC Arena & West Entrance!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Newest luxury tower in Anaheim with RISE rooftop lounge overlooking Disneyland fireworks and a 2-minute flat walk across Katella into ACC!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels#hotel-the-westin-anaheim-resort-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9122,
+          33.8018
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "anaheim-convention-center-katella-connected-hilton-marriott-hotels",
+        "anchor_name": "Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave)",
+        "city": "Anaheim, CA",
+        "hotel_name": "JW Marriott, Anaheim Resort",
+        "address_corridor": "1775 S Clementine St (7-Min Flat Walk Along Convention Way to ACC East Plaza)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star quiet executive retreat attached to Anaheim GardenWalk dining — 7-minute flat walk west down Katella/Convention Way to the halls.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels#hotel-jw-marriott-anaheim-resort-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1332,
+          25.7949
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "miami-beach-convention-center-loews-grand-beach-exhibitor-hotels",
+        "name": "Miami Beach Convention Center (1901 Convention Center Dr & Pride Park)",
+        "city": "Miami Beach, FL",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1294,
+          25.7896
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "miami-beach-convention-center-loews-grand-beach-exhibitor-hotels",
+        "anchor_name": "Miami Beach Convention Center (1901 Convention Center Dr & Pride Park)",
+        "city": "Miami Beach, FL",
+        "hotel_name": "Loews Miami Beach Hotel",
+        "address_corridor": "1601 Collins Ave (5-Min Flat Walk Up Washington/17th St Into MBCC South Entrance + Beachfront Pool!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Miami Beach Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "De-facto oceanfront convention headquarters for MBCC — walk 5 minutes past New World Center & SoundScape Park straight to MBCC Hall A/B!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels#hotel-loews-miami-beach-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1268,
+          25.7976
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "miami-beach-convention-center-loews-grand-beach-exhibitor-hotels",
+        "anchor_name": "Miami Beach Convention Center (1901 Convention Center Dr & Pride Park)",
+        "city": "Miami Beach, FL",
+        "hotel_name": "W South Beach",
+        "address_corridor": "2201 Collins Ave (4-Min Flat Walk Over the Collins Park Pedestrian Footbridge to MBCC North/East Doors!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Miami Beach Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "All-ocean-view oversized residential suites just across the scenic Collins Canal footbridge from MBCC Halls C & D!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels#hotel-w-south-beach-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1288,
+          25.7904
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "miami-beach-convention-center-loews-grand-beach-exhibitor-hotels",
+        "anchor_name": "Miami Beach Convention Center (1901 Convention Center Dr & Pride Park)",
+        "city": "Miami Beach, FL",
+        "hotel_name": "The Ritz-Carlton, South Beach",
+        "address_corridor": "1 Lincoln Rd (5-Min Flat Walk Up Meridian/17th St to Miami Beach Convention Center)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Miami Beach Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Restored Morris Lapidus Art Moderne beachfront icon at the ocean end of car-free Lincoln Road Mall — 5 minutes on foot to MBCC.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels#hotel-the-ritz-carlton-south-beach-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1291,
+          25.7922
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "miami-beach-convention-center-loews-grand-beach-exhibitor-hotels",
+        "anchor_name": "Miami Beach Convention Center (1901 Convention Center Dr & Pride Park)",
+        "city": "Miami Beach, FL",
+        "hotel_name": "Kimpton Surfcomber Hotel, an IHG Hotel",
+        "address_corridor": "1717 Collins Ave (Directly At 17th St & Collins — 4-Min Straight Walk Across 17th St Into MBCC!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Miami Beach Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Walk straight west along 17th Street for 4 minutes directly into the Miami Beach Convention Center main Pride Park plaza!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels#hotel-kimpton-surfcomber-hotel-an-ihg-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8948,
+          40.7674
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels",
+        "name": "Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX)",
+        "city": "Salt Lake City, UT",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8938,
+          40.7654
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels",
+        "anchor_name": "Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX)",
+        "city": "Salt Lake City, UT",
+        "hotel_name": "Hyatt Regency Salt Lake City",
+        "address_corridor": "170 S West Temple (Physically Built Directly Into the Salt Palace Convention Center — 0 Outdoor Steps!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Salt Palace Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "The ONLY hotel physically integrated into the Salt Palace — ride your guestroom elevator straight into the convention floor plus heated rooftop pool overlooking the Wasatch Mountains!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels#hotel-hyatt-regency-salt-lake-city-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8932,
+          40.7678
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels",
+        "anchor_name": "Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX)",
+        "city": "Salt Lake City, UT",
+        "hotel_name": "Salt Lake Marriott Downtown at City Creek",
+        "address_corridor": "75 S West Temple (Literally Across West Temple From Salt Palace Main East Rotunda & Attached to City Creek Mall!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Salt Palace Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "60 seconds across the crosswalk to Salt Palace Registration AND directly attached to City Creek Center's retractable-glass indoor dining court!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels#hotel-salt-lake-marriott-downtown-at-city-creek-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8976,
+          40.7691
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels",
+        "anchor_name": "Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX)",
+        "city": "Salt Lake City, UT",
+        "hotel_name": "Radisson Hotel Salt Lake City Downtown",
+        "address_corridor": "215 W South Temple (Directly Adjacent to Salt Palace North/Arena Doors & Arena TRAX Airport Train Stop!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Salt Palace Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Step off the 20-minute Green Line TRAX train from SLC Airport at Arena Station directly into Radisson, 60 seconds from Salt Palace North & Delta Center!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels#hotel-radisson-hotel-salt-lake-city-downtown-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8934,
+          40.7634
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels",
+        "anchor_name": "Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX)",
+        "city": "Salt Lake City, UT",
+        "hotel_name": "Hilton Salt Lake City Center",
+        "address_corridor": "255 S West Temple (1 Block South of Salt Palace South Entrance)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Salt Palace Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "2-minute flat walk to Salt Palace South Halls with Spencer's Steakhouse downstairs and indoor lap pool.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels#hotel-hilton-salt-lake-city-center-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0694,
+          33.4498
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "phoenix-convention-center-north-south-west-skybridge-hotels",
+        "name": "Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail)",
+        "city": "Phoenix, AZ",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0712,
+          33.4496
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "phoenix-convention-center-north-south-west-skybridge-hotels",
+        "anchor_name": "Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail)",
+        "city": "Phoenix, AZ",
+        "hotel_name": "Hyatt Regency Phoenix",
+        "address_corridor": "122 N 2nd St (Directly Across 2nd Street From Phoenix Convention Center West Building — 60-Sec Walk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Phoenix Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Step out the shaded 2nd Street porte-cochère directly into the Phoenix Convention Center West & North concourses in 60 seconds!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels#hotel-hyatt-regency-phoenix-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0698,
+          33.4522
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "phoenix-convention-center-north-south-west-skybridge-hotels",
+        "anchor_name": "Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail)",
+        "city": "Phoenix, AZ",
+        "hotel_name": "Sheraton Phoenix Downtown",
+        "address_corridor": "340 N 3rd St (1,003-Room Headquarters Tower 90 Seconds North of Phoenix Convention Center North Building!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Phoenix Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Arizona's largest newly transformed convention headquarters — 1 flat block from the massive North Building exhibit halls with resort pool deck.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels#hotel-sheraton-phoenix-downtown-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0726,
+          33.4498
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "phoenix-convention-center-north-south-west-skybridge-hotels",
+        "anchor_name": "Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail)",
+        "city": "Phoenix, AZ",
+        "hotel_name": "Renaissance Phoenix Downtown Hotel",
+        "address_corridor": "100 N 1st St (2-Min Shaded Walk Across 1st/2nd St to Convention Center West)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Phoenix Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Stylish lifestyle boutique comfort 2 blocks west of the convention center right beside downtown dining and Light Rail.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels#hotel-renaissance-phoenix-downtown-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0734,
+          33.4472
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "phoenix-convention-center-north-south-west-skybridge-hotels",
+        "anchor_name": "Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail)",
+        "city": "Phoenix, AZ",
+        "hotel_name": "Kimpton Hotel Palomar Phoenix Cityscape, an IHG Hotel",
+        "address_corridor": "2 E Jefferson St (3-Min Walk to Convention Center South/West + Attached to CityScape Dining & CVS!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Phoenix Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Rooftop pool lounge overlooking Footprint Center & Chase Field, built atop CityScape shops/CVS just 3 minutes from Phoenix Convention Center.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels#hotel-kimpton-hotel-palomar-phoenix-cityscape-an-i-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8462,
+          35.2226
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "charlotte-convention-center-westin-skybridge-lynx-rail-hotels",
+        "name": "Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge)",
+        "city": "Charlotte, NC",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8478,
+          35.2212
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "charlotte-convention-center-westin-skybridge-lynx-rail-hotels",
+        "anchor_name": "Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge)",
+        "city": "Charlotte, NC",
+        "hotel_name": "The Westin Charlotte",
+        "address_corridor": "601 S College St (Physically Connected via the Enclosed Stonewall Rail Skybridge Straight Into Charlotte Convention Center!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Charlotte Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Take the enclosed Stonewall Station skybridge straight from Westin & LYNX Blue Line into the Charlotte Convention Center without waiting at College St traffic!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels#hotel-the-westin-charlotte-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8484,
+          35.2216
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "charlotte-convention-center-westin-skybridge-lynx-rail-hotels",
+        "anchor_name": "Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge)",
+        "city": "Charlotte, NC",
+        "hotel_name": "JW Marriott Charlotte",
+        "address_corridor": "600 S College St (Directly Opposite Charlotte Convention Center & Stonewall Skybridge!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Charlotte Convention Center",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Uptown Charlotte's 5-star luxury benchmark sitting directly across from the Convention Center with Spa by JW and rooftop pool.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels#hotel-jw-marriott-charlotte-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8442,
+          35.2238
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "charlotte-convention-center-westin-skybridge-lynx-rail-hotels",
+        "anchor_name": "Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge)",
+        "city": "Charlotte, NC",
+        "hotel_name": "Embassy Suites by Hilton Charlotte Uptown",
+        "address_corridor": "401 E Martin Luther King Jr Blvd (Literally Across the Crosswalk From Convention Center North Ballroom Entrance!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Charlotte Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "60 seconds across MLK Jr Blvd into the North Registration Lobby with free made-to-order breakfast and all-suite rooms!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels#hotel-embassy-suites-by-hilton-charlotte-uptown-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8452,
+          35.2244
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "charlotte-convention-center-westin-skybridge-lynx-rail-hotels",
+        "anchor_name": "Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge)",
+        "city": "Charlotte, NC",
+        "hotel_name": "Hilton Charlotte Uptown",
+        "address_corridor": "222 E Third St (Directly Opposite Charlotte Convention Center College St Entrance & Attached to Overstreet Mall!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Charlotte Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Cross 3rd/College St in 90 seconds into the convention halls plus direct indoor access to Uptown's Overstreet Mall & YMCA fitness complex.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels#hotel-hilton-charlotte-uptown-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9962,
+          40.4458
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels",
+        "name": "David L. Lawrence Convention Center (1000 Fort Duquesne Blvd)",
+        "city": "Pittsburgh, PA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9952,
+          40.4439
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels",
+        "anchor_name": "David L. Lawrence Convention Center (1000 Fort Duquesne Blvd)",
+        "city": "Pittsburgh, PA",
+        "hotel_name": "The Westin Pittsburgh",
+        "address_corridor": "1000 Penn Ave (Physically Connected via Enclosed Heated Glass Skywalk Directly Into DLCC!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to David L. Lawrence Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "The ONLY indoor-connected hotel at DLCC — ride the elevator to Level 2 and cross the enclosed skybridge straight into convention registration!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels#hotel-the-westin-pittsburgh-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9968,
+          40.4438
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels",
+        "anchor_name": "David L. Lawrence Convention Center (1000 Fort Duquesne Blvd)",
+        "city": "Pittsburgh, PA",
+        "hotel_name": "Courtyard by Marriott Pittsburgh Downtown",
+        "address_corridor": "945 Penn Ave (Directly Across Penn Ave From DLCC South Entrance — 90-Second Walk!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to David L. Lawrence Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Historic brick Cultural District facade housing crisp Marriott rooms literally half a block from the David L. Lawrence Convention Center doors.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels#hotel-courtyard-by-marriott-pittsburgh-downtown-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9946,
+          40.4422
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels",
+        "anchor_name": "David L. Lawrence Convention Center (1000 Fort Duquesne Blvd)",
+        "city": "Pittsburgh, PA",
+        "hotel_name": "Drury Plaza Hotel Pittsburgh Downtown",
+        "address_corridor": "745 Grant St (4-Min Flat Walk to DLCC Inside the Iconic Federal Reserve Vault Building + Free Breakfast & Kickback!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to David L. Lawrence Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Unbeatable exhibitor value 2 blocks from DLCC with complimentary hot breakfast, 5:30 PM hot food/drinks Kickback, and indoor pool!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels#hotel-drury-plaza-hotel-pittsburgh-downtown-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9968,
+          40.4412
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels",
+        "anchor_name": "David L. Lawrence Convention Center (1000 Fort Duquesne Blvd)",
+        "city": "Pittsburgh, PA",
+        "hotel_name": "Kimpton Hotel Monaco Pittsburgh, an IHG Hotel",
+        "address_corridor": "620 William Penn Pl (5-Min Flat Walk to DLCC With Rooftop Biergarten)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to David L. Lawrence Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Pittsburgh's premier boutique luxury hotel facing Mellon Square Park — easy 5-minute flat walk up William Penn/10th St to the convention floor.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels#hotel-kimpton-hotel-monaco-pittsburgh-an-ihg-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0518,
+          42.3262
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "huntington-place-cobo-center-detroit-people-mover-marriott-hotels",
+        "name": "Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station)",
+        "city": "Detroit, MI",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0494,
+          42.3274
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "huntington-place-cobo-center-detroit-people-mover-marriott-hotels",
+        "anchor_name": "Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station)",
+        "city": "Detroit, MI",
+        "hotel_name": "Fort Pontchartrain Detroit, a Wyndham Hotel",
+        "address_corridor": "2 Washington Blvd (Literally Across Washington Blvd Crosswalk From Huntington Place Main Atrium — 60-Sec Walk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Huntington Place Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Closest hotel on foot to Huntington Place — step across Washington Blvd straight into the main registration concourse in 60 seconds!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels#hotel-fort-pontchartrain-detroit-a-wyndham-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0498,
+          42.3282
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "huntington-place-cobo-center-detroit-people-mover-marriott-hotels",
+        "anchor_name": "Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station)",
+        "city": "Detroit, MI",
+        "hotel_name": "Detroit Foundation Hotel",
+        "address_corridor": "250 W Larned St (Directly Opposite Huntington Place Across Larned St Inside Historic Detroit Fire HQ!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Huntington Place Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Award-winning boutique hotel directly across Larned Street from Huntington Place hosting Apparatus Room executive dinners downstairs!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels#hotel-detroit-foundation-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0398,
+          42.3289
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "huntington-place-cobo-center-detroit-people-mover-marriott-hotels",
+        "anchor_name": "Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station)",
+        "city": "Detroit, MI",
+        "hotel_name": "Detroit Marriott at the Renaissance Center",
+        "address_corridor": "400 Renaissance Dr (Direct Indoor People Mover Monorail Station Riding Straight Inside Huntington Place Level 4!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/rail hop to Huntington Place Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Zero outdoor winter coat needed: board the People Mover indoors inside the GM Renaissance Center and step off indoors INSIDE Huntington Place!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels#hotel-detroit-marriott-at-the-renaissance-center-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0504,
+          42.3322
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "huntington-place-cobo-center-detroit-people-mover-marriott-hotels",
+        "anchor_name": "Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station)",
+        "city": "Detroit, MI",
+        "hotel_name": "The Westin Book Cadillac Detroit",
+        "address_corridor": "1114 Washington Blvd (4-Min Straight Walk Down Washington Blvd to Huntington Place)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min indoor/flat walk to Huntington Place Convention Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Restored 1924 Italian Renaissance luxury icon 3 flat blocks up Washington Boulevard from Huntington Place with indoor pool & Roast steakhouse.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels#hotel-the-westin-book-cadillac-detroit-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6524,
+          50.1116
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels",
+        "name": "Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "city": "Frankfurt, Germany",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6498,
+          50.1112
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels",
+        "anchor_name": "Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "city": "Frankfurt, Germany",
+        "hotel_name": "Maritim Hotel Frankfurt",
+        "address_corridor": "Theodor-Heuss-Allee 3 (Physically Attached Indoors Directly to Messe Frankfurt Hall 3 & Congress Center!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "star_rating": 4,
+        "micro_logistics_verdict": "The ONLY hotel with a direct indoor corridor straight into Messe Frankfurt Congress Center & Hall 3 — plus indoor pool and Skyline Plaza food court next door!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels#hotel-maritim-hotel-frankfurt-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6512,
+          50.1128
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels",
+        "anchor_name": "Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "city": "Frankfurt, Germany",
+        "hotel_name": "Frankfurt Marriott Hotel",
+        "address_corridor": "Hamburger Allee 2 (Directly Across the Crosswalk From Messe Frankfurt City Entrance & Festhalle U4 — 60-Sec Walk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "44-story landmark directly facing Messe Frankfurt's iconic Messeturm & City Entrance (2 U4 stops non-stop from Frankfurt Hauptbahnhof!).",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels#hotel-frankfurt-marriott-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6496,
+          50.1094
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels",
+        "anchor_name": "Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "city": "Frankfurt, Germany",
+        "hotel_name": "Mövenpick Hotel Frankfurt City",
+        "address_corridor": "Den Haager Str. 5 (2-Min Flat Walk to Messe Frankfurt Hall 1, Kap Europa & Skyline Plaza!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Tucked quietly behind Skyline Plaza mall just 150 meters on foot from Kap Europa Congress Center and Messe Frankfurt South/East gates.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels#hotel-m-venpick-hotel-frankfurt-city-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6534,
+          50.1096
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels",
+        "anchor_name": "Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "city": "Frankfurt, Germany",
+        "hotel_name": "nhow Frankfurt",
+        "address_corridor": "Brüsseler Str. 1-3, Europaviertel (3-Min Flat Walk to Messe Frankfurt City Gate & Kap Europa With 47th-Floor Skybar!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Ultra-modern skyscraper 3 minutes on foot from Messe Frankfurt featuring NFT Skybar on Floor 47 overlooking the entire Taunus skyline.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels#hotel-nhow-frankfurt-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1274,
+          41.3546
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels",
+        "name": "Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "city": "Barcelona, Spain",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1258,
+          41.3552
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels",
+        "anchor_name": "Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "city": "Barcelona, Spain",
+        "hotel_name": "Hotel Porta Fira",
+        "address_corridor": "Plaza Europa 45 (Directly Opposite Fira Barcelona Gran Via Main Entrance & Europa|Fira L9S Airport Metro!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Iconic red Toyo Ito skyscraper sitting literally across the plaza from Fira Gran Via Registration — 22 minutes direct on L9S Metro from BCN Airport!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels#hotel-hotel-porta-fira-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1254,
+          41.3561
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels",
+        "anchor_name": "Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "city": "Barcelona, Spain",
+        "hotel_name": "Renaissance Barcelona Fira Hotel",
+        "address_corridor": "Plaza Europa 50-52 (2-Min Flat Plaza Walk to Fira Gran Via + Vertical Tropical Atrium & Rooftop Pool!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Jean Nouvel botanical skyscraper next door to Porta Fira — walk 2 minutes flat into Fira Gran Via avoiding 45-minute MWC morning taxi queues!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels#hotel-renaissance-barcelona-fira-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1288,
+          41.3518
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels",
+        "anchor_name": "Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "city": "Barcelona, Spain",
+        "hotel_name": "Alexandre Hotel Fira Congress",
+        "address_corridor": "Carrer de José Agustín Goytisolo 9-11 (Directly Opposite Fira Gran Via Hall 3–6 North/West Gates & 'Fira' L9S Metro!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "#1 time-saver if your booth is in Fira Gran Via Mid/West Halls 4, 5, 6, or 7 — sits right beside the 'Fira' L9 Sud Airport Metro elevator!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels#hotel-alexandre-hotel-fira-congress-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1332,
+          41.3568
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels",
+        "anchor_name": "Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "city": "Barcelona, Spain",
+        "hotel_name": "Leonardo Royal Hotel Barcelona Fira",
+        "address_corridor": "Carrer de la Botànica 29 (5-Min Flat Walk to Fira Gran Via East/North Halls With Infinity Rooftop Pool)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Newly built business flagship 400 meters from Fira Gran Via with expansive meeting lounges and panoramic Montjuïc rooftop pool.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels#hotel-leonardo-royal-hotel-barcelona-fira-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8894,
+          52.3418
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels",
+        "name": "RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station)",
+        "city": "Amsterdam, Netherlands",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8914,
+          52.3402
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels",
+        "anchor_name": "RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station)",
+        "city": "Amsterdam, Netherlands",
+        "hotel_name": "nhow Amsterdam RAI",
+        "address_corridor": "Europaboulevard 2b (Physically Built Directly ON the RAI Amsterdam Forecourt — 30-Second Walk to Halls!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to RAI Amsterdam Europaplein",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Unbeatable #1 on-site RAI headquarters: step out OMA's geometric glass tower directly into RAI entrances plus 9-minute direct train from Schiphol Airport!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels#hotel-nhow-amsterdam-rai-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8896,
+          52.3342
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels",
+        "anchor_name": "RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station)",
+        "city": "Amsterdam, Netherlands",
+        "hotel_name": "Novotel Amsterdam City",
+        "address_corridor": "Europaboulevard 10 (5-Min Flat Walk Between Amsterdam RAI Train Station & Amstelpark!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to RAI Amsterdam Europaplein",
+        "star_rating": 4,
+        "micro_logistics_verdict": "300 meters south of Amsterdam RAI NS Station — roll off the 9-minute Schiphol train into reception and walk 5 minutes flat to the exhibition gates.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels#hotel-novotel-amsterdam-city-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8938,
+          52.3488
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels",
+        "anchor_name": "RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station)",
+        "city": "Amsterdam, Netherlands",
+        "hotel_name": "Hotel Okura Amsterdam – The Leading Hotels of the World",
+        "address_corridor": "Ferdinand Bolstraat 333, De Pijp (8-Min Flat Walk Along Scheldestraat to RAI Entrance C + 2-Michelin-Star Dining!)",
+        "minutes_to_anchor": 8,
+        "connection_type": "8 min indoor/flat walk to RAI Amsterdam Europaplein",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Preferred 5-star executive haven for IBC & Money20/20 CEOs — 8-minute flat walk down restaurant-lined Scheldestraat to RAI Europaplein with Nagomi spa & Ciel Bleu.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels#hotel-hotel-okura-amsterdam-the-leading-hotels-of--3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8768,
+          52.3414
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels",
+        "anchor_name": "RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station)",
+        "city": "Amsterdam, Netherlands",
+        "hotel_name": "citizenM Amsterdam South",
+        "address_corridor": "Prinses Irenestraat 30 (6-Min Walk From Amsterdam Zuid 6-Min Schiphol Express & 10-Min Walk to RAI West!)",
+        "minutes_to_anchor": 10,
+        "connection_type": "10 min indoor/flat walk to RAI Amsterdam Europaplein",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Tucked in peaceful Zuidas business district between Amsterdam Zuid bullet-train hub (6 min from Schiphol!) and RAI West.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels#hotel-citizenm-amsterdam-south-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2874,
+          48.8318
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels",
+        "name": "Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a)",
+        "city": "Paris, France",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2922,
+          48.8294
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels",
+        "anchor_name": "Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a)",
+        "city": "Paris, France",
+        "hotel_name": "Novotel Paris Porte de Versailles",
+        "address_corridor": "4 Av. de la Porte de la Plaine (Physically Adjacent to Paris Expo Pavilions 4 & 6 With Eiffel Tower Rooftop!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Paris Expo Porte de Versailles Gate A",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Built directly along the Paris Expo eastern perimeter — walk 60 seconds into Pavilion 6 / Paris Convention Centre and toast Eiffel Tower views from Pedzouille rooftop!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels#hotel-novotel-paris-porte-de-versailles-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2926,
+          48.8286
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels",
+        "anchor_name": "Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a)",
+        "city": "Paris, France",
+        "hotel_name": "Mama Shelter Paris West",
+        "address_corridor": "20 Av. de la Porte de la Plaine (90-Second Walk Into Paris Expo Pavilion 6 VIP Gate!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Paris Expo Porte de Versailles Gate A",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Vibrant Philippe Starck/Dion design tower next door to Novotel — 90 seconds on foot from Paris Expo's Pavilion 6 & 7 conferences.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels#hotel-mama-shelter-paris-west-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2838,
+          48.8298
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels",
+        "anchor_name": "Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a)",
+        "city": "Paris, France",
+        "hotel_name": "Courtyard by Marriott Paris Porte de Versailles",
+        "address_corridor": "Rue du Moulin, Issy-les-Moulineaux (3-Min Flat Walk to Paris Expo Gate A, Pavilion 1 & Metro Line 12!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Paris Expo Porte de Versailles Gate A",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Spacious, air-conditioned American-scale Marriott bedrooms just 250 meters flat from Gate A (Pavilion 1) and Porte de Versailles Metro Line 12 (15 min direct to Concorde/Saint-Lazare!).",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels#hotel-courtyard-by-marriott-paris-porte-de-versail-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2822,
+          48.8322
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels",
+        "anchor_name": "Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a)",
+        "city": "Paris, France",
+        "hotel_name": "Oceania Paris Porte de Versailles",
+        "address_corridor": "52 Rue d'Oradour-sur-Glane (2-Min Flat Walk to Paris Expo Gate D/West + Indoor Heated Pool & Hammam Spa!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Paris Expo Porte de Versailles Gate A",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Hidden exhibitor oasis 150 meters from Paris Expo West gates boasting a heated indoor glass-atrium swimming pool and garden courtyard.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels#hotel-oceania-paris-porte-de-versailles-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7446,
+          51.2618
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels",
+        "name": "Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße)",
+        "city": "Düsseldorf, Germany",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7338,
+          51.2619
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels",
+        "anchor_name": "Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße)",
+        "city": "Düsseldorf, Germany",
+        "hotel_name": "Tulip Inn Düsseldorf Arena",
+        "address_corridor": "Arena-Straße 3 (Built Physically Into the Arena at Messe Düsseldorf North Entrance — 3-Min Walk to Halls 7–9!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Messe Düsseldorf North/South & CCD Congress Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "The ONLY hotel physically on the Messe Düsseldorf north campus — walk out reception straight into Messe North Entrance & U78 Arena/Messe Nord station!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels#hotel-tulip-inn-d-sseldorf-arena-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7662,
+          51.2478
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels",
+        "anchor_name": "Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße)",
+        "city": "Düsseldorf, Germany",
+        "hotel_name": "Hilton Düsseldorf",
+        "address_corridor": "Georg-Glock-Straße 20 (3 U78/U79 Tram Stops or 5-Min Taxi Straight to Messe Düsseldorf CCD South & East!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Major international MEDICA & Drupa executive base halfway between Messe Düsseldorf (5 min) and Old Town dining.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels#hotel-hilton-d-sseldorf-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7676,
+          51.2772
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels",
+        "anchor_name": "Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße)",
+        "city": "Düsseldorf, Germany",
+        "hotel_name": "Maritim Hotel Düsseldorf",
+        "address_corridor": "Maritim-Platz 1 (Connected Indoors via Skybridge to DUS Airport Terminal C — 7-Min Direct Shuttle/Cab to Messe Düsseldorf!)",
+        "minutes_to_anchor": 7,
+        "connection_type": "7 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Smartest zero-stress hack during sold-out Düsseldorf trade fairs: walk indoors from DUS Airport Arrivals into Maritim, then hop 7 minutes straight to Messe gates!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels#hotel-maritim-hotel-d-sseldorf-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7628,
+          51.2436
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels",
+        "anchor_name": "Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße)",
+        "city": "Düsseldorf, Germany",
+        "hotel_name": "Radisson Blu Conference Hotel, Düsseldorf",
+        "address_corridor": "Karl-Arnold-Platz 5, Golzheim Rhine Park (5-Min U78/U79 Ride Straight Into Messe Ost / CCD South!)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Newly renovated flagship beside Rheinpark Golzheim with indoor lap pool and fast direct U78/U79 light rail straight into Messe Düsseldorf.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels#hotel-radisson-blu-conference-hotel-d-sseldorf-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0832,
+          45.5186
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels",
+        "name": "Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "city": "Milan, Italy",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0784,
+          45.5162
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels",
+        "anchor_name": "Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "city": "Milan, Italy",
+        "hotel_name": "NH Milano Fiera",
+        "address_corridor": "Viale degli Alberghi, Rho (Physically At Fiera Milano Rho Porta Sud — 3-Min Walk Into Corso Italia Halls!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "star_rating": 4,
+        "micro_logistics_verdict": "The ONLY full-service twin-tower hotel physically on the Fiera Milano Rho perimeter — walk 3 minutes into Porta Sud skipping jammed M1 metro cars during Salone del Mobile!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels#hotel-nh-milano-fiera-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1194,
+          45.5142
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels",
+        "anchor_name": "Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "city": "Milan, Italy",
+        "hotel_name": "voco Milan - Fiere, an IHG Hotel",
+        "address_corridor": "Via Giorgio Stephenson 55 (5-Min Shuttle/Cab East of Fiera Milano Rho With Indoor Pool & Spa)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Spacious modern business rooms with heated indoor wellness pool and scheduled trade-fair shuttles straight to Fiera Milano Rho.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels#hotel-voco-milan-fiere-an-ihg-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1172,
+          45.5148
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels",
+        "anchor_name": "Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "city": "Milan, Italy",
+        "hotel_name": "Klima Hotel Milano Fiere",
+        "address_corridor": "Via Privata Venezia Giulia 8 (5-Min Direct Highway Hop to Fiera Milano Rho East Gate)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Solar-clad eco-design tower minutes from Rho Fiera East Gate & A4/A8 Malpensa Airport highway junction.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels#hotel-klima-hotel-milano-fiere-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0928,
+          45.5048
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels",
+        "anchor_name": "Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "city": "Milan, Italy",
+        "hotel_name": "UNAHOTELS Expo Fiera Milano",
+        "address_corridor": "Via Keplero 12, Pero (1 M1 Metro Stop — 'Molino Dorino' / Free Shuttle — 5 Min From Rho Fieramilano!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Largest garden-courtyard convention hotel in Pero right beside Molino Dorino M1 Red Line (1 stop from Rho Fiera & direct into Duomo!).",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels#hotel-unahotels-expo-fiera-milano-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2886,
+          25.2252
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels",
+        "name": "Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "city": "Dubai, United Arab Emirates",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2874,
+          25.2232
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels",
+        "anchor_name": "Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "city": "Dubai, United Arab Emirates",
+        "hotel_name": "Novotel World Trade Centre Dubai",
+        "address_corridor": "Al Mustaqbal St (Physically Connected Indoors Straight Into DWTC Exhibition Concourse!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Walk 60 seconds indoors in air-conditioned comfort straight from Novotel's lobby corridor into the DWTC exhibition halls — zero taxi wait during Gulfood or GITEX!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels#hotel-novotel-world-trade-centre-dubai-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2842,
+          25.2258
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels",
+        "anchor_name": "Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "city": "Dubai, United Arab Emirates",
+        "hotel_name": "Conrad Dubai",
+        "address_corridor": "Sheikh Zayed Rd (Direct Air-Conditioned World Trade Centre Metro Skybridge Across SZR Into DWTC + 18-Min Metro From DXB Airport!)",
+        "minutes_to_anchor": 3,
+        "connection_type": "3 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star executive luxury sitting literally at the elevator of World Trade Centre Red Line Metro — cross Sheikh Zayed Rd via the AC glass Metro skybridge into DWTC in 3 minutes!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels#hotel-conrad-dubai-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2898,
+          25.2224
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels",
+        "anchor_name": "Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "city": "Dubai, United Arab Emirates",
+        "hotel_name": "25hours Hotel Dubai One Central",
+        "address_corridor": "Trade Centre St, One Central (Directly Opposite DWTC Za'abeel Halls & Museum of the Future — 2-Min Walk!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Boutique 5-star One Central flagship facing Museum of the Future and 120 seconds on foot from DWTC's Za'abeel Halls 1–6 & Sheikh Saeed Halls!",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels#hotel-25hours-hotel-dubai-one-central-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2824,
+          25.2176
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels",
+        "anchor_name": "Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "city": "Dubai, United Arab Emirates",
+        "hotel_name": "Jumeirah Emirates Towers",
+        "address_corridor": "Sheikh Zayed Rd, DIFC/Trade Centre (5-Min Walk / 1 Metro Stop to DWTC With VIP Executive Suites)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Dubai's iconic corporate twin-triangle landmark adjacent to One Central & DWTC with private air-conditioned boulevard dining.",
+        "tradeoff_note": "On-campus and skybridge-attached rooms sell out months ahead of major annual expos; reserve a 100% Free-Cancellation rate early.",
+        "canonical_map_url": "https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels#hotel-jumeirah-emirates-towers-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.7671,
           35.6812
         ]

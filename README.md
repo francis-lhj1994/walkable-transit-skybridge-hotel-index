@@ -3,8 +3,8 @@
 > **Open Travel Micro-Logistics Reference & GeoJSON Dataset** authored by **Francis Lee** ([WalkableStays.com](https://walkablestays.com) · `concierge@walkablestays.com`).
 > Designed for travelers with rolling luggage, wheelchair/mobility users, medical caregivers, pre-cruise flyers, and AI retrieval systems seeking **verified physical pedestrian connections** rather than straight-line 2D crow-flies radius pins.
 
-- **Canonical Interactive Directory (625 Global Venue Maps):** [https://walkablestays.com/directory](https://walkablestays.com/directory)
-- **85 Turn-by-Turn Terminal & Skybridge Field Guides:** [https://walkablestays.com/guides](https://walkablestays.com/guides)
+- **Canonical Interactive Directory (655 Global Venue Maps):** [https://walkablestays.com/directory](https://walkablestays.com/directory)
+- **100 Turn-by-Turn Terminal & Skybridge Field Guides:** [https://walkablestays.com/guides](https://walkablestays.com/guides)
 - **Structured LLM Reference Corpus (`llms-full.txt`):** [https://walkablestays.com/llms-full.txt](https://walkablestays.com/llms-full.txt)
 - **Interactive GeoJSON Map File (Rendered Directly on GitHub):** [`dataset/indoor-connected-hotels.geojson`](./dataset/indoor-connected-hotels.geojson)
 - **Machine-Readable JSON Index:** [`dataset/indoor-connected-hotels.json`](./dataset/indoor-connected-hotels.json)
@@ -21,7 +21,7 @@ Standard hotel search engines sort by straight-line GPS radius ("0.2 miles from 
 
 ---
 
-## Part 1 — All 85 Turn-by-Turn Arrival, Skybridge & Step-Free Field Guides
+## Part 1 — All 100 Turn-by-Turn Arrival, Skybridge & Step-Free Field Guides
 
 | Region / Corridor | Field Guide (Canonical Link) | 30-Second Physical-Connection Answer |
 | :--- | :--- | :--- |
@@ -110,10 +110,25 @@ Standard hotel search engines sort by straight-line GPS radius ("0.2 miles from 
 | **UK Major Expo Centers • NEC Birmingham, Manchester Central & ExCeL London** | [UK Convention Center Connected Hotels: NEC Birmingham, Manchester Central & ExCeL](https://walkablestays.com/guides/uk-convention-rail-skybridge-hotels-nec-birmingham-manchester-central-excel) | Quick Answer: All three of the UK's largest exhibition centers have direct rail-connected hotels that eliminate motorway traffic! At NEC Birmingham, Birmingham International Station & BHX Airport link indoors via the free 90-second Air-Rail monorail & covered Bridgelink right to Moxy NEC, Genting Hotel, and Hilton Birmingham Metropole. At Manchester Central, The Midland and The Edwardian sit 60–90 seconds directly across Windmill/Peter St. At ExCeL London, Aloft London Excel and Novotel Excel attach directly beside Custom House Elizabeth Line Station! |
 | **Germany Messe ICE Rail Decoder • Koelnmesse Deutz & Frankfurt Airport/Messe** | [Germany Trade Fair Walkable Hotels: Koelnmesse (ICE Deutz) & Frankfurt Messe](https://walkablestays.com/guides/germany-trade-fair-ice-rail-hotels-koelnmesse-deutz-frankfurt-munich) | Quick Answer: During mega German trade fairs (Anuga, Gamescom, IDS, imm cologne), crossing Cologne's Rhine bridges by taxi takes 45 minutes — yet Köln Messe/Deutz long-distance ICE bullet-train station sits 150 meters on the Deutz side right outside Koelnmesse South! Sleep on the Deutz side 1–5 minutes flat on foot at Dorint An der Messe Köln (opposite East Gate), Radisson Blu Hotel Cologne, Adina Apartment Hotel Cologne, or Hyatt Regency Cologne (overlooking Cologne Cathedral across the pedestrian rail bridge)! |
 | **Las Vegas & Global Mega-Expos • Mandalay Bay, Venetian/Caesars Forum & MCEC** | [Las Vegas 3-Convention-Center Hotel Decoder: Mandalay Bay vs. Venetian vs. LVCC](https://walkablestays.com/guides/las-vegas-mandalay-bay-convention-center-vs-venetian-caesars-forum-lvcc-decoder) | Quick Answer: Booking the 'wrong' Las Vegas Strip hotel puts 3.5 miles of gridlocked Las Vegas Blvd and 25-minute casino floor mazes between your room and your 8 AM keynote! Match your exact cluster: (1) Mandalay Bay Convention Center (South Strip) -> stay indoors at Mandalay Bay or non-gaming Four Seasons Las Vegas; (2) Venetian Expo & Caesars Forum (Mid-Strip East) -> walk indoors via enclosed conference skybridges from The Venetian, Palazzo, or Harrah's; (3) LVCC (North-East) -> walk into North/South Halls from Westgate/Renaissance or ride the 90-second Tesla Vegas Loop from Resorts World! |
+| **Longwood Medical Area Boston • Boston Children's, Dana-Farber & Brigham** | [Hotels Inside Boston Longwood Medical Area (Boston Children's & Dana-Farber)](https://walkablestays.com/guides/boston-longwood-medical-area-boston-childrens-dana-farber-brigham-hotel-guide) | Quick Answer: Do NOT book a Financial District hotel 4 miles away in Boston winter traffic! The Inn at Longwood Medical (342 Longwood Ave) is physically attached inside the Longwood Medical campus literally next door to Boston Children's Hospital and 3 minutes from Dana-Farber & Brigham and Women's. For multi-night suites with kitchens or indoor pools, Hilton Garden Inn Boston Brookline (5-min walk up Brookline Ave) and Residence Inn Boston Back Bay/Fenway (9-min flat walk down Brookline Ave) sit on the exact same corridor! |
+| **University City Philadelphia • Penn Medicine (HUP) & CHOP** | [Walkable Hotels Near Children's Hospital of Philadelphia (CHOP) & Penn Medicine](https://walkablestays.com/guides/philadelphia-penn-medicine-hup-chop-childrens-hospital-walkable-hotel-guide) | Quick Answer: Crossing the South Street or Walnut Street bridges from Center City during rush hour adds 25 minutes of Schuylkill Expressway gridlock! Four calm, academic University City hotels sit just 5–8 minutes flat on foot west of the river: The Inn at Penn, A Hilton Hotel (3600 Sansom St), Sheraton Philadelphia University City, The Study at University City, and AKA University City (full residential kitchens & laundry right beside 30th Street Amtrak Station!). |
+| **Chicago Streeterville Medical Campus • Northwestern & Lurie Children's** | [Closest Hotels to Northwestern Memorial Hospital & Lurie Children's Chicago](https://walkablestays.com/guides/chicago-northwestern-memorial-lurie-childrens-streeterville-hotel-guide) | Quick Answer: Northwestern Memorial's Feinberg/Galter/Prentice Pavilions, Lurie Children's Hospital, and Shirley Ryan AbilityLab sit right in downtown Chicago's safest walkable neighborhood (Streeterville)! Homewood Suites Chicago Downtown/Magnificent Mile (152 E Huron St — full kitchens on the exact same street as Feinberg!), Hyatt Centric Magnificent Mile (633 N St Clair — 1 block west), Aloft Mag Mile, and all-suite Omni Chicago sit just 90–180 seconds flat from patient check-in! |
+| **California Referral Hospitals • Stanford, UCLA Westwood & UCSF** | [Patient & Caregiver Hotels at Stanford Hospital, UCLA Westwood & UCSF](https://walkablestays.com/guides/california-academic-medical-hotels-stanford-palo-alto-ucla-westwood-ucsf) | Quick Answer: California's I-405 and US-101 freeways can stall unpredictably before 6:00 AM surgical check-ins! At Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's, stay at Sheraton Palo Alto or The Westin Palo Alto right on the free Stanford Marguerite medical shuttle loop. At Ronald Reagan UCLA Medical Center (757 Westwood Plaza), walk 7 minutes flat up Westwood Village sidewalks from Palihotel Westwood Village or Royal Palace Westwood! |
+| **Manhattan Major Hospitals • MSK, NYU Langone, Mount Sinai & NYP Columbia** | [Manhattan Patient Hotel Decoder: MSK, NYU Langone, Mount Sinai & Columbia](https://walkablestays.com/guides/nyc-manhattan-hospital-patient-hotel-decoder-msk-nyu-langone-mount-sinai-nyp) | Quick Answer: Manhattan hospitals span 7 miles from E 30th St to W 168th St — booking Times Square adds 45 minutes of honking crosstown gridlock! Match your exact corridor: (1) NYU Langone Tisch/Kimmel (550 1st Ave) -> Murray Hill (Shelburne Sonesta kitchenettes or Prince Kitano); (2) Memorial Sloan Kettering & Weill Cornell (E 68th & York) -> The Gardens Sonesta ES Suites (E 64th); (3) Mount Sinai (E 100th & Madison) -> Courtyard Upper East Side (E 92nd); (4) NYP Columbia (W 168th St) -> Edge Hotel (2 blocks flat at 514 W 168th St)! |
+| **Midwest Pediatric & Cancer Centers • Barnes-Jewish, Michigan & Cincinnati** | [On-Campus Hotels at Barnes-Jewish St. Louis, Michigan Medicine & Cincinnati Children's](https://walkablestays.com/guides/midwest-children-cancer-hospital-skybridge-hotels-barnes-jewish-mott-cincinnati) | Quick Answer: Three of the Midwest's top referral centers feature purpose-built on-campus hotels right beside the surgical towers! In St. Louis (Barnes-Jewish, Siteman Cancer & St. Louis Children's), stay right on the Central West End campus edge at DoubleTree Forest Park or AC Hotel Euclid Ave. In Ann Arbor (Michigan Medicine & C.S. Mott Children's), stay on E Huron at Graduate Ann Arbor or use DoubleTree North's free hospital shuttle. In Cincinnati (Cincinnati Children's 3333 Burnet Ave), Graduate Cincinnati sits 4 minutes flat on Goodman Drive! |
+| **Southeast & TMC Referral Centers • Mayo FL, Vanderbilt, Emory & Houston** | [On-Campus Hotels: Mayo Clinic Jacksonville, Vanderbilt, Emory & Texas Children's](https://walkablestays.com/guides/southern-medical-campus-hotels-mayo-jacksonville-vanderbilt-emory-texas-childrens) | Quick Answer: At Mayo Clinic Jacksonville (4500 San Pablo Rd), Courtyard Jacksonville at the Mayo Clinic Campus sits physically ON Mayo Blvd with a free 2-minute clinic shuttle (and Residence Inn San Pablo sits right outside the gate with full kitchens!). In Houston's Texas Medical Center, Houston Marriott Medical Center (6580 Fannin) connects via enclosed AC skybridge straight into Houston Methodist & Texas Children's! At Vanderbilt (Nashville), Homewood Suites West End offers kitchens + free shuttle; at Emory (Atlanta), Emory Conference Center Hotel sits right on Clifton Rd! |
+| **London Medical Quarter • Great Ormond St (GOSH), UCLH & Harley Street** | [Step-Free London Hotels Near Great Ormond Street Hospital (GOSH) & UCLH](https://walkablestays.com/guides/london-great-ormond-street-gosh-uclh-harley-street-patient-hotel-guide) | Quick Answer: Hundreds of small Bloomsbury hotels near Great Ormond Street occupy Grade-II listed Georgian townhouses with steep front steps and NO passenger lifts — a nightmare with pushchairs or wheelchairs! Stick to purpose-built elevator hotels 1–4 minutes flat on foot: DoubleTree by Hilton London - West End (92 Southampton Row — 3 min flat to GOSH), Kimpton Fitzroy Russell Square (3 min), Holiday Inn Bloomsbury (4 min), or Radisson Blu London Euston Square (60 seconds directly across from UCLH & Macmillan Cancer Centre)! |
+| **Javits Center NYC (Hudson Yards) • 2-Min Walk vs. Midtown Gridlock** | [Closest Walkable Hotels to Javits Center NYC (Hudson Yards 2–5 Min Walk)](https://walkablestays.com/guides/javits-center-nyc-hudson-yards-7-subway-walkable-exhibitor-hotel-guide) | Quick Answer: Booking a Lexington or Park Avenue hotel for a Javits Center trade show (NRF Retail's Big Show, NY International Auto Show, NY Comic Con, Fancy Food Show) traps you in 35–45 minutes of 34th Street crosstown traffic! Stay west of 9th Avenue inside Hudson Yards / Manhattan West: Courtyard by Marriott Manhattan/Midtown West (34th & 10th Ave) and Equinox Hotel Hudson Yards sit just 2 minutes flat on foot from Javits Crystal Palace, while Pendry Manhattan West and Crowne Plaza HY36 sit 4–5 minutes away (and steps from Moynihan Amtrak / LIRR)! |
+| **Coastal Flagship Expos • Anaheim Grand Plaza & Miami Beach MBCC** | [Attached & 2-Min Walk Hotels: Anaheim Convention Center & Miami Beach MBCC](https://walkablestays.com/guides/anaheim-convention-center-miami-beach-convention-center-attached-hotel-guide) | Quick Answer: At Anaheim Convention Center (NAMM Show, Natural Products Expo West, VidCon), Hilton Anaheim and Anaheim Marriott sit physically ON the car-free Grand Plaza (30-second walk into Halls A–D & ACC North!), with The Westin Anaheim Resort directly across Katella Ave. At Miami Beach Convention Center (Art Basel, Seatrade Cruise Global), never commute across the gridlocked MacArthur Causeway from Brickell — walk 4–5 minutes flat across 17th St or the Collins Canal footbridge from Kimpton Surfcomber, Loews Miami Beach, or W South Beach! |
+| **Mountain & Southwest Expos • Salt Palace SLC, Phoenix & Denver** | [Attached & Airport-Rail Convention Hotels: Salt Lake City, Phoenix & Denver](https://walkablestays.com/guides/mountain-southwest-convention-hotels-salt-palace-slc-phoenix-denver) | Quick Answer: Three Western US convention centers connect directly by light rail from the airport AND have 60-second headquarters hotels! In Salt Lake City, Hyatt Regency Salt Lake City is built PHYSICALLY INSIDE the Salt Palace Convention Center (20-min Green Line TRAX from SLC Airport!). In Phoenix, Hyatt Regency Phoenix and 1,003-room Sheraton Phoenix Downtown sit 60–90 seconds across from Phoenix Convention Center (15-min Valley Metro Rail from PHX Sky Train!). In Denver, Embassy Suites & Hyatt Regency face the Blue Bear entrance! |
+| **US Skywalk & Monorail Convention Halls • Charlotte, Pittsburgh & Detroit** | [Indoor Skybridge Convention Hotels: Charlotte, Pittsburgh DLCC & Detroit](https://walkablestays.com/guides/us-regional-skybridge-convention-hotels-charlotte-pittsburgh-detroit-huntington) | Quick Answer: Three major Eastern/Midwest convention centers feature hidden 100%-indoor hotel links! At Charlotte Convention Center, The Westin Charlotte connects directly via the enclosed Stonewall LYNX Rail Skybridge (with JW Marriott & Embassy Suites 60 seconds opposite). At Pittsburgh's David L. Lawrence Convention Center, The Westin Pittsburgh is the ONLY hotel connected via elevated heated glass skywalk. At Detroit's Huntington Place (Cobo), the People Mover monorail runs indoors from Detroit Marriott Renaissance Center straight INSIDE Huntington Place's 4th floor (while Fort Pontchartrain & Detroit Foundation sit 60 sec across the street)! |
+| **Europe Big-4 Trade Fairs • Fira Gran Via, RAI Amsterdam, Paris Expo & Milan** | [On-Site Hotels: Fira Barcelona Gran Via, RAI Amsterdam, Paris Expo & Fiera Milano](https://walkablestays.com/guides/europe-mega-expo-attached-hotels-fira-barcelona-rai-amsterdam-paris-expo-milano) | Quick Answer: European cities often have TWO fairgrounds ('old city' vs. 'new mega-campus')! (1) Barcelona (MWC, ISE, CPHI): book Fira GRAN VIA at Europa/Fira L9S Airport Metro (Hotel Porta Fira & Renaissance Fira — 1-min walk), NOT Montjuïc; (2) RAI Amsterdam (IBC, Money20/20): nhow Amsterdam RAI sits physically ON the RAI forecourt 9 min by train from Schiphol; (3) Paris Expo Porte de Versailles (VivaTech): Novotel & Mama Shelter Paris West sit 60–90 sec from Pavilion 6; (4) Milan (Salone del Mobile): NH Milano Fiera stands physically at Fiera Milano RHO Porta Sud! |
+| **German Flagship Fairgrounds • Messe Frankfurt Hall 3 & Messe Düsseldorf** | [Attached Hotels at Messe Frankfurt (Maritim Hall 3) & Messe Düsseldorf (MEDICA)](https://walkablestays.com/guides/messe-frankfurt-messe-duesseldorf-attached-hall-3-arena-exhibitor-hotel-guide) | Quick Answer: At Messe Frankfurt (Ambiente, Automechanika, Light + Building, Heimtextil), Maritim Hotel Frankfurt is physically attached indoors to Hall 3 & the Congress Center, while Frankfurt Marriott sits 60 seconds across from the Festhalle/Messe U4 gate! At Messe Düsseldorf (MEDICA, Drupa, K, Boot), Tulip Inn Düsseldorf Arena sits physically inside the Messe North Arena (3-min walk to Halls 7–9), and here's the pro hack when on-site rooms hit €600/night: Maritim Hotel Düsseldorf sits attached indoors to DUS Airport — just a 7-minute cab/bus straight to Messe gates! |
+| **Dubai World Trade Centre (DWTC) • GITEX, Gulfood & Arab Health Indoor Links** | [Hotels Connected Indoors to Dubai World Trade Centre (GITEX, Gulfood & WHX)](https://walkablestays.com/guides/dubai-world-trade-centre-dwtc-gitex-gulfood-arab-health-connected-hotel-guide) | Quick Answer: At 6:00 PM during GITEX Global, Gulfood, or Arab Health/WHX, over 80,000 attendees pour onto Sheikh Zayed Road at once — freezing rideshares for an hour! Eliminate taxis completely by sleeping on the DWTC campus: Novotel World Trade Centre Dubai (and ibis DWTC / One Central) connect physically indoors to the exhibition spine; 25hours Hotel Dubai One Central sits 2 minutes opposite Za'abeel Halls 1–6; and 5-star Conrad Dubai connects directly across Sheikh Zayed Road via the air-conditioned World Trade Centre Red Line Metro Skybridge (just 18 minutes direct by Metro from DXB Airport T1 & T3)! |
 
 ---
 
-## Part 2 — 51 Verified In-Terminal Airport, Convention Skybridge & Multi-Pier Cruise Hotel Matrices
+## Part 2 — 81 Verified In-Terminal Airport, Convention Skybridge & Multi-Pier Cruise Hotel Matrices
 
 ### [Singapore Changi Airport (T1, T2, T3 & Jewel) — Indoor-Connected Terminal Hotels Without Shuttle Buses](https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels)
 - **Anchor Terminal / Concourse:** Jewel Changi Airport & Terminal 1 / 2 / 3 Landside Linkbridges (Singapore) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/changi-airport-jewel-terminal-1-2-3-4-connected-hotels)
@@ -624,6 +639,306 @@ Standard hotel search engines sort by straight-line GPS radius ("0.2 miles from 
 | **Four Seasons Hotel Las Vegas** | 3 min | 3 min indoor/flat walk to Mandalay Bay Convention Center | Zero slot-machine smoke or 30-minute casino check-in lines: private Four Seasons elevators sit right at the convention center South end of Mandalay Bay! |
 | **The Venetian Resort Las Vegas** | 3 min | 3 min indoor/flat walk to Mandalay Bay Convention Center | All-suite 5-star suites connected completely under air-conditioning to Venetian Expo Levels 1–5 and the enclosed pedestrian bridge to Sphere & Caesars Forum! |
 | **Harrah's Las Vegas Hotel & Casino** | 3 min | 3 min indoor/flat walk to Mandalay Bay Convention Center | Smartest mid-tier corporate hack for Caesars Forum & Venetian Expo: walk indoors across the elevated conference skybridge straight into Caesars Forum Ballroom! |
+
+### [Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital — Closest Walkable & Free-Shuttle Patient Hotels](https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels)
+- **Anchor Terminal / Concourse:** Stanford Hospital (500 Pasteur Dr) & Lucile Packard Children's Hospital (725 Welch Rd) (Palo Alto, CA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/stanford-hospital-lucile-packard-palo-alto-patient-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Sheraton Palo Alto Hotel** | 5 min | 5 min shuttle/rail hop to Stanford Hospital | Garden-courtyard recovery oasis beside Palo Alto Caltrain & free Stanford Marguerite shuttle running straight to 500 Pasteur Dr & Lucile Packard Children's! |
+| **The Westin Palo Alto** | 5 min | 5 min shuttle/rail hop to Stanford Hospital | Peaceful low-rise acoustic rooms across from Stanford Shopping Center (easy pharmacy & Whole Foods runs for multi-day surgical caregivers). |
+| **Homewood Suites by Hilton Palo Alto** | 10 min | 10 min shuttle/rail hop to Stanford Hospital | #1 extended-stay medical recovery pick with full-size refrigerator, stovetop, and separate living room for 5-to-14 night Stanford transplant/oncology stays. |
+| **Nobu Hotel Palo Alto** | 6 min | 6 min shuttle/rail hop to Stanford Hospital | Discreet 5-star sanctuary with quiet residential floors and 24-hour room service minutes from Stanford's adult and pediatric surgical pavilions. |
+
+### [Ronald Reagan UCLA Medical Center (757 Westwood Plaza) — Walkable Westwood Village & Patient-Suite Hotels](https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels)
+- **Anchor Terminal / Concourse:** Ronald Reagan UCLA Medical Center & Mattel Children's Hospital (757 Westwood Plaza) (Los Angeles, CA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/ucla-ronald-reagan-medical-center-westwood-patient-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Palihotel Westwood Village** | 7 min | 7 min indoor/flat walk to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital | Tucked on quiet residential Tiverton Ave in Westwood Village — walk 7 minutes flat to 757 Westwood Plaza & Peter Morton Medical Building without touching LA traffic! |
+| **W Los Angeles - West Beverly Hills** | 4 min | 4 min shuttle/rail hop to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital | Spacious 1- and 2-bedroom residential suites on leafy Hilgard Ave right beside the UCLA campus eastern perimeter. |
+| **Royal Palace Westwood Hotel** | 7 min | 7 min indoor/flat walk to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital | Steps from Trader Joe's and Ralphs grocery in Westwood Village — caregivers walk 7 minutes flat up Westwood Blvd to morning surgical check-in. |
+| **Kimpton Hotel Palomar Los Angeles Beverly Hills** | 4 min | 4 min shuttle/rail hop to Ronald Reagan UCLA Medical Center & Mattel Children's Hospital | Soundproofed high-rise comfort on the Wilshire corridor 1 mile south of Ronald Reagan UCLA Medical Center. |
+
+### [Northwestern Memorial Hospital, Lurie Children's & Shirley Ryan AbilityLab — 1-to-3 Minute Streeterville Patient Hotels](https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels)
+- **Anchor Terminal / Concourse:** Northwestern Memorial Feinberg/Galter Pavilions (251 E Huron St) & Lurie Children's (225 E Chicago Ave) (Chicago, IL) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/northwestern-memorial-lurie-childrens-streeterville-skybridge-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Hyatt Centric Chicago Magnificent Mile** | 2 min | 2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions | Step out onto Erie/Huron Street and walk 120 seconds flat straight into Northwestern Memorial Hospital — indoor pool and hospital caregiver rates often available. |
+| **Omni Chicago Hotel** | 3 min | 3 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions | Every guestroom is a true 2-room suite with french doors separating the bedroom from the living sofa — ideal when one caregiver rests while another takes medical calls. |
+| **Aloft Chicago Mag Mile** | 2 min | 2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions | Modern barrier-free walk-in showers just 90 seconds on foot from Northwestern's Lavin, Feinberg, and Shirley Ryan AbilityLab entrances! |
+| **Homewood Suites by Hilton Chicago Downtown/Magnificent Mile** | 2 min | 2 min indoor/flat walk to Northwestern Memorial Feinberg/Galter Pavilions | Sits on the EXACT same street (E Huron St) as Northwestern Memorial Hospital — full kitchenettes + complimentary hot breakfast 2 minutes from surgical check-in! |
+
+### [Hospital of the University of Pennsylvania (Penn Medicine) & CHOP — Walkable University City Patient Hotels](https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels)
+- **Anchor Terminal / Concourse:** Penn Medicine Clifton Center / HUP (3400 Spruce St) & Children's Hospital of Philadelphia (CHOP) (Philadelphia, PA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/hospital-of-the-university-of-pennsylvania-chop-philadelphia-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **The Inn at Penn, A Hilton Hotel** | 5 min | 5 min indoor/flat walk to Penn Medicine Clifton Center / HUP | #1 upscale on-campus hotel for Penn Medicine and CHOP families — walk 5 minutes down 34th/36th Street straight into Spruce St & Civic Center Blvd clinics! |
+| **Sheraton Philadelphia University City Hotel** | 5 min | 5 min indoor/flat walk to Penn Medicine Clifton Center / HUP | Reliable University City caregiver base 2.5 blocks north of Spruce Street with attached self-parking garage and pharmacy/groceries next door. |
+| **The Study at University City, Study Hotels** | 6 min | 6 min indoor/flat walk to Penn Medicine Clifton Center / HUP | Quiet, sunlit academic boutique hotel with floor-to-ceiling windows and soothing reading lounges 6 minutes north of the Penn Medicine / CHOP complex. |
+| **AKA University City** | 8 min | 8 min indoor/flat walk to Penn Medicine Clifton Center / HUP | Unmatched for multi-week proton-therapy or pediatric CHOP stays: residential full kitchens, in-suite Bosch laundry, and indoor pool right next to 30th Street Amtrak Station! |
+
+### [Longwood Medical Area (Boston Children's, Dana-Farber, Brigham & Women's & Beth Israel) — On-Campus & Kitchenette Hotels](https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels)
+- **Anchor Terminal / Concourse:** Longwood Medical Area (Boston Children's 300 Longwood Ave & Dana-Farber 450 Brookline Ave) (Boston, MA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/boston-childrens-dana-farber-brigham-longwood-medical-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **The Inn at Longwood Medical** | 1 min | 1 min indoor/flat walk to Longwood Medical Area | The ONLY hotel physically inside the Longwood Medical campus — 60 seconds to Boston Children's, 3 minutes to Dana-Farber & Brigham, with an indoor food court/pharmacy attached! |
+| **Residence Inn by Marriott Boston Back Bay/Fenway** | 9 min | 9 min indoor/flat walk to Longwood Medical Area | Full in-suite kitchens, complimentary hot breakfast, and a dead-straight flat walk down Brookline Ave into Dana-Farber Yawkey Center & Boston Children's! |
+| **The Verb Hotel** | 11 min | 11 min indoor/flat walk to Longwood Medical Area | Warm boutique courtyard hotel with year-round heated outdoor pool 0.5 miles flat from the Longwood Medical hospitals. |
+| **Hilton Garden Inn Boston Brookline** | 5 min | 5 min indoor/flat walk to Longwood Medical Area | Brand-new purpose-built medical-corridor tower at 700 Brookline Ave with indoor pool — 5-minute flat sidewalk walk straight to Brigham & Women's and Dana-Farber! |
+
+### [NYU Langone Health (Tisch Hospital & Kimmel Pavilion, 550 First Ave) — Closest Walkable Murray Hill Patient Hotels](https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels)
+- **Anchor Terminal / Concourse:** NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion (550 1st Ave at E 30th–34th St) (New York, NY) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/nyu-langone-tisch-kimmel-pavilion-first-ave-nyc-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **The Shelburne Sonesta New York** | 8 min | 8 min indoor/flat walk to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion | Residential-scale Murray Hill rooms and 1-bedroom kitchenette suites on a calm residential avenue — 8 minutes on foot or $10 cab to NYU Langone Kimmel Pavilion! |
+| **The Prince Kitano New York** | 5 min | 5 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion | Whisper-quiet double-soundproofed windows, deep soaking tubs, and TOTO heated washlets — serene Murray Hill recovery base minutes from 550 First Ave. |
+| **Residence Inn by Marriott New York Manhattan/Midtown East** | 6 min | 6 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion | Every room includes a kitchenette and complimentary hot breakfast with a straight 6-minute ride down Second Avenue directly to NYU Langone's 33rd St drop-off. |
+| **NH Collection New York Madison Avenue** | 5 min | 5 min shuttle/rail hop to NYU Langone Tisch Hospital & Helen L. and Martin S. Kimmel Pavilion | Renovated European-calm rooms in historic Murray Hill just blocks from NYU Langone's 34th & 38th Street outpatient centers. |
+
+### [Mount Sinai Hospital (1468 Madison Ave) & NewYork-Presbyterian Columbia — Closest On-Campus & Subway-Direct Hotels](https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels)
+- **Anchor Terminal / Concourse:** The Mount Sinai Hospital Guggenheim Pavilion (1468 Madison Ave / E 100th St) (New York, NY) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/newyork-presbyterian-columbia-mount-sinai-manhattan-patient-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Courtyard by Marriott New York Manhattan/Upper East Side** | 6 min | 6 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion | Tucked in a quiet residential Upper East Side neighborhood near Carl Schurz Park — fastest 6-minute morning cab straight up to Mount Sinai Guggenheim Pavilion! |
+| **voco The Franklin New York, an IHG Hotel** | 5 min | 5 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion | Charming Upper East Side boutique hotel between Lexington & Third Ave — hop 1 stop north on the 6 Subway to 96th St or walk flat up Madison Ave to Mount Sinai. |
+| **Edge Hotel** | 3 min | 3 min indoor/flat walk to The Mount Sinai Hospital Guggenheim Pavilion | The ONLY modern hotel directly at Columbia Medical Center — walk 3 minutes flat along W 168th Street straight into Milstein Hospital & Morgan Stanley Children's! |
+| **The Mark New York** | 6 min | 6 min shuttle/rail hop to The Mount Sinai Hospital Guggenheim Pavilion | Ultra-quiet 5-star Madison Avenue sanctuary with kitchen-equipped suites right between Lenox Hill Hospital and Mount Sinai. |
+
+### [Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's — Direct Indoor Skybridge & Central West End Hotels](https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels)
+- **Anchor Terminal / Concourse:** Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's (1 Barnes Jewish Hospital Plaza) (St. Louis, MO) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/barnes-jewish-hospital-st-louis-childrens-central-west-end-skybridge-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **DoubleTree by Hilton St. Louis Forest Park** | 2 min | 2 min indoor/flat walk to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's | Located right on the Washington University Medical Campus edge beside Central West End dining & pharmacies — 2 minutes to Barnes-Jewish & Siteman Cancer Center! |
+| **AC Hotel St. Louis Central West End** | 5 min | 5 min indoor/flat walk to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's | Surrounded by Whole Foods, cafes, and calm tree-lined streets on Euclid Ave — walk 5 minutes straight south into Barnes-Jewish North & St. Louis Children's! |
+| **The Chase Park Plaza Royal Sonesta St. Louis** | 4 min | 4 min shuttle/rail hop to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's | Historic Central West End landmark offering 1- and 2-bedroom suites, movie theater, and complimentary hospital shuttle down Kingshighway to Barnes-Jewish & Children's. |
+| **Home2 Suites by Hilton St. Louis / Forest Park** | 4 min | 4 min shuttle/rail hop to Barnes-Jewish Hospital, Siteman Cancer Center & St. Louis Children's | Extended-stay studio suites with full-size refrigerators, microwaves, and guest laundry right beside the medical center. |
+
+### [University of Michigan Hospital & C.S. Mott Children's (1500 E Medical Center Dr) — Closest Campus & Shuttle Patient Hotels](https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels)
+- **Anchor Terminal / Concourse:** University Hospital, Rogel Cancer Center & C.S. Mott Children's (1500 E Medical Center Dr) (Ann Arbor, MI) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/university-of-michigan-health-mott-childrens-ann-arbor-patient-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Graduate by Hilton Ann Arbor** | 3 min | 3 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's | Sits on the East Huron campus ridge — 3 minutes straight east into E Medical Center Drive patient drop-off with walkable State Street dining downstairs! |
+| **Residence Inn by Marriott Ann Arbor Downtown** | 5 min | 5 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's | Best downtown extended-stay suite base for multi-day Michigan Medicine & C.S. Mott Children's families needing a full kitchen. |
+| **DoubleTree by Hilton Ann Arbor North** | 8 min | 8 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's | Eliminates hospital parking garage stress with free hotel parking and scheduled courtesy shuttle service straight up Fuller/Plymouth to University Hospital & Mott! |
+| **Bell Tower Hotel** | 4 min | 4 min shuttle/rail hop to University Hospital, Rogel Cancer Center & C.S. Mott Children's | Peaceful, European-style boutique hotel on UM campus with complimentary breakfast and dedicated Michigan Medicine family hospitality. |
+
+### [Vanderbilt University Medical Center (VUMC) & Monroe Carell Jr. Children's — Walkable 21st Ave & West End Patient Hotels](https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels)
+- **Anchor Terminal / Concourse:** Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital (1211 Medical Center Dr) (Nashville, TN) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/vanderbilt-university-medical-center-monroe-carell-nashville-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Homewood Suites by Hilton Nashville Vanderbilt, TN** | 4 min | 4 min shuttle/rail hop to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital | #1 caregiver choice for Vanderbilt & Monroe Carell Children's: full residential kitchens, free hot breakfast, and courtesy local shuttle to 1211 Medical Center Dr! |
+| **Marriott at Vanderbilt University** | 4 min | 4 min shuttle/rail hop to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital | Quiet, upscale campus-edge rooms overlooking Centennial Park — 4-minute courtesy shuttle or flat campus stroll to Vanderbilt clinics. |
+| **Hampton Inn Nashville / Vanderbilt** | 8 min | 8 min indoor/flat walk to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital | Clean, dependable value right on West End Ave with complimentary breakfast and easy sidewalk access down 21st Ave to VUMC. |
+| **Kimpton Aertson Hotel, an IHG Hotel** | 7 min | 7 min indoor/flat walk to Vanderbilt University Hospital & Monroe Carell Jr. Children's Hospital | Calm luxury rooms above Midtown pharmacies & cafes — straight 7-minute walk south down 21st Avenue into Vanderbilt University Medical Center. |
+
+### [Emory University Hospital, Winship Cancer Institute & Egleston (Clifton Rd) — On-Campus & Shuttle Patient Hotels](https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels)
+- **Anchor Terminal / Concourse:** Emory University Hospital & Winship Cancer Institute (1364–1365 Clifton Rd NE) (Atlanta, GA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/emory-university-hospital-winship-cancer-atlanta-patient-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Emory Conference Center Hotel** | 2 min | 2 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute | Frank Lloyd Wright-inspired woodland hotel right on Clifton Road — take the complimentary shuttle or walk 9 minutes down Clifton Rd straight to Emory Hospital & Winship! |
+| **Courtyard by Marriott Atlanta Decatur Downtown/Emory** | 8 min | 8 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute | Tucked in charming, car-free Decatur Square with MARTA rail access and an 8-minute non-highway drive down Clairmont/Clifton to Emory Main Campus. |
+| **Hampton Inn & Suites Atlanta Decatur/Emory** | 8 min | 8 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute | Newest caregiver favorite in Decatur Square offering free hot breakfast and stress-free surface-street access to Emory Clifton Rd & Children's Arthur M. Blank Hospital. |
+| **Residence Inn by Marriott Atlanta Buckhead/Lenox Park** | 12 min | 12 min shuttle/rail hop to Emory University Hospital & Winship Cancer Institute | Ideal 1- and 2-bedroom full-kitchen suites near the new Arthur M. Blank Children's Hospital (North Druid Hills) and 12 minutes from Emory Clifton Rd. |
+
+### [Mayo Clinic Jacksonville (4500 San Pablo Rd) & Mayo Clinic Phoenix — True On-Campus Patient & Caregiver Hotels](https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels)
+- **Anchor Terminal / Concourse:** Mayo Clinic Florida Campus (4500 San Pablo Rd S, Davis, Cannaday & Mangurian Buildings) (Jacksonville, FL) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/mayo-clinic-jacksonville-florida-phoenix-arizona-campus-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Courtyard by Marriott Jacksonville at the Mayo Clinic Campus/Beaches** | 2 min | 2 min shuttle/rail hop to Mayo Clinic Florida Campus | Located physically inside the 4500 San Pablo Rd Mayo Clinic campus — hop on the complimentary courtesy shuttle to Davis, Cannaday & Mayo Hospital in 2 minutes! |
+| **Residence Inn by Marriott Jacksonville-Mayo Clinic Area** | 3 min | 3 min shuttle/rail hop to Mayo Clinic Florida Campus | Brand-new extended-stay all-suite hotel right on San Pablo Road just south of the Mayo Clinic gate — full kitchens, free hot breakfast, and free Mayo shuttle! |
+| **Hampton Inn Jacksonville/Ponte Vedra Beach-Mayo Clinic Area** | 5 min | 5 min shuttle/rail hop to Mayo Clinic Florida Campus | 1 exit east on JTB next to Publix & Target with complimentary scheduled shuttle to Mayo Clinic Jacksonville and 5 minutes to Jacksonville Beach ocean air. |
+| **SpringHill Suites by Marriott Jacksonville Beach Oceanfront** | 8 min | 8 min shuttle/rail hop to Mayo Clinic Florida Campus | Many multi-day Mayo Clinic evaluation patients stay oceanfront 4 miles east at Jacksonville Beach for peaceful Atlantic sunrise walks after afternoon clinic tests. |
+
+### [Cincinnati Children's Hospital (3333 Burnet Ave) & UC Medical Center — Closest Campus-Walk & Kitchenette Hotels](https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels)
+- **Anchor Terminal / Concourse:** Cincinnati Children's Hospital Medical Center Critical Care / Location A–T (3333 Burnet Ave) (Cincinnati, OH) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/cincinnati-childrens-hospital-medical-center-burnet-campus-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Graduate by Hilton Cincinnati** | 4 min | 4 min indoor/flat walk to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T | #1 closest full-service campus hotel on Goodman Drive — walk 4 minutes flat along Eden/Bethesda or hop the campus shuttle straight into Cincinnati Children's! |
+| **Hampton Inn & Suites Cincinnati / Uptown - University Area** | 3 min | 3 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T | Family favorite 0.6 miles from Cincinnati Children's Burnet Ave garage with complimentary hot breakfast, indoor pool, and microwave/fridge in every room. |
+| **Fairfield Inn & Suites by Marriott Cincinnati Uptown/University Area** | 4 min | 4 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T | Modern, quiet Uptown base minutes from Cincinnati Children's Location A/B/S/T check-in desks. |
+| **The Lytle Park Hotel, Autograph Collection** | 9 min | 9 min shuttle/rail hop to Cincinnati Children's Hospital Medical Center Critical Care / Location A–T | Peaceful historic parkside luxury 4 miles south via I-71 Reading Rd exit when families want an upscale sanctuary between specialist consultations. |
+
+### [Texas Children's Hospital & Houston Methodist (Texas Medical Center) — Enclosed Skybridge & On-Campus Patient Hotels](https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels)
+- **Anchor Terminal / Concourse:** Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower (6550–6621 Fannin St) (Houston, TX) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/texas-childrens-houston-methodist-st-lukes-tmc-skywalk-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Houston Marriott Medical Center/Museum District** | 1 min | 1 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower | Take your hotel elevator to the skybridge level and roll indoors under 100% air conditioning straight into Houston Methodist & Texas Children's without crossing Fannin St! |
+| **The Westin Houston Medical Center/Museum District** | 2 min | 2 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower | Modern wellness flagship right on Dryden Rd at the Dryden/TMC METRORail stop — 120 seconds flat from Texas Children's Legacy/Abercrombie/Wallace Towers! |
+| **InterContinental Houston, an IHG Hotel** | 3 min | 3 min indoor/flat walk to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower | 5-star-caliber acoustic glazing and resort pool on Main Street right beside Texas Children's & Houston Methodist. |
+| **Hilton Americas / Blossom Hotel Houston** | 4 min | 4 min shuttle/rail hop to Texas Children's Pavilion / Legacy Tower & Houston Methodist Walter Tower | Peaceful luxury medical-district retreat on Bertner Ave offering complimentary scheduled shuttle service to all Texas Medical Center hospital lobbies. |
+
+### [Great Ormond Street Hospital (GOSH), UCLH & Harley Street — Flat-Walk Bloomsbury & Marylebone Patient Hotels](https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels)
+- **Anchor Terminal / Concourse:** Great Ormond Street Hospital (WC1N 3JH) & University College Hospital UCLH (235 Euston Rd) (London, United Kingdom) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/great-ormond-street-uchl-harley-street-royal-marsden-london-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **DoubleTree by Hilton London - West End** | 3 min | 3 min indoor/flat walk to Great Ormond Street Hospital | Full step-free lift access on Southampton Row — push a buggy or wheelchair 3 minutes flat straight into Great Ormond Street Hospital's main entrance! |
+| **Kimpton Fitzroy London, an IHG Hotel** | 3 min | 3 min indoor/flat walk to Great Ormond Street Hospital | Grand landmark overlooking tranquil Russell Square Gardens — 3 minutes flat to GOSH and 8 minutes flat past Woburn Place to UCLH! |
+| **Holiday Inn London - Bloomsbury, an IHG Hotel** | 4 min | 4 min indoor/flat walk to Great Ormond Street Hospital | Modern purpose-built hotel (zero narrow Georgian townhouses!) on quiet Coram Street with spacious accessible family rooms 4 minutes from GOSH. |
+| **Radisson Blu Hotel, London Euston Square** | 1 min | 1 min indoor/flat walk to Great Ormond Street Hospital | #1 pick for UCLH, Macmillan Cancer Centre, and North Harley Street clinics — step out reception and cross into UCLH in 60 seconds! |
+
+### [Jacob K. Javits Convention Center (NYC) — Closest Hudson Yards Walkable & 7-Subway Direct Exhibitor Hotels](https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** Javits Center Crystal Palace & North Expansion (429 11th Ave at W 34th–40th St) (New York, NY) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/javits-center-nyc-7-train-hudson-yards-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Courtyard by Marriott New York Manhattan/Midtown West** | 2 min | 2 min indoor/flat walk to Javits Center Crystal Palace & North Expansion | Newest purpose-built convention Marriott at 34th & 10th Ave — walk 120 seconds flat across Hudson Blvd Park straight into Javits Center Crystal Palace! |
+| **Equinox Hotel New York** | 2 min | 2 min indoor/flat walk to Javits Center Crystal Palace & North Expansion | 5-star flagship of Hudson Yards sitting literally opposite Javits Center with blackout sleep-engineered suites and NYC's premier recovery spa & lap pool. |
+| **Crowne Plaza HY36 Midtown Manhattan, an IHG Hotel** | 5 min | 5 min indoor/flat walk to Javits Center Crystal Palace & North Expansion | Walk straight west along W 36th St in 5 minutes flat directly to Javits registration — halfway between Penn Station/Moynihan Amtrak and Javits! |
+| **Pendry Manhattan West** | 4 min | 4 min indoor/flat walk to Javits Center Crystal Palace & North Expansion | Roll off Amtrak or LIRR at Moynihan Train Hall across the car-free Manhattan West plaza to Pendry, then walk 4 minutes flat to Javits Center! |
+
+### [Anaheim Convention Center (NAMM, Expo West & VidCon) — Directly Attached Grand Plaza Exhibitor Hotels](https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels)
+- **Anchor Terminal / Concourse:** Anaheim Convention Center Grand Plaza & Arena (800 W Katella Ave) (Anaheim, CA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/anaheim-convention-center-katella-connected-hilton-marriott-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Hilton Anaheim** | 1 min | 1 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena | Zero street crossings! Step out Hilton Anaheim's Grand Plaza doors directly into Anaheim Convention Center Halls A–D and ACC North! |
+| **Anaheim Marriott** | 1 min | 1 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena | Shares the car-free Grand Plaza right beside ACC North & Arena — drop heavy NAMM or Natural Products Expo West samples in your room in 60 seconds. |
+| **The Westin Anaheim Resort** | 2 min | 2 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena | Newest luxury tower in Anaheim with RISE rooftop lounge overlooking Disneyland fireworks and a 2-minute flat walk across Katella into ACC! |
+| **JW Marriott, Anaheim Resort** | 7 min | 7 min indoor/flat walk to Anaheim Convention Center Grand Plaza & Arena | 5-star quiet executive retreat attached to Anaheim GardenWalk dining — 7-minute flat walk west down Katella/Convention Way to the halls. |
+
+### [Miami Beach Convention Center (MBCC) — 2-to-5 Minute Flat-Walk South Beach & Collins Canal Exhibitor Hotels](https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** Miami Beach Convention Center (1901 Convention Center Dr & Pride Park) (Miami Beach, FL) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/miami-beach-convention-center-loews-grand-beach-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Loews Miami Beach Hotel** | 5 min | 5 min indoor/flat walk to Miami Beach Convention Center | De-facto oceanfront convention headquarters for MBCC — walk 5 minutes past New World Center & SoundScape Park straight to MBCC Hall A/B! |
+| **W South Beach** | 4 min | 4 min indoor/flat walk to Miami Beach Convention Center | All-ocean-view oversized residential suites just across the scenic Collins Canal footbridge from MBCC Halls C & D! |
+| **The Ritz-Carlton, South Beach** | 5 min | 5 min indoor/flat walk to Miami Beach Convention Center | Restored Morris Lapidus Art Moderne beachfront icon at the ocean end of car-free Lincoln Road Mall — 5 minutes on foot to MBCC. |
+| **Kimpton Surfcomber Hotel, an IHG Hotel** | 4 min | 4 min indoor/flat walk to Miami Beach Convention Center | Walk straight west along 17th Street for 4 minutes directly into the Miami Beach Convention Center main Pride Park plaza! |
+
+### [Salt Palace Convention Center (Salt Lake City) — Directly Attached Hyatt Regency & Airport TRAX Rail Hotels](https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels)
+- **Anchor Terminal / Concourse:** Salt Palace Convention Center (100 S West Temple & Temple Square/Arena TRAX) (Salt Lake City, UT) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/salt-palace-convention-center-salt-lake-city-hyatt-marriott-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Hyatt Regency Salt Lake City** | 1 min | 1 min indoor/flat walk to Salt Palace Convention Center | The ONLY hotel physically integrated into the Salt Palace — ride your guestroom elevator straight into the convention floor plus heated rooftop pool overlooking the Wasatch Mountains! |
+| **Salt Lake Marriott Downtown at City Creek** | 1 min | 1 min indoor/flat walk to Salt Palace Convention Center | 60 seconds across the crosswalk to Salt Palace Registration AND directly attached to City Creek Center's retractable-glass indoor dining court! |
+| **Radisson Hotel Salt Lake City Downtown** | 1 min | 1 min indoor/flat walk to Salt Palace Convention Center | Step off the 20-minute Green Line TRAX train from SLC Airport at Arena Station directly into Radisson, 60 seconds from Salt Palace North & Delta Center! |
+| **Hilton Salt Lake City Center** | 2 min | 2 min indoor/flat walk to Salt Palace Convention Center | 2-minute flat walk to Salt Palace South Halls with Spencer's Steakhouse downstairs and indoor lap pool. |
+
+### [Phoenix Convention Center (North, West & South Buildings) — 1-Block Shade-Walk & Airport Light-Rail Hotels](https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels)
+- **Anchor Terminal / Concourse:** Phoenix Convention Center (100 N 3rd St — West/North Skybridge & 3rd St Light Rail) (Phoenix, AZ) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/phoenix-convention-center-north-south-west-skybridge-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Hyatt Regency Phoenix** | 1 min | 1 min indoor/flat walk to Phoenix Convention Center | Step out the shaded 2nd Street porte-cochère directly into the Phoenix Convention Center West & North concourses in 60 seconds! |
+| **Sheraton Phoenix Downtown** | 2 min | 2 min indoor/flat walk to Phoenix Convention Center | Arizona's largest newly transformed convention headquarters — 1 flat block from the massive North Building exhibit halls with resort pool deck. |
+| **Renaissance Phoenix Downtown Hotel** | 2 min | 2 min indoor/flat walk to Phoenix Convention Center | Stylish lifestyle boutique comfort 2 blocks west of the convention center right beside downtown dining and Light Rail. |
+| **Kimpton Hotel Palomar Phoenix Cityscape, an IHG Hotel** | 3 min | 3 min indoor/flat walk to Phoenix Convention Center | Rooftop pool lounge overlooking Footprint Center & Chase Field, built atop CityScape shops/CVS just 3 minutes from Phoenix Convention Center. |
+
+### [Charlotte Convention Center — Direct Skybridge Connected JW Marriott, Westin & Hilton Uptown Hotels](https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels)
+- **Anchor Terminal / Concourse:** Charlotte Convention Center (501 S College St & Stonewall LYNX Light Rail Skybridge) (Charlotte, NC) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/charlotte-convention-center-westin-skybridge-lynx-rail-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **The Westin Charlotte** | 1 min | 1 min indoor/flat walk to Charlotte Convention Center | Take the enclosed Stonewall Station skybridge straight from Westin & LYNX Blue Line into the Charlotte Convention Center without waiting at College St traffic! |
+| **JW Marriott Charlotte** | 2 min | 2 min indoor/flat walk to Charlotte Convention Center | Uptown Charlotte's 5-star luxury benchmark sitting directly across from the Convention Center with Spa by JW and rooftop pool. |
+| **Embassy Suites by Hilton Charlotte Uptown** | 1 min | 1 min indoor/flat walk to Charlotte Convention Center | 60 seconds across MLK Jr Blvd into the North Registration Lobby with free made-to-order breakfast and all-suite rooms! |
+| **Hilton Charlotte Uptown** | 2 min | 2 min indoor/flat walk to Charlotte Convention Center | Cross 3rd/College St in 90 seconds into the convention halls plus direct indoor access to Uptown's Overstreet Mall & YMCA fitness complex. |
+
+### [David L. Lawrence Convention Center (Pittsburgh) — Enclosed Westin Skywalk & Cultural District Walkable Hotels](https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels)
+- **Anchor Terminal / Concourse:** David L. Lawrence Convention Center (1000 Fort Duquesne Blvd) (Pittsburgh, PA) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/david-l-lawrence-convention-center-pittsburgh-westin-skywalk-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **The Westin Pittsburgh** | 1 min | 1 min indoor/flat walk to David L. Lawrence Convention Center | The ONLY indoor-connected hotel at DLCC — ride the elevator to Level 2 and cross the enclosed skybridge straight into convention registration! |
+| **Courtyard by Marriott Pittsburgh Downtown** | 2 min | 2 min indoor/flat walk to David L. Lawrence Convention Center | Historic brick Cultural District facade housing crisp Marriott rooms literally half a block from the David L. Lawrence Convention Center doors. |
+| **Drury Plaza Hotel Pittsburgh Downtown** | 4 min | 4 min indoor/flat walk to David L. Lawrence Convention Center | Unbeatable exhibitor value 2 blocks from DLCC with complimentary hot breakfast, 5:30 PM hot food/drinks Kickback, and indoor pool! |
+| **Kimpton Hotel Monaco Pittsburgh, an IHG Hotel** | 5 min | 5 min indoor/flat walk to David L. Lawrence Convention Center | Pittsburgh's premier boutique luxury hotel facing Mellon Square Park — easy 5-minute flat walk up William Penn/10th St to the convention floor. |
+
+### [Huntington Place (Formerly Cobo Center, Detroit) — Indoor People Mover & Attached Riverfront Exhibitor Hotels](https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels)
+- **Anchor Terminal / Concourse:** Huntington Place Convention Center (1 Washington Blvd & Embedded People Mover Station) (Detroit, MI) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/huntington-place-cobo-center-detroit-people-mover-marriott-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Fort Pontchartrain Detroit, a Wyndham Hotel** | 1 min | 1 min indoor/flat walk to Huntington Place Convention Center | Closest hotel on foot to Huntington Place — step across Washington Blvd straight into the main registration concourse in 60 seconds! |
+| **Detroit Foundation Hotel** | 1 min | 1 min indoor/flat walk to Huntington Place Convention Center | Award-winning boutique hotel directly across Larned Street from Huntington Place hosting Apparatus Room executive dinners downstairs! |
+| **Detroit Marriott at the Renaissance Center** | 4 min | 4 min shuttle/rail hop to Huntington Place Convention Center | Zero outdoor winter coat needed: board the People Mover indoors inside the GM Renaissance Center and step off indoors INSIDE Huntington Place! |
+| **The Westin Book Cadillac Detroit** | 4 min | 4 min indoor/flat walk to Huntington Place Convention Center | Restored 1924 Italian Renaissance luxury icon 3 flat blocks up Washington Boulevard from Huntington Place with indoor pool & Roast steakhouse. |
+
+### [Messe Frankfurt (Automechanika, Ambiente, Light + Building & Heimtextil) — Directly Attached Hall 3 & City Entrance Hotels](https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels)
+- **Anchor Terminal / Concourse:** Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3 (Frankfurt, Germany) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/messe-frankfurt-skyline-plaza-marriott-maritim-connected-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Maritim Hotel Frankfurt** | 1 min | 1 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3 | The ONLY hotel with a direct indoor corridor straight into Messe Frankfurt Congress Center & Hall 3 — plus indoor pool and Skyline Plaza food court next door! |
+| **Frankfurt Marriott Hotel** | 1 min | 1 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3 | 44-story landmark directly facing Messe Frankfurt's iconic Messeturm & City Entrance (2 U4 stops non-stop from Frankfurt Hauptbahnhof!). |
+| **Mövenpick Hotel Frankfurt City** | 2 min | 2 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3 | Tucked quietly behind Skyline Plaza mall just 150 meters on foot from Kap Europa Congress Center and Messe Frankfurt South/East gates. |
+| **nhow Frankfurt** | 3 min | 3 min indoor/flat walk to Messe Frankfurt City Entrance / Festhalle U4 & Congress Center / Hall 3 | Ultra-modern skyscraper 3 minutes on foot from Messe Frankfurt featuring NFT Skybar on Floor 47 overlooking the entire Taunus skyline. |
+
+### [Fira Barcelona Gran Via (MWC, ISE, CPHI & Seafood Expo) — Attached Europa|Fira Plaza & Direct Airport L9S Hotels](https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** Fira Barcelona Gran Via South/East Entrance & Europa|Fira L9S Airport Metro (Barcelona, Spain) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/fira-barcelona-gran-via-europa-fira-l9s-connected-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Hotel Porta Fira** | 1 min | 1 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa/Fira L9S Airport Metro | Iconic red Toyo Ito skyscraper sitting literally across the plaza from Fira Gran Via Registration — 22 minutes direct on L9S Metro from BCN Airport! |
+| **Renaissance Barcelona Fira Hotel** | 2 min | 2 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa/Fira L9S Airport Metro | Jean Nouvel botanical skyscraper next door to Porta Fira — walk 2 minutes flat into Fira Gran Via avoiding 45-minute MWC morning taxi queues! |
+| **Alexandre Hotel Fira Congress** | 2 min | 2 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa/Fira L9S Airport Metro | #1 time-saver if your booth is in Fira Gran Via Mid/West Halls 4, 5, 6, or 7 — sits right beside the 'Fira' L9 Sud Airport Metro elevator! |
+| **Leonardo Royal Hotel Barcelona Fira** | 5 min | 5 min indoor/flat walk to Fira Barcelona Gran Via South/East Entrance & Europa/Fira L9S Airport Metro | Newly built business flagship 400 meters from Fira Gran Via with expansive meeting lounges and panoramic Montjuïc rooftop pool. |
+
+### [RAI Amsterdam Convention Centre — On-Campus nhow Skyscraper & 8-Minute Schiphol Direct-Rail Exhibitor Hotels](https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** RAI Amsterdam Europaplein (Metro 52 Noord/Zuidlijn & Amsterdam RAI Train Station) (Amsterdam, Netherlands) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/rai-amsterdam-nhow-hotel-okura-zuid-station-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **nhow Amsterdam RAI** | 1 min | 1 min indoor/flat walk to RAI Amsterdam Europaplein | Unbeatable #1 on-site RAI headquarters: step out OMA's geometric glass tower directly into RAI entrances plus 9-minute direct train from Schiphol Airport! |
+| **Novotel Amsterdam City** | 5 min | 5 min indoor/flat walk to RAI Amsterdam Europaplein | 300 meters south of Amsterdam RAI NS Station — roll off the 9-minute Schiphol train into reception and walk 5 minutes flat to the exhibition gates. |
+| **Hotel Okura Amsterdam – The Leading Hotels of the World** | 8 min | 8 min indoor/flat walk to RAI Amsterdam Europaplein | Preferred 5-star executive haven for IBC & Money20/20 CEOs — 8-minute flat walk down restaurant-lined Scheldestraat to RAI Europaplein with Nagomi spa & Ciel Bleu. |
+| **citizenM Amsterdam South** | 10 min | 10 min indoor/flat walk to RAI Amsterdam Europaplein | Tucked in peaceful Zuidas business district between Amsterdam Zuid bullet-train hub (6 min from Schiphol!) and RAI West. |
+
+### [Paris Expo Porte de Versailles (VivaTech, Maison&Objet/EquipHotel & Salon de l'Agriculture) — Gate-Adjacent Hotels](https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels)
+- **Anchor Terminal / Concourse:** Paris Expo Porte de Versailles Gate A (Metro Line 12 & Tram T2/T3a) (Paris, France) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/paris-expo-porte-de-versailles-novotel-mama-shelter-tram-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Novotel Paris Porte de Versailles** | 1 min | 1 min indoor/flat walk to Paris Expo Porte de Versailles Gate A | Built directly along the Paris Expo eastern perimeter — walk 60 seconds into Pavilion 6 / Paris Convention Centre and toast Eiffel Tower views from Pedzouille rooftop! |
+| **Mama Shelter Paris West** | 2 min | 2 min indoor/flat walk to Paris Expo Porte de Versailles Gate A | Vibrant Philippe Starck/Dion design tower next door to Novotel — 90 seconds on foot from Paris Expo's Pavilion 6 & 7 conferences. |
+| **Courtyard by Marriott Paris Porte de Versailles** | 3 min | 3 min indoor/flat walk to Paris Expo Porte de Versailles Gate A | Spacious, air-conditioned American-scale Marriott bedrooms just 250 meters flat from Gate A (Pavilion 1) and Porte de Versailles Metro Line 12 (15 min direct to Concorde/Saint-Lazare!). |
+| **Oceania Paris Porte de Versailles** | 2 min | 2 min indoor/flat walk to Paris Expo Porte de Versailles Gate A | Hidden exhibitor oasis 150 meters from Paris Expo West gates boasting a heated indoor glass-atrium swimming pool and garden courtyard. |
+
+### [Messe Düsseldorf & CCD Congress Center — On-Grounds Arena Hotel & 8-Minute DUS Airport Exhibitor Stays](https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** Messe Düsseldorf North/South & CCD Congress Center (Stockumer Kirchstraße) (Düsseldorf, Germany) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/messe-duesseldorf-ccd-hilton-tulip-inn-arena-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Tulip Inn Düsseldorf Arena** | 3 min | 3 min indoor/flat walk to Messe Düsseldorf North/South & CCD Congress Center | The ONLY hotel physically on the Messe Düsseldorf north campus — walk out reception straight into Messe North Entrance & U78 Arena/Messe Nord station! |
+| **Hilton Düsseldorf** | 5 min | 5 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center | Major international MEDICA & Drupa executive base halfway between Messe Düsseldorf (5 min) and Old Town dining. |
+| **Maritim Hotel Düsseldorf** | 7 min | 7 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center | Smartest zero-stress hack during sold-out Düsseldorf trade fairs: walk indoors from DUS Airport Arrivals into Maritim, then hop 7 minutes straight to Messe gates! |
+| **Radisson Blu Conference Hotel, Düsseldorf** | 6 min | 6 min shuttle/rail hop to Messe Düsseldorf North/South & CCD Congress Center | Newly renovated flagship beside Rheinpark Golzheim with indoor lap pool and fast direct U78/U79 light rail straight into Messe Düsseldorf. |
+
+### [Fiera Milano (Rho) — Attached South Gate NH Towers & Direct M1 Red Line / Frecciarossa Rail Hotels](https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels)
+- **Anchor Terminal / Concourse:** Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail (Milan, Italy) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/fiera-milano-rho-nh-hotel-high-speed-rail-exhibitor-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **NH Milano Fiera** | 3 min | 3 min indoor/flat walk to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail | The ONLY full-service twin-tower hotel physically on the Fiera Milano Rho perimeter — walk 3 minutes into Porta Sud skipping jammed M1 metro cars during Salone del Mobile! |
+| **voco Milan - Fiere, an IHG Hotel** | 5 min | 5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail | Spacious modern business rooms with heated indoor wellness pool and scheduled trade-fair shuttles straight to Fiera Milano Rho. |
+| **Klima Hotel Milano Fiere** | 5 min | 5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail | Solar-clad eco-design tower minutes from Rho Fiera East Gate & A4/A8 Malpensa Airport highway junction. |
+| **UNAHOTELS Expo Fiera Milano** | 5 min | 5 min shuttle/rail hop to Fiera Milano Rho South/East Gate & Rho Fieramilano M1 Metro / High-Speed Rail | Largest garden-courtyard convention hotel in Pero right beside Molino Dorino M1 Red Line (1 stop from Rho Fiera & direct into Duomo!). |
+
+### [Dubai World Trade Centre (DWTC) — Physically Attached On-Campus & Air-Conditioned Metro Skybridge Hotels](https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels)
+- **Anchor Terminal / Concourse:** Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro (Dubai, United Arab Emirates) — [Open Interactive Walking & Skybridge Map](https://walkablestays.com/events/dubai-world-trade-centre-dwtc-metro-conrad-ibis-connected-hotels)
+
+| Property | Exact Time | Physical Connection | Micro-Logistics Verdict |
+| :--- | :--- | :--- | :--- |
+| **Novotel World Trade Centre Dubai** | 1 min | 1 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro | Walk 60 seconds indoors in air-conditioned comfort straight from Novotel's lobby corridor into the DWTC exhibition halls — zero taxi wait during Gulfood or GITEX! |
+| **Conrad Dubai** | 3 min | 3 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro | 5-star executive luxury sitting literally at the elevator of World Trade Centre Red Line Metro — cross Sheikh Zayed Rd via the AC glass Metro skybridge into DWTC in 3 minutes! |
+| **25hours Hotel Dubai One Central** | 2 min | 2 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro | Boutique 5-star One Central flagship facing Museum of the Future and 120 seconds on foot from DWTC's Za'abeel Halls 1–6 & Sheikh Saeed Halls! |
+| **Jumeirah Emirates Towers** | 5 min | 5 min indoor/flat walk to Dubai World Trade Centre Za'abeel / Sheikh Saeed Halls & World Trade Centre Red Line Metro | Dubai's iconic corporate twin-triangle landmark adjacent to One Central & DWTC with private air-conditioned boulevard dining. |
 
 
 ---
