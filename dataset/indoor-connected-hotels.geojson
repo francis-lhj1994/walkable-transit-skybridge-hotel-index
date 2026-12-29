@@ -462,6 +462,576 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          101.7129,
+          3.1537
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels",
+        "name": "Kuala Lumpur Convention Centre (KLCC, Jalan Pinang / Suria KLCC Concourse)",
+        "city": "Kuala Lumpur, Malaysia",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7151,
+          3.1541
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels",
+        "anchor_name": "Kuala Lumpur Convention Centre (KLCC, Jalan Pinang / Suria KLCC Concourse)",
+        "city": "Kuala Lumpur, Malaysia",
+        "hotel_name": "Traders Hotel Kuala Lumpur",
+        "address_corridor": "Kuala Lumpur City Centre (Physically Integrated Into KLCC Convention Centre East Wing + Free Covered Buggy!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Kuala Lumpur Convention Centre",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 connected hotel for Kuala Lumpur Convention Centre exhibitors & delegates — take the internal elevator/walkway straight into the Convention Centre halls plus famous SkyBar Twin Towers views!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels#hotel-traders-hotel-kuala-lumpur-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7118,
+          3.1564
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels",
+        "anchor_name": "Kuala Lumpur Convention Centre (KLCC, Jalan Pinang / Suria KLCC Concourse)",
+        "city": "Kuala Lumpur, Malaysia",
+        "hotel_name": "Mandarin Oriental, Kuala Lumpur",
+        "address_corridor": "Kuala Lumpur City Centre (Directly Adjacent to KLCC Convention Centre West Entrance & Suria KLCC!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Kuala Lumpur Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star VIP sanctuary sharing the shaded KLCC Park promenade & indoor Suria KLCC tunnel right beside the Convention Centre's West Ballroom & Plenary Theatre!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels#hotel-mandarin-oriental-kuala-lumpur-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7122,
+          3.1536
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels",
+        "anchor_name": "Kuala Lumpur Convention Centre (KLCC, Jalan Pinang / Suria KLCC Concourse)",
+        "city": "Kuala Lumpur, Malaysia",
+        "hotel_name": "Grand Hyatt Kuala Lumpur",
+        "address_corridor": "12 Jalan Pinang (Literally Across Jalan Pinang From Kuala Lumpur Convention Centre Main Drop-Off — 90-Sec Walk!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Kuala Lumpur Convention Centre",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Floor-to-ceiling Petronas Twin Towers views from THIRTY8 dining and an effortless 90-second walk (or direct elevated KLCC Skywalk connection!) straight into KLCC registration!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels#hotel-grand-hyatt-kuala-lumpur-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7119,
+          3.1528
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels",
+        "anchor_name": "Kuala Lumpur Convention Centre (KLCC, Jalan Pinang / Suria KLCC Concourse)",
+        "city": "Kuala Lumpur, Malaysia",
+        "hotel_name": "Impiana KLCC Hotel",
+        "address_corridor": "13 Jalan Pinang (Direct Indoor Air-Conditioned Entrance Into the KLCC Convention Centre Pedestrian Skywalk!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Kuala Lumpur Convention Centre",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Best mid-tier corporate value at KLCC: walk directly from Impiana's Level 1 bridge into the air-conditioned KLCC–Bukit Bintang Skywalk tunnel straight into Kuala Lumpur Convention Centre!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/kuala-lumpur-convention-centre-klcc-connected-tunnel-hotels#hotel-impiana-klcc-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4582,
+          33.6458
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "georgia-international-convention-center-gicc-atl-skytrain-hotels",
+        "name": "Georgia International Convention Center (GICC, 2000 Convention Center Concourse & ATL SkyTrain)",
+        "city": "College Park, GA",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/georgia-international-convention-center-gicc-atl-skytrain-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4594,
+          33.6462
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "georgia-international-convention-center-gicc-atl-skytrain-hotels",
+        "anchor_name": "Georgia International Convention Center (GICC, 2000 Convention Center Concourse & ATL SkyTrain)",
+        "city": "College Park, GA",
+        "hotel_name": "Atlanta Airport Marriott Gateway",
+        "address_corridor": "2020 Convention Center Concourse (Physically Attached to GICC & Free 2-Min ATL Airport SkyTrain Station!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Georgia International Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Zero shuttle vans or rental cars! Ride the free 2-minute ATL SkyTrain from Hartsfield-Jackson baggage claim straight to Gateway Station and walk 60 seconds indoors into Marriott Gateway & GICC!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/georgia-international-convention-center-gicc-atl-skytrain-hotels#hotel-atlanta-airport-marriott-gateway-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4586,
+          33.6468
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "georgia-international-convention-center-gicc-atl-skytrain-hotels",
+        "anchor_name": "Georgia International Convention Center (GICC, 2000 Convention Center Concourse & ATL SkyTrain)",
+        "city": "College Park, GA",
+        "hotel_name": "Renaissance Atlanta Airport Gateway Hotel",
+        "address_corridor": "2081 Convention Center Concourse (Directly On the GICC Gateway Plaza — 60-Second Walk to GICC & SkyTrain!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Georgia International Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Upscale acoustic triple-paned rooms right on the car-free GICC concourse plaza — step out reception straight into GICC Ballrooms & Halls A–D!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/georgia-international-convention-center-gicc-atl-skytrain-hotels#hotel-renaissance-atlanta-airport-gateway-hotel-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4578,
+          33.6471
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "georgia-international-convention-center-gicc-atl-skytrain-hotels",
+        "anchor_name": "Georgia International Convention Center (GICC, 2000 Convention Center Concourse & ATL SkyTrain)",
+        "city": "College Park, GA",
+        "hotel_name": "SpringHill Suites by Marriott Atlanta Airport Gateway",
+        "address_corridor": "2091 Convention Center Concourse (On-Campus GICC All-Suite Hotel With Free Hot Breakfast & ATL SkyTrain!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Georgia International Convention Center",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "#1 GICC exhibitor value: spacious studio suites + complimentary hot breakfast right on the GICC Gateway SkyTrain plaza!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/georgia-international-convention-center-gicc-atl-skytrain-hotels#hotel-springhill-suites-by-marriott-atlanta-airpor-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4572,
+          33.6465
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "georgia-international-convention-center-gicc-atl-skytrain-hotels",
+        "anchor_name": "Georgia International Convention Center (GICC, 2000 Convention Center Concourse & ATL SkyTrain)",
+        "city": "College Park, GA",
+        "hotel_name": "AC Hotel by Marriott Atlanta Airport Gateway",
+        "address_corridor": "2079 Convention Center Concourse (2-Min Covered Plaza Walk to GICC Registration & ATL SkyTrain)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Georgia International Convention Center",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Sleek modern European-inspired rooms sharing the exact same car-free ATL SkyTrain Gateway campus alongside GICC.",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/georgia-international-convention-center-gicc-atl-skytrain-hotels#hotel-ac-hotel-by-marriott-atlanta-airport-gateway-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3864,
+          43.6438
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels",
+        "name": "Metro Toronto Convention Centre North Building (255 Front St W) & South Building (222 Bremner Blvd)",
+        "city": "Toronto, Canada",
+        "vertical": "convention",
+        "canonical_map_url": "https://walkablestays.com/events/metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3854,
+          43.6442
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels",
+        "anchor_name": "Metro Toronto Convention Centre North Building (255 Front St W) & South Building (222 Bremner Blvd)",
+        "city": "Toronto, Canada",
+        "hotel_name": "InterContinental Toronto Centre, an IHG Hotel",
+        "address_corridor": "225 Front St W (Physically Built Directly Into Metro Toronto Convention Centre North & Indoor SkyWalk!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Metro Toronto Convention Centre North Building",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "The official attached MTCC headquarters hotel — ride the UP Express 25 minutes from Pearson Airport to Union Station, walk through the heated SkyWalk, and enter InterContinental & MTCC with zero winter snow!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels#hotel-intercontinental-toronto-centre-an-ihg-hotel-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3839,
+          43.6429
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels",
+        "anchor_name": "Metro Toronto Convention Centre North Building (255 Front St W) & South Building (222 Bremner Blvd)",
+        "city": "Toronto, Canada",
+        "hotel_name": "Delta Hotels by Marriott Toronto",
+        "address_corridor": "75 Lower Simcoe St (Direct Enclosed Heated PATH Skybridge Into MTCC SOUTH Building & Union Station!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Metro Toronto Convention Centre North Building",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "#1 connected tower for MTCC South Building (Halls D–G): oversized modern rooms with CN Tower/Lake views and direct indoor PATH bridge straight into MTCC South!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels#hotel-delta-hotels-by-marriott-toronto-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3872,
+          43.6453
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels",
+        "anchor_name": "Metro Toronto Convention Centre North Building (255 Front St W) & South Building (222 Bremner Blvd)",
+        "city": "Toronto, Canada",
+        "hotel_name": "The Ritz-Carlton, Toronto",
+        "address_corridor": "181 Wellington St W (2-Min Walk / Indoor PATH Link to MTCC North Building + Spa My Blend)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Metro Toronto Convention Centre North Building",
+        "star_rating": 5,
+        "micro_logistics_verdict": "5-star executive luxury immediately behind MTCC North Building on Simcoe/Wellington for quiet C-suite hospitality suites.",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels#hotel-the-ritz-carlton-toronto-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3892,
+          43.6424
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels",
+        "anchor_name": "Metro Toronto Convention Centre North Building (255 Front St W) & South Building (222 Bremner Blvd)",
+        "city": "Toronto, Canada",
+        "hotel_name": "Toronto Marriott City Centre Hotel",
+        "address_corridor": "1 Blue Jays Way (Built Into Rogers Centre 2 Min Flat From MTCC North & South West Doors!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Metro Toronto Convention Centre North Building",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Steps directly across John St / Bremner Blvd into both MTCC North West Ramp and MTCC South Building!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/metro-toronto-convention-centre-mtcc-north-vs-south-skywalk-hotels#hotel-toronto-marriott-city-centre-hotel-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6208,
+          41.5031
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus",
+        "name": "Cleveland Clinic Main Campus Crile & Miller Heart Pavilion (9500 Euclid Ave)",
+        "city": "Cleveland, OH",
+        "vertical": "medical",
+        "canonical_map_url": "https://walkablestays.com/events/extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6258,
+          41.5028
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus",
+        "anchor_name": "Cleveland Clinic Main Campus Crile & Miller Heart Pavilion (9500 Euclid Ave)",
+        "city": "Cleveland, OH",
+        "hotel_name": "InterContinental Suites Hotel Cleveland, an IHG Hotel",
+        "address_corridor": "8800 Euclid Ave (Physically ON the Cleveland Clinic Main Campus — 100% 1- & 2-Bedroom Kitchenette Recovery Suites!)",
+        "minutes_to_anchor": 2,
+        "connection_type": "2 min indoor/flat walk to Cleveland Clinic Main Campus Crile & Miller Heart Pavilion",
+        "star_rating": 4,
+        "micro_logistics_verdict": "Purpose-designed with Cleveland Clinic specifically for multi-night patients & caregivers: separate living room, kitchenette (fridge, microwave, wet bar), and continuous free shuttle to J1 Heart & Crile Pavilions!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus#hotel-intercontinental-suites-hotel-cleveland-an-i-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6022,
+          41.5042
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus",
+        "anchor_name": "Cleveland Clinic Main Campus Crile & Miller Heart Pavilion (9500 Euclid Ave)",
+        "city": "Cleveland, OH",
+        "hotel_name": "Residence Inn by Marriott Cleveland University Circle/Medical Center",
+        "address_corridor": "1914 Cornell Rd (Full Stovetop/Dishwasher Kitchens + Free Hot Breakfast + Free Cleveland Clinic Shuttle — 3 Min Away!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/taxi hop to Cleveland Clinic Main Campus Crile & Miller Heart Pavilion",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "#1 full-kitchen extended-stay pick: full-size stainless fridge, cooktop, dishwasher, guest laundry, free hot breakfast, and complimentary shuttle straight to Cleveland Clinic 9500 Euclid!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus#hotel-residence-inn-by-marriott-cleveland-universi-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6194,
+          41.5022
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus",
+        "anchor_name": "Cleveland Clinic Main Campus Crile & Miller Heart Pavilion (9500 Euclid Ave)",
+        "city": "Cleveland, OH",
+        "hotel_name": "InterContinental Cleveland, an IHG Hotel",
+        "address_corridor": "9801 Carnegie Ave (Direct Enclosed Heated Skyway Straight Into Cleveland Clinic Miller Heart & Crile Buildings!)",
+        "minutes_to_anchor": 1,
+        "connection_type": "1 min indoor/flat walk to Cleveland Clinic Main Campus Crile & Miller Heart Pavilion",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Need 0 outdoor steps in Ohio winter? Executive suites connect directly via enclosed Level-2 skyway into Cleveland Clinic Main Campus!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus#hotel-intercontinental-cleveland-an-ihg-hotel-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6034,
+          41.5036
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus",
+        "anchor_name": "Cleveland Clinic Main Campus Crile & Miller Heart Pavilion (9500 Euclid Ave)",
+        "city": "Cleveland, OH",
+        "hotel_name": "Courtyard by Marriott Cleveland University Circle",
+        "address_corridor": "2021 Cornell Rd (3-Min Free Cleveland Clinic Shuttle + Peaceful University Circle Grocery/Dining Walkability)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/taxi hop to Cleveland Clinic Main Campus Crile & Miller Heart Pavilion",
+        "star_rating": 3.5,
+        "micro_logistics_verdict": "Quiet modern rooms 0.8 miles east of Main Campus in safe University Circle with scheduled courtesy shuttle to all Cleveland Clinic pavilions.",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/extended-stay-kitchenette-hotels-near-cleveland-clinic-main-campus#hotel-courtyard-by-marriott-cleveland-university-c-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8604,
+          1.2665
+        ]
+      },
+      "properties": {
+        "feature_type": "anchor_terminal_or_gate",
+        "hub_slug": "marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels",
+        "name": "Marina Bay Cruise Centre Singapore (MBCCS, 61 Marina Coastal Dr)",
+        "city": "Singapore",
+        "vertical": "cruise",
+        "canonical_map_url": "https://walkablestays.com/events/marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8607,
+          1.2834
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels",
+        "anchor_name": "Marina Bay Cruise Centre Singapore (MBCCS, 61 Marina Coastal Dr)",
+        "city": "Singapore",
+        "hotel_name": "Marina Bay Sands",
+        "address_corridor": "10 Bayfront Ave (Closest Iconic Pre-Cruise Resort — 4-Min Taxi Down Marina Coastal Dr Straight Into MBCCS!)",
+        "minutes_to_anchor": 4,
+        "connection_type": "4 min shuttle/taxi hop to Marina Bay Cruise Centre Singapore",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Watch your mega-ship dock at Marina Bay Cruise Centre from the 57th-floor Infinity Pool, then roll 4 minutes straight down Marina Coastal Drive to MBCCS luggage drop!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels#hotel-marina-bay-sands-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8534,
+          1.2838
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels",
+        "anchor_name": "Marina Bay Cruise Centre Singapore (MBCCS, 61 Marina Coastal Dr)",
+        "city": "Singapore",
+        "hotel_name": "The Fullerton Bay Hotel Singapore",
+        "address_corridor": "80 Collyer Quay (5-Min Taxi or 1 MRT Stop From Raffles Place to Marina South Pier MBCCS!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/taxi hop to Marina Bay Cruise Centre Singapore",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Boutique 5-star waterfront luxury directly on Marina Bay — quick 5-minute cab straight south into Marina Bay Cruise Centre.",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels#hotel-the-fullerton-bay-hotel-singapore-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8442,
+          1.2752
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels",
+        "anchor_name": "Marina Bay Cruise Centre Singapore (MBCCS, 61 Marina Coastal Dr)",
+        "city": "Singapore",
+        "hotel_name": "Oasia Hotel Downtown, Singapore by Far East Hospitality",
+        "address_corridor": "100 Peck Seah St, Tanjong Pagar (5-Min Cab via MCE/Marina Coastal Dr to MBCCS at Smart 4.5★ Rates!)",
+        "minutes_to_anchor": 5,
+        "connection_type": "5 min shuttle/taxi hop to Marina Bay Cruise Centre Singapore",
+        "star_rating": 4.5,
+        "micro_logistics_verdict": "Lush vertical-garden tower in Tanjong Pagar literally 2.5 km from Marina Bay Cruise Centre — fastest budget-smart morning taxi to MBCCS!",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels#hotel-oasia-hotel-downtown-singapore-by-far-east-h-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8574,
+          1.2912
+        ]
+      },
+      "properties": {
+        "feature_type": "verified_proximity_hotel",
+        "hub_slug": "marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels",
+        "anchor_name": "Marina Bay Cruise Centre Singapore (MBCCS, 61 Marina Coastal Dr)",
+        "city": "Singapore",
+        "hotel_name": "PARKROYAL COLLECTION Marina Bay, Singapore",
+        "address_corridor": "6 Raffles Blvd (6-Min Cab to MBCCS Pier + Spacious Family Pre-Cruise Rooms Connected to Marina Square Mall)",
+        "minutes_to_anchor": 6,
+        "connection_type": "6 min shuttle/taxi hop to Marina Bay Cruise Centre Singapore",
+        "star_rating": 5,
+        "micro_logistics_verdict": "Ideal pre-cruise family base for Disney Adventure & Royal Caribbean with connected mall pharmacy/dining and 6-minute morning cab to 61 Marina Coastal Drive.",
+        "tradeoff_note": "Closest connected rooms book up early; lock a 100% Free-Cancellation rate so schedule changes stay penalty-free.",
+        "canonical_map_url": "https://walkablestays.com/events/marina-bay-cruise-centre-singapore-mbccs-pre-cruise-hotels#hotel-parkroyal-collection-marina-bay-singapore-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.9894,
           1.3592
         ]
